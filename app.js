@@ -146,16 +146,18 @@ function openDlg(title, html) {
   if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0;
 }
 function show(html, title) { closePop(); main.innerHTML = html; document.title = title ? `${title} | Classical Arabic in Pictures` : 'Classical Arabic in Pictures'; }
+// the recording of a tapped word; a lesson can have its own voice
+const wordA = w => by[(/^#(?:go|lesson|cards)-(\w+)/.exec(location.hash) || [])[1]]?.v?.[w] || D.lex[w]?.[2];
 const closePop = () => { pop.hidden = true; $$('.w.on').forEach(e => e.classList.remove('on')); };
 function openPop(el) {
-  const w = el.textContent, l = D.lex[w]; if (!l) return;
+  const w = el.textContent, l = D.lex[w], a = wordA(w); if (!l) return;
   closePop(); el.classList.add('on');
-  pop.innerHTML = `<div class="r1">${urx(w, 'p')}${l[2] ? `<button class="say lo" data-say="${l[2]}" aria-label="Listen">${ic('say')}</button>` : ''}</div><p class="g">${esc(l[1])}</p><p class="ro keep">${esc(l[0])}</p>`;
+  pop.innerHTML = `<div class="r1">${urx(w, 'p')}${a ? `<button class="say lo" data-say="${a}" aria-label="Listen">${ic('say')}</button>` : ''}</div><p class="g">${esc(l[1])}</p><p class="ro keep">${esc(l[0])}</p>`;
   pop.hidden = false;
   const r = el.getBoundingClientRect(), h = pop.offsetHeight, wd = pop.offsetWidth;
   pop.style.left = Math.max(10, Math.min(innerWidth - wd - 10, r.left + r.width / 2 - wd / 2)) + 'px';
   pop.style.top = (r.bottom + h + 10 < innerHeight ? r.bottom + 6 : Math.max(8, r.top - h - 6)) + 'px';
-  if (l[2]) snd.play(l[2], $('.say', pop));
+  if (a) snd.play(a, $('.say', pop));
 }
 
 /* ---------- words to come back to ---------- */
@@ -346,7 +348,7 @@ const build = x => async () => {
   await new Promise(done => {
     stage.onclick = async e => {
       const a = e.target.closest('[data-in]'), z = e.target.closest('[data-out]');
-      if (a) { const b = bank[a.dataset.in]; line.push(b); if (D.lex[b.w]?.[2]) snd.play(D.lex[b.w][2]); } else if (z) line.splice(+z.dataset.out, 1); else return;
+      if (a) { const b = bank[a.dataset.in]; line.push(b); if (wordA(b.w)) snd.play(wordA(b.w)); } else if (z) line.splice(+z.dataset.out, 1); else return;
       draw(); if (line.length < t.length) return;
       if (good.includes(line.map(b => b.w).join(' '))) { stage.onclick = null; $$('.line .tw', stage).forEach(b => b.classList.add('opt', 'good')); return done(); }
       if (first) first = false; const keep = []; for (let i = 0; i < line.length && line[i].w === t[i]; i++) keep.push(line[i]);
