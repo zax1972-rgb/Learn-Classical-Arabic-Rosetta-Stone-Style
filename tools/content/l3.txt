@@ -1,0 +1,484 @@
+# The verb|الْفِعْلُ
+== 35
+W يَكْتُبُ=he writes=write
+W يَرْمِي=he throws=throw
+W يَلْعَبُ=he plays=play
+W يَأْكُلُ=he eats=eat
+W يَشْرَبُ=he drinks=drink
+W يَنَامُ=he sleeps=asleep
+W يَجْرِي=he runs=runner
+W يَرْسُمُ=he draws=draw
+S ^يَكْتُبُ زَيْدٌ=writeman@now
+S لَنْ ^يَكْتُبَ زَيْدٌ=!writeman@fut
+S لَمْ ^يَكْتُبْ زَيْدٌ=!writeman@past
+S الطَّالِبَانِ [يَكْتُبَانِ|يَكْتُبَا|يَكْتُبُ]=twostudents+write
+S الطَّالِبَانِ لَنْ [يَكْتُبَا|يَكْتُبَانِ|يَكْتُبُوا]=twostudents+!write
+S الْمُعَلِّمُونَ لَمْ [يَكْتُبُوا|يَكْتُبُونَ|يَكْتُبَانِ]=twoteachers+!write
+S زَيْدٌ [يَرْمِي|يَرْمِ|يَرْمِيَ]=throw
+X لَنْ ^يَذْهَبَ الْوَلَدُ=The boy will not go.=!go :: lan;vn;fa
+X لَمْ [يَخْرُجِ|يَخْرُجُ|يَخْرُجَ] الْمُعَلِّمُ=The teacher did not go out.=mteacher+!goout :: lam;فعل مضارع مجزوم بلم وعلامة جزمه السكون، وحُرّك بالكسر لالتقاء الساكنين;fa
+K الْمَاضِي|الْمُضَارِعُ|الرَّفْعُ|النَّصْبُ|الْجَزْمُ|الصَّحِيحُ|الْأَفْعَالُ الْخَمْسَةُ|النَّاقِصُ
+A On the fatha (كتبَ), on the sukun (كتبْتُ) or on the damma (كتبُوا).
+A Because it resembles the noun in its letters, its vowels and its meaning.
+A The five forms with the alif of the dual, the waw of the plural or the ya of the feminine: يكتبانِ، تكتبانِ، يكتبونَ، تكتبونَ، تكتبينَ. They keep the nun in raf' and drop it in nasb and jazm.
+== 36
+W أَرَادَ=he wanted=wish
+W خَرَجَ=he went out=goout
+W تَعَلَّمَ=he learned=gstudy
+W كَذَبَ=he lied=liar
+W دَرَسَ=he studied=homework
+W صَلَاةٌ=prayer=jamaah
+W تَرَكَ=he left, gave up=goodbye
+W سَافَرَ=he travelled=plane
+S أُرِيدُ أَنْ ^أَقْرَأَ=wish+closedbook
+S لَنْ ^أَخْرُجَ=!goout
+S جِئْتُ لِكَيْ ^أَتَعَلَّمَ=gstudy
+S إِذَنْ [أُكْرِمَكَ|أُكْرِمُكَ|أُكْرِمْكَ]=welcome
+S لَمْ ^يَحْضُرْ خَالِدٌ=classroom+!schoolboy
+S لَا ^تَكْذِبْ=!liar
+S إِنْ تَدْرُسْ ^تَنْجَحْ=homework+medal
+X لَنْ ^أُسَافِرَ غَدًا=I will not travel tomorrow.=!plane :: lan;فعل مضارع منصوب بلن وعلامة نصبه الفتحة، والفاعل ضمير مستتر تقديره أنا;zz
+X لَا [تَتْرُكِ|تَتْرُكُ|تَتْرُكَ] الصَّلَاةَ=Do not leave the prayer.=prayer :: لا الناهية حرف جزم مبني على السكون;فعل مضارع مجزوم بلا الناهية وعلامة جزمه السكون، وحُرّك بالكسر لالتقاء الساكنين;mf
+K أَنْ|لَنْ|كَيْ وَإِذَنْ|لَمْ وَلَمَّا|لَا النَّاهِيَةُ|أَدَوَاتُ الشَّرْطِ
+A أنْ، لن، كي، إذنْ.
+A لم، لا الناهية, and the conditional words such as إنْ.
+A It negates the verb and turns its meaning to the past: لم يكتبْ, he did not write.
+== 37
+W اِجْتَهَدَ=he worked hard, strived=hardworking
+W زَرَعَ=he sowed, planted=seed
+W حَصَدَ=he harvested=harvest
+W قَالَ=he said=speak
+W فَعَلَ=he did=work
+W فَائِزٌ=winner=winner
+W صِدْقٌ=truthfulness=honest
+W شَجَرَةٌ=tree=tree
+S مَنْ يَجْتَهِدْ ^يَنْجَحْ=hardworking+medal
+S مَا ^تَفْعَلْ أَفْعَلْ=twins
+S إِنْ جِئْتَنِي [أُكْرِمْكَ|أُكْرِمَكَ|أُكْرِمَنَّ]=mancome+welcome
+S إِنْ تَدْرُسْ [فَأَنْتَ|أَنْتَ|وَأَنْتَ] نَاجِحٌ=homework+winner
+S مَهْمَا تَقُلْ ^أَسْمَعْ=speak+listen
+S أَيْنَمَا تَذْهَبْ ^أَذْهَبْ=twostudents
+S إِنْ تَكْذِبْ [فَلَنْ|لَنْ|وَلَنْ] تَنْجَحَ=liar+fail
+X مَنْ يَزْرَعْ ^يَحْصُدْ=Whoever sows, reaps.=seed+harvest :: اسم شرط جازم مبني على السكون في محل رفع مبتدأ;فعل الشرط مضارع مجزوم وعلامة جزمه السكون;جواب الشرط مضارع مجزوم وعلامة جزمه السكون
+X إِنْ تَصْدُقْ [فَأَنْتَ|أَنْتَ|وَأَنْتَ] فَائِزٌ=If you tell the truth, you are a winner.=honest+winner :: in;فعل الشرط مضارع مجزوم وعلامة جزمه السكون;فَ~الفاء رابطة لجواب الشرط&أَنْتَ~ضمير منفصل مبني في محل رفع مبتدأ;خبر مرفوع وعلامة رفعه الضمة، والجملة في محل جزم جواب الشرط
+K أَدَاةُ الشَّرْطِ|الشَّرْطُ|الْجَوَابُ|مُضَارِعَانِ|مَاضِيَانِ|الْأَدَوَاتُ|الْفَاءُ|الْمَوْضِعُ
+A A word that enters on two sentences to show that the first is the cause of the second.
+A مَنْ (whoever), ما (whatever), مهما (whatever), أينما (wherever).
+A When the reply cannot itself take the jussive: a nominal sentence, a command, or a verb with لن or another negation.
+== 38
+W اُكْتُبْ=write!=must+write
+W اِجْلِسْ=sit!=must+sitting
+W اِذْهَبُوا=go! (plural)=must+runstudents
+W قُومِي=stand! (f)=must+womanstand
+W حَقٌّ=truth, right=scales
+W كُرْسِيٌّ=chair=chair
+W نَافِذَةٌ=window=window
+W لَوْحٌ=board=board
+S [اُكْتُبِ|كَتَبَ|يَكْتُبُ] الدَّرْسَ=must+write
+S [قُومِي|قُمْ|قُومُوا] يَا هِنْدُ=must+womanstand
+S [اِذْهَبُوا|اِذْهَبْ|ذَهَبُوا] إِلَى الْمَدْرَسَةِ=runstudents+school
+S [اِخْشَ|اِخْشَى|يَخْشَى] اللَّهَ=dua
+S [يُفْتَحُ|يَفْتَحُ|يَفْتَحَ] الْبَابُ=open@now
+S قِيلَ *الْحَقُّ=speak+scales
+S أُكْرِمَ *الْمُجْتَهِدُ=hardworking+gift
+X [اِجْلِسْ|اِجْلِسَ|يَجْلِسُ] هُنَا=Sit here.=must+chair :: am;اسم إشارة مبني على السكون في محل نصب ظرف مكان
+X فُتِحَ *الْكِتَابُ=The book was opened.=magazine :: Fm;na
+K فِعْلُ الْأَمْرِ|هَمْزَةُ الْوَصْلِ|بِنَاؤُهُ|الْمَجْهُولُ|الْمَاضِي|الْمُضَارِعُ
+A Drop the present-tense letter. If the next letter has no vowel, add a hamza: يكتبُ becomes اكتبْ.
+A On the sign of its jussive: the sukun (اكتبْ), dropping the nun (اذهبوا), or dropping the weak letter (اخشَ).
+A A damma on the first letter and a kasra before the last: فُتِحَ.
+== 39
+W أَعْطَى=he gave=gift
+W فَقِيرٌ=poor=poor
+W ثَوْبٌ=garment=shirt
+W ظَنَّ=he thought=think
+W نَافِعٌ=beneficial=medicine
+W مَسْأَلَةٌ=question, problem=test
+W نَامَ=he slept=asleep
+W كَسَا=he clothed=giveclothes
+S أَعْطَيْتُ *زَيْدًا دِرْهَمًا=greet+coins
+S عَلِمْتُ زَيْدًا *فَاضِلًا=better
+S ظَنَنْتُ الْجَوَّ *بَارِدًا=think+cold
+S وَجَدْتُ الْعِلْمَ *نَافِعًا=bookglow
+S حَسِبْتُ الْمَسْأَلَةَ *سَهْلَةً=test+easy
+S كَسَوْتُ الْفَقِيرَ *ثَوْبًا=giveclothes
+S نَامَ *الطِّفْلُ=asleep
+X ظَنَنْتُ الْأَمْرَ *سَهْلًا=I thought the matter was easy.=think+easy :: FT;مفعول به أول منصوب وعلامة نصبه الفتحة;mf2
+X جَلَسَ *الضَّيْفُ=The guest sat down.=guestsit :: F;fa
+K اللَّازِمُ|الْمُتَعَدِّي|مَفْعُولَانِ|التَّقْدِيمُ|أَفْعَالُ الْقُلُوبِ|عَمَلُهَا|الْإِلْغَاءُ
+A The action of an intransitive verb stays with its doer (نامَ الطفلُ). A transitive verb passes to an object (أكرمتُ زيدًا).
+A أعطى (gave), كسا (clothed) and منحَ (granted).
+A They enter on them and make both accusative, as two objects: ظننتُ الجوَّ باردًا.
+== 40
+W سَاهِرٌ=awake at night=nightstudy
+W بُخَارٌ=steam=steam
+W مَطَرٌ=rain=rain
+W نَشِيطٌ=active, energetic=active
+W شَفَى=he healed=medicine
+W غَرِيقٌ=drowning person=lifebuoy
+W لَيْلٌ=night=fullmoon
+W نَزَلَ=it came down=fall
+S أَمْسَى الْجَوُّ *بَارِدًا=sunset+cold
+S ظَلَّ الطَّالِبُ *سَاهِرًا=nightstudy
+S مَا زَالَ زَيْدٌ *مُجْتَهِدًا=writeman@habit
+S كَانَ زَيْدٌ ^يَكْتُبُ=writeman@past
+S صَارَ الْمَاءُ *بُخَارًا=steam
+S عَسَى اللَّهُ أَنْ [يَشْفِيَكَ|يَشْفِيكَ|يَشْفِكَ]=sick+medicine
+S كَادَ *الْغَرِيقُ يَمُوتُ=lifebuoy
+X أَصْبَحَ الطَّالِبُ *نَشِيطًا=The student became energetic.=active :: kana;اسم أصبح مرفوع وعلامة رفعه الضمة;خبر أصبح منصوب وعلامة نصبه الفتحة
+X كَادَ *الْمَطَرُ يَنْزِلُ=The rain almost came down.=clouds+rain :: فعل ماضٍ ناقص من أفعال المقاربة مبني على الفتح;اسم كاد مرفوع وعلامة رفعه الضمة;فعل مضارع مرفوع، والفاعل ضمير مستتر، والجملة في محل نصب خبر كاد
+K الْأَفْعَالُ النَّاقِصَةُ|عَمَلُهَا|أَمْثِلَتُهَا|أَفْعَالُ الْمُقَارَبَةِ|كَادَ|عَسَى
+A They keep the subject nominative as their noun and make the predicate accusative as their khabar.
+A كادَ and عسى are the main ones; كربَ and أوشكَ are others.
+A A present verb: كادَ المطرُ ينزلُ.
+== 41
+W نِعْمَ=what a good ...!=better
+W بِئْسَ=what a bad ...!=warn
+W طَيِّبٌ=good, tasty=tasty
+W سَمَاءٌ=sky=sky
+W نَجْمٌ=star=star
+W مَا أَجْمَلَ=how beautiful!=lovely
+W وَرْدَةٌ=rose=rose
+W عَسَلٌ=honey=honey
+S مَا أَحْسَنَ *زَيْدًا=like
+S مَا أَجْمَلَ *السَّمَاءَ=sky
+S أَحْسِنْ *بِزَيْدٍ=smart
+S نِعْمَ *الرَّجُلُ زَيْدٌ=better+man
+S بِئْسَ *الرَّجُلُ خَالِدٌ=angryman
+S نِعْمَ *رَجُلًا زَيْدٌ=man+medal
+S حَبَّذَا *زَيْدٌ=man+heart
+X مَا أَطْيَبَ *الْخُبْزَ=How good the bread is!=bread :: ما التعجبية اسم مبني على السكون في محل رفع مبتدأ;فعل ماضٍ للتعجب مبني على الفتح، والفاعل ضمير مستتر;mf
+X نِعْمَ *الصَّدِيقُ سَعِيدٌ=What a good friend Sa'eed is.=mfriends :: فعل ماضٍ جامد للمدح مبني على الفتح;fa;مخصوص بالمدح، مبتدأ مؤخر مرفوع وعلامة رفعه الضمة
+K التَّعَجُّبُ|مَا أَفْعَلَهُ|أَفْعِلْ بِهِ|نِعْمَ وَحَبَّذَا|بِئْسَ|الْمَخْصُوصُ
+A ما أفعلَهُ, as in ما أحسنَ زيدًا, and أفعِلْ بِهِ, as in أحسِنْ بزيدٍ.
+A نِعمَ and حبَّذا praise; بئسَ blames.
+A The one who is praised or blamed. It comes after the verb and its subject: زيدٌ in نِعمَ الرجلُ زيدٌ.
+# The particle|الْحَرْفُ
+== 42
+W مِنْ=from=goout
+W إِلَى=to=arrow
+W عَلَى=on=pos:on
+W فِي=in=pos:in
+W كَ=like, as=lion+stronglion
+W صَبَاحٌ=morning=morning
+W طَاوِلَةٌ=table=table
+W حَتَّى=until=clock
+S خَرَجْتُ مِنَ *الْبَيْتِ=goout+house
+S سِرْتُ إِلَى *الْمَسْجِدِ=walk+masjid
+S نِمْتُ حَتَّى *الصَّبَاحِ=asleep+morning
+S جَلَسْتُ عَلَى *الْكُرْسِيِّ=sitting
+S الْمَالُ [لِلَّهِ|اللَّهُ|اللَّهَ]=coins+allah
+S زَيْدٌ [كَالْأَسَدِ|كَالْأَسَدُ|كَالْأَسَدَ]=strong+lion
+S [وَاللَّهِ|وَاللَّهُ|وَاللَّهَ] لَأَجْتَهِدَنَّ=hardworking
+X ذَهَبْتُ إِلَى *السُّوقِ=I went to the market.=go+market :: FT;H;j:إلى
+X الْكِتَابُ عَلَى *الطَّاوِلَةِ=The book is on the table.=closedbook+table :: mb;H;اسم مجرور بعلى وعلامة جره الكسرة، والجار والمجرور خبر
+K حُرُوفُ الْجَرِّ|عَدَدُهَا|مِنْ|إِلَى وَحَتَّى|عَلَى وَفِي|اللَّامُ وَالْكَافُ|الْوَاوُ وَالتَّاءُ
+A Seventeen. They connect a verb, or a word like it, to a noun and make the noun genitive.
+A مِن shows the starting point (خرجتُ من البيتِ). إلى shows the end (سرتُ إلى المسجدِ).
+A The waw, the ta and the ba: واللهِ، تاللهِ، باللهِ.
+== 43
+W فَرَسٌ=horse=horse
+W سَهْمٌ=arrow=arrowshot
+W قَوْسٌ=bow=bow
+W مِرْآةٌ=mirror=mirror
+W رَمَى=he threw, shot=throw
+W بِ=with, by=manpen
+W تَأْدِيبٌ=discipline=punish
+W عَنْ=from, away from=goodbye
+S اِشْتَرَيْتُ الْفَرَسَ *بِأَلْفٍ=horse+coins
+S الْمَالُ *لِزَيْدٍ=profit
+S ضَرَبْتُهُ *لِلتَّأْدِيبِ=punish
+S نَظَرْتُ فِي *الْكِتَابِ=read
+S رَمَيْتُ السَّهْمَ عَنِ *الْقَوْسِ=archer
+S مَا زَيْدٌ *بِقَائِمٍ=!standing
+X نَظَرْتُ فِي *الْمِرْآةِ=I looked in the mirror.=mirror :: FT;H;j:في
+X مَا الطَّالِبُ *بِكَسُولٍ=The student is not lazy.=!lazy :: ma;اسم ما مرفوع وعلامة رفعه الضمة;بِـ~حرف جر زائد مبني على الكسر&كَسُولٍ~خبر ما مجرور لفظًا منصوب محلًا
+K الْبَاءُ|اللَّامُ|فِي|عَنْ|رُبَّ
+A Attachment, the instrument (كتبتُ بالقلمِ), exchange (بألفٍ), and as an extra particle (ما زيدٌ بقائمٍ).
+A The lam of ownership shows whose it is (المالُ لزيدٍ). The lam of reason shows why (ضربتُهُ للتأديبِ).
+A At the start of speech, before an indefinite noun, to mean "few" or "many".
+== 44
+W عَادِلٌ=just, fair=scales
+W خَيْرٌ=good, goodness=volunteer
+W مُنْذُ=since=clock
+W قَسَمٌ=oath=hand
+W قَلْبٌ=heart=heart
+W كَالْأَسَدِ=like the lion=lion
+W نَافِعٌ=beneficial=medicine
+W ظُهْرٌ=noon=sun
+S بِاللَّهِ إِنَّ زَيْدًا *عَادِلٌ=scales
+S [تَاللَّهِ|تَاللَّهُ|تَاللَّهَ] لَأَفْعَلَنَّ الْخَيْرَ=volunteer
+S مَرَرْتُ بِرَجُلٍ [كَالْأَسَدِ|كَالْأَسَدُ|كَالْأَسَدَ]=passby+lion
+S مَا رَأَيْتُهُ مُنْذُ *الصَّبَاحِ=!see+morning
+S جِئْتُ مِنْ عِنْدِ *زَيْدٍ=goout+man
+S جَاءَ الْقَوْمُ خَلَا [زَيْدٍ|زَيْدٌ|زَيْدُ]=men+!man
+X وَاللَّهِ إِنَّ *الْعِلْمَ نَافِعٌ=By Allah, knowledge is beneficial.=bookglow :: وَ~حرف قسم وجر مبني على الفتح&اللَّهِ~لفظ الجلالة اسم مجرور بواو القسم وعلامة جره الكسرة;inna;اسم إنَّ منصوب وعلامة نصبه الفتحة;خبر إنَّ مرفوع وعلامة رفعه الضمة
+X مَا رَأَيْتُهُ مُنْذُ [أَمْسِ|أَمْسُ|أَمْسَ]=I have not seen him since yesterday.=!see+day:-1 :: ma;رَأَيْتُ~FT&هُ~ضمير متصل مبني على الضم في محل نصب مفعول به;حرف جر مبني على الضم;اسم مبني على الكسر في محل جر بمنذ
+K الْوَاوُ وَالْبَاءُ وَالتَّاءُ|جَوَابُ الْقَسَمِ|الْكَافُ|مُذْ وَمُنْذُ|خَلَا وَعَدَا وَحَاشَا
+A The waw goes on an apparent noun, the ba on a noun or a pronoun, and the ta only on the name of Allah.
+A A sentence, usually with إنَّ or the lam in a nominal sentence, and with the lam and the nun of emphasis in a verbal one.
+A خلا، عدا، حاشا.
+== 45
+W سَاطِعٌ=bright, shining=sunlight
+W كَأَنَّ=as if=lion+cat
+W لَعَلَّ=perhaps, hopefully=perhaps
+W لَيْتَ=if only=wish
+W رَحِمَ=he had mercy=dua
+W عَادَ=he returned=return
+W لَكِنَّ=but=sun+cold
+W مَنْجَاةٌ=means of rescue=lifebuoy
+S إِنَّ فِي الدَّارِ *رَجُلًا=maninhouse
+S عَلِمْتُ [أَنَّكَ|لَيْتَ|أَنْتَ] قَائِمٌ=remember+standing
+S كَأَنَّ *زَيْدًا أَسَدٌ=strong+lion
+S الْجَوُّ بَارِدٌ لَكِنَّ *الشَّمْسَ سَاطِعَةٌ=cold+sun
+S لَيْتَ *الشَّبَابَ يَعُودُ=grandfather+youth
+S لَعَلَّ *اللَّهَ يَرْحَمُنَا=dua
+S إِنَّ *زَيْدًا قَائِمٌ=standing
+X إِنَّ *الصِّدْقَ مَنْجَاةٌ=Indeed truthfulness is a rescue.=honest :: inna;اسم إنَّ منصوب وعلامة نصبه الفتحة;خبر إنَّ مرفوع وعلامة رفعه الضمة
+X لَعَلَّ *الْمَطَرَ نَازِلٌ=Perhaps the rain is coming down.=perhaps+rain :: حرف ترجٍّ ونصب مبني على الفتح;اسم لعل منصوب وعلامة نصبه الفتحة;خبر لعل مرفوع وعلامة رفعه الضمة
+K الْحُرُوفُ الْمُشَبَّهَةُ|سِتَّةٌ|إِنَّ وَأَنَّ|كَأَنَّ وَلَكِنَّ|لَيْتَ وَلَعَلَّ|إِنَّ بِالْكَسْرِ|أَنَّ بِالْفَتْحِ
+A إنَّ، أنَّ، كأنَّ، لكنَّ، ليتَ، لعلَّ.
+A إنَّ begins the sentence and does not change its meaning. أنَّ comes inside it and turns what follows into a verbal noun: علمتُ أنَّكَ قائمٌ.
+A ليتَ expresses a wish and لعلَّ expresses hope.
+== 46
+W جَالِسٌ=sitting=sitting
+W قَائِمٌ=standing=standing
+W عَلِمَ=he knew=remember
+W لَكِنْ=but=!boy+brother
+W إِنَّ=indeed=must
+W مُجْتَهِدَةٌ=hardworking (f)=gstudy
+W ذَكِيٌّ=clever=clever
+W نَائِمٌ=sleeping=asleep
+S إِنْ زَيْدٌ [لَقَائِمٌ|لَقَائِمًا|لَقَائِمٍ]=standing
+S إِنْ كَانَ زَيْدٌ [لَمُجْتَهِدًا|لَمُجْتَهِدٌ|لَمُجْتَهِدٍ]=hardworking@past
+S عَلِمْتُ [أَنْ|لَنْ|لَمْ] زَيْدٌ قَائِمٌ=remember+standing
+S مَا جَاءَ سَعِيدٌ لَكِنْ *حَمِيدٌ=!boy+brother
+S كَأَنْ *زَيْدٌ أَسَدٌ=strong+lion
+S قَامَ أَحْمَدُ لَكِنْ *حَمِيدٌ جَالِسٌ=standing+sitting
+S إِنَّ *زَيْدًا لَقَائِمٌ=riseup
+X إِنْ مُحَمَّدٌ [لَمُجْتَهِدٌ|لَمُجْتَهِدًا|لَمُجْتَهِدٍ]=Muhammad is indeed hardworking.=hardworking :: إنْ المخففة من الثقيلة مهملة، حرف مبني على السكون;mb;لَ~اللام الفارقة حرف مبني على الفتح&مُجْتَهِدٌ~kh
+X عَلِمْتُ [أَنْ|لَنْ|لَمْ] خَالِدٌ حَاضِرٌ=I knew that Khalid is present.=remember+answer :: FT;أنْ المخففة من الثقيلة، واسمها ضمير الشأن المحذوف;mb;خبر مرفوع وعلامة رفعه الضمة، والجملة في محل رفع خبر أنْ
+K إِنِ الْمُخَفَّفَةُ|اللَّامُ الْفَارِقَةُ|أَنِ الْمُخَفَّفَةُ|كَأَنْ|لَكِنْ|الْإِعْرَابُ
+A It usually stops governing, so the noun after it is nominative: إنْ زيدٌ لقائمٌ.
+A The lam on the khabar that tells the lightened إنْ apart from the negative إنْ.
+A A dropped pronoun of the matter (ضمير الشأن). Its khabar is the sentence that follows.
+== 47
+W فَ=then, straight after=start
+W إِمَّا=either ... or=twoways
+W مَجَلَّةٌ=magazine=magazine
+W مَاتَ=it died=dryland
+W دَخَلَ=he entered=enter
+W خَرَجَ=he went out=goout
+W أَنْبِيَاءُ=prophets=madinah
+W قَرَأَتْ=she read=clevergirl
+S قَامَ سَعِيدٌ وَ[حَمِيدٌ|حَمِيدًا|حَمِيدٍ]=standing*2
+S قَامَ سَعِيدٌ فَ[حَمِيدٌ|حَمِيدًا|حَمِيدٍ]=riseup+start
+S دَخَلَ زَيْدٌ [ثُمَّ|أَوْ|لَا] عَمْرٌو=enter+then+man
+S مَاتَ النَّاسُ [حَتَّى|أَمْ|لَا] الْأَنْبِيَاءُ=sunset
+S مَرَرْتُ بِرَجُلٍ أَوِ [امْرَأَةٍ|امْرَأَةٌ|امْرَأَةً]=passby+wife
+S جَاءَنِي إِمَّا زَيْدٌ وَ[إِمَّا|ثُمَّ|بَلْ] عَمْرٌو=twoways+mancome
+S جَاءَ الطُّلَّابُ [فَالْمُعَلِّمُونَ|فَالْمُعَلِّمِينَ|فَالْمُعَلِّمَيْنِ]=runstudents+twoteachers
+X جَاءَ زَيْدٌ ثُمَّ *سَعِيدٌ=Zaid came, then later Sa'eed.=man+then+boy :: F;fa;حرف عطف مبني على الفتح;معطوف مرفوع وعلامة رفعه الضمة
+X قَرَأْتُ كِتَابًا أَوْ *مَجَلَّةً=I read a book or a magazine.=closedbook+magazine :: FT;mf;حرف عطف مبني على السكون;معطوف منصوب وعلامة نصبه الفتحة
+K عَشَرَةٌ|الْعَطْفُ|الْوَاوُ|الْفَاءُ|ثُمَّ وَحَتَّى|أَوْ|إِمَّا
+A و، ف، ثمَّ، حتى، أو، إمّا، أم، لا، بل، لكنْ.
+A ثمَّ joins in order with a delay. فَ joins in order without a delay.
+A It is said twice, and the second comes with the waw: جاءَني إمّا زيدٌ وإمّا عمرٌو.
+== 48
+W شَايٌ=tea=tea
+W قَهْوَةٌ=coffee=coffee
+W أَمْ=or (in a question)=q:whom
+W لَا=no, not=forbidden
+W حَلِيبٌ=milk=milk
+W عَصِيرٌ=juice=juice
+W كُوبٌ=cup=cup
+W بَيْتِي=my house=house@I
+S أَزَيْدٌ عِنْدَكَ [أَمْ|بَلْ|لَكِنْ] عَمْرٌو=?man+husband
+S أَعِنْدَكَ شَايٌ أَمْ *قَهْوَةٌ=?tea+coffee
+S أَقَادِمٌ أَنْتَ أَمْ *مُسَافِرٌ=?mancome+mantravel
+S جَاءَ زَيْدٌ [بَلْ|أَمْ|لَكِنْ] عَمْرٌو=man+husband
+S جَاءَ زَيْدٌ [لَا|أَمْ|لَكِنْ] عَمْرٌو=man+!husband
+S مَا قَامَ زَيْدٌ [لَكِنْ|أَمْ|ثُمَّ] عَمْرٌو=!standing+riseup
+S اِشْتَرَيْتُ الْكِتَابَ لَا *الْقَلَمَ=closedbook+!pen
+X أَمُحَمَّدٌ فِي الْبَيْتِ [أَمْ|بَلْ|لَكِنْ] خَالِدٌ=Is Muhammad in the house, or Khalid?=?boy+brother :: أَ~حرف استفهام مبني على الفتح&مُحَمَّدٌ~mb;H;اسم مجرور بفي، والجار والمجرور متعلقان بمحذوف خبر;حرف عطف مبني على السكون;معطوف مرفوع وعلامة رفعه الضمة
+X رَأَيْتُ سَعِيدًا لَا *حَمِيدًا=I saw Sa'eed, not Hamid.=schoolboy+!brother :: FT;mf;حرف عطف ونفي مبني على السكون;معطوف منصوب وعلامة نصبه الفتحة
+K أَمْ|الشُّرُوطُ|الْجَوَابُ|بَلْ|لَا|لَكِنْ
+A The hamza of questioning comes before it, what follows it is like what follows the hamza, and the questioner knows that one of the two is true.
+A بل turns from the first to the second. لكنْ corrects, and comes after a negation.
+A It denies for the second what was said of the first: جاءَ زيدٌ لا عمرٌو.
+== 49
+W نَعَمْ=yes=like
+W بَلَى=yes, he did (after "not")=answer
+W أَلَا=truly! listen!=listen
+W يَا=O (calling)=callout
+W حِزْبٌ=party, group=team
+W مُفْلِحُونَ=successful (plural)=runstudents
+W هَا=here! look!=pointman
+W أَقْبَلَ=he came forward=mancome
+S أَلَا إِنَّ *حِزْبَ اللَّهِ هُمُ الْمُفْلِحُونَ=jamaah
+S أَمَا إِنَّ الْعِلْمَ *نُورٌ=bookglow
+S [هَا|هَلْ|لَمْ] أَنْتَ تَقْرَأُ=readman@you
+S أَيَا [زَيْدُ|زَيْدٌ|زَيْدًا]=callout+far:man
+S هَيَا [عَلِيُّ|عَلِيٌّ|عَلِيًّا]=callout+far:boy
+S أَزَيْدُ [أَقْبِلْ|أَقْبَلَ|يُقْبِلُ]=near:man
+S أَلَمْ يَقُمْ زَيْدٌ؟ [بَلَى|لَا|أَلَا]=?standing+like
+X أَلَا إِنَّ *الصَّبْرَ جَمِيلٌ=Truly, patience is beautiful.=wait :: حرف تنبيه واستفتاح مبني على السكون;inna;اسم إنَّ منصوب وعلامة نصبه الفتحة;خبر إنَّ مرفوع وعلامة رفعه الضمة
+X أَيَا [مُحَمَّدُ|مُحَمَّدٌ|مُحَمَّدًا]=O Muhammad!=callout+far:schoolboy :: ya;منادى مفرد علم مبني على الضم في محل نصب
+K التَّنْبِيهُ|أَلَا وَأَمَا وَهَا|لِلْقَرِيبِ|لِلْبَعِيدِ|يَا|نَعَمْ|بَلَى|أُخْرَى
+A ألا، أما، ها.
+A The hamza is for the near. أيا and هيا are for the far. يا is for both.
+A نعم agrees with what was said, whether positive or negative. بلى answers a negative question and cancels the negation.
+== 50
+W قَلِيلٌ=little, few=num:2
+W حَيٌّ=alive=plant
+W سَرَّ=it pleased=happy
+W وَدَّ=he wished=wish
+W صَنَعَ=he made, did=potter
+W نَجَاحٌ=success=medal
+W قَرِيبًا=soon=watch
+W عَمِلَ=he worked=worker
+S مَا جَاءَنِي مِنْ *أَحَدٍ=!mancome
+S عَمَّا *قَلِيلٍ=clock
+S اِجْتَهِدْ مَا دُمْتَ *حَيًّا=hardworking@habit
+S يُعْجِبُنِي أَنْ ^تَجْتَهِدَ=like+hardworking
+S يَسُرُّنِي [أَنَّكَ|أَنْتَ|إِنْ] نَاجِحٌ=happy+medal
+S وَدِدْتُ [لَوْ|لَمْ|لَنْ] تَزُورُنِي=wish+visit
+S أَعْجَبَنِي [مَا|لَمْ|لَنْ] صَنَعْتَ=potter
+X مَا حَضَرَ مِنْ *طَالِبٍ=No student attended.=classroom :: ma;F;حرف جر زائد مبني على السكون;فاعل مجرور لفظًا مرفوع محلًا
+X يَسُرُّنِي أَنْ ^تَنْجَحَ=It pleases me that you succeed.=happy+winner :: يَسُرُّ~vr&نِي~النون للوقاية، والياء ضمير متصل في محل نصب مفعول به;حرف مصدري ونصب مبني على السكون;فعل مضارع منصوب بأنْ وعلامة نصبه الفتحة، والمصدر المؤول في محل رفع فاعل
+K الزَّائِدَةُ|سَبْعَةٌ|مَا النَّافِيَةُ|بَعْدَ حَرْفِ الْجَرِّ|مَا وَأَنْ وَأَنَّ وَلَوْ|الْمُؤَوَّلُ
+A إنْ، أنْ، ما، لا، مِن، الباء، اللام.
+A ما، أنْ، أنَّ، لو.
+A Removing it does not change the basic meaning; it is there for emphasis.
+== 51
+W أَرْضٌ=earth, land=earth
+W جَفَّ=it dried up=dryland
+W ذَهَبٌ=gold=gold
+W أَشَارَ=he signalled, pointed=pointman
+W ذَاكَرَ=he revised=homework
+W طَعَامٌ=food=dinner
+W ضَاعَ=he was lost=lost
+W دُرُوسٌ=lessons=lesson
+S [هَلَّا|لَمْ|لَنْ] تَأْكُلُ=dinner
+S [هَلَّا|لَنْ|قَطُّ] أَكْرَمْتَ زَيْدًا=welcome
+S [أَلَّا|لَمْ|لَنْ] تَدْرُسُ=homework
+S لَوْلَا *عَلِيٌّ لَهَلَكَ عُمَرُ=scales
+S لَوْمَا *الْمَطَرُ لَجَفَّتِ الْأَرْضُ=rain+dryland
+S أَشَرْتُ إِلَيْهِ [أَنِ|لَنْ|لَمْ] اجْلِسْ=pointman
+S عِنْدِي عَسْجَدٌ أَيْ *ذَهَبٌ=gold
+X هَلَّا ذَاكَرْتَ [دُرُوسَكَ|دُرُوسُكَ|دُرُوسِكَ]=Why did you not revise your lessons?=lazy+homework :: حرف تحضيض مبني على السكون;FT;دُرُوسَ~مفعول به منصوب وعلامة نصبه الفتحة، وهو مضاف&كَ~ka
+X لَوْلَا *الْمُعَلِّمُ لَضَاعَ الطُّلَّابُ=Were it not for the teacher, the students would have been lost.=mteacher+lost :: حرف امتناع لوجود مبني على السكون;مبتدأ مرفوع وعلامة رفعه الضمة، والخبر محذوف وجوبًا;لَ~اللام واقعة في جواب لولا&ضَاعَ~F;fa
+K التَّحْضِيضُ|مَعْنَاهَا|تَدْخُلُ|لَوْلَا وَلَوْمَا|أَيْ|أَنْ
+A هلّا، ألّا، لولا، لوما.
+A It rebukes: "why did you not?" With a present verb it urges.
+A أي explains a noun (عسجدٌ أي ذهبٌ). أنْ explains a verb that has the sense of saying (أشرتُ إليه أنْ اجلسْ).
+== 52
+W هَلْ=(asks yes or no)=?closedbook
+W قَدْ=has, may=perhaps
+W أَفْلَحَ=he prospered=harvest
+W وَصَلَ=he arrived=airport
+W حُبٌّ=love=heart
+W كَذُوبٌ=liar=liar
+W سُؤَالٌ=question=ask
+W جَوَابٌ=answer=answer
+S قَدْ رَكِبَ *الْأَمِيرُ=prince
+S قَدْ يَصْدُقُ *الْكَذُوبُ=liar+honest
+S قَدْ أَفْلَحَ [الْمُؤْمِنُونَ|الْمُؤْمِنِينَ|الْمُؤْمِنَيْنِ]=jamaah
+S هَلِ الْكِتَابُ *مُفِيدٌ=?closedbook
+S أَتُحِبُّ *الْعِلْمَ=?bookglow
+S هَلْ رَأَيْتَ *زَيْدًا=?see+man
+S أَكَتَبْتَ *الدَّرْسَ=?write
+X قَدْ وَصَلَ *الْمُسَافِرُ=The traveller has arrived.=traveller+airport :: qad;F;fa
+X هَلْ سَافَرَ *خَالِدٌ=Did Khalid travel?=?mantravel :: hal;F;fa
+K قَدْ|التَّحْقِيقُ|مَعَ الْمُضَارِعِ|الْهَمْزَةُ|هَلْ|الْفَرْقُ
+A It confirms the action and brings it close to the present: قد وصلَ المسافرُ.
+A It shows that something happens only sometimes: قد يصدقُ الكذوبُ.
+A Both ask questions. هل is used more with verbal sentences; the hamza is freer and can also be used with أم.
+== 53
+W إِنْ=if=twoways
+W لَوْ=if (it had been)=wish
+W رَسَبَ=he failed=fail
+W نَجَاةٌ=rescue, safety=lifebuoy
+W مَعَ=with=mfriends
+W زِيَارَةٌ=visit=visit
+W سَفَرٌ=journey=ship
+W اِمْتِحَانٌ=exam=test
+S إِنْ زُرْتَنِي [أَكْرَمْتُكَ|أَكْرَمْتُهُ|أَكْرَمُوكَ]=visit+welcome
+S [لَوْ|لَمْ|لَنْ] زُرْتَنِي لَأَكْرَمْتُكَ=visit@past
+S لَوِ اجْتَهَدْتَ [لَنَجَحْتَ|تَنْجَحْ|فَلَنْ]=hardworking+medal
+S [أَمَّا|إِنَّ|لَمْ] زَيْدٌ فَقَائِمٌ=standing
+S أَمَّا الْمُجْتَهِدُ [فَيَنْجَحُ|يَنْجَحْ|فَيَنْجَحَ]=winner
+S لَوْ لَمْ ^تَدْرُسْ لَرَسَبْتَ=!homework+fail
+S إِنْ سَافَرْتَ [سَافَرْتُ|يُسَافِرَ|سَافِرْ] مَعَكَ=travel
+X إِنْ جِئْتَ [جِئْتُ|أَجِيءَ|جَاءَتْ]=If you come, I will come.=mancome*2 :: in;فعل ماضٍ مبني على السكون في محل جزم فعل الشرط، والتاء فاعل;فعل ماضٍ مبني على السكون في محل جزم جواب الشرط، والتاء فاعل
+X أَمَّا الصِّدْقُ [فَنَجَاةٌ|نَجَاةً|فَنَجَاةٍ]=As for truthfulness, it is a rescue.=honest+lifebuoy :: حرف شرط وتفصيل مبني على السكون;mb;فَ~الفاء رابطة لجواب أمّا&نَجَاةٌ~kh
+K إِنْ|لَوْ|أَمَّا|جُمْلَتَانِ|الْفَاءُ|الْقَسَمُ
+A إنْ، لو، أمّا.
+A إنْ is for the future. لو is for the past, and shows that the second did not happen because the first did not.
+A In the answer to أمّا: أمّا زيدٌ فقائمٌ.
+== 54
+W كَلَّا=no! not so!=forbidden
+W أَكَلَتْ=she ate=gbreakfast
+W ذَهَبَتْ=she went=gwalk
+W كَتَبَتْ=she wrote=gwrite
+W مُهْمِلٌ=careless=lazy
+W أَطَاعَ=he obeyed=polite
+W إِنْسَانٌ=human being=man
+W سَوْفَ=will=day:1
+S كَلَّا [سَوْفَ|لَمْ|لَنْ] تَعْلَمُونَ=forbidden+day:1
+S كَلَّا لَا [تُطِعْهُ|تُطِيعُهُ|تُطِيعَهُ]=forbidden
+S [أَكَلَتْ|أَكَلَ|أَكَلُوا] هِنْدُ=gbreakfast
+S [قَامَتْ|قَامَ|قَامُوا] فَاطِمَةُ=womanstand
+S [ذَهَبَتِ|ذَهَبَ|ذَهَبْتِ] الْمَرْأَةُ=gwalk
+S لَمْ يَكُنِ الْوَلَدُ *مُهْمِلًا=!lazy
+S كَلَّا إِنَّ *الْإِنْسَانَ لَيَطْغَى=warn
+X كَلَّا لَا ^تَكْذِبْ=No! Do not lie.=forbidden+!liar :: حرف ردع وزجر مبني على السكون;لا الناهية حرف جزم مبني على السكون;فعل مضارع مجزوم بلا الناهية وعلامة جزمه السكون
+X [كَتَبَتْ|كَتَبَ|كَتَبُوا] سُعَادُ الرِّسَالَةَ=Suad wrote the letter.=gwrite+letter :: Fta;فاعل مرفوع بالضمة، ممنوع من الصرف للعلمية والتأنيث;mf
+K كَلَّا|مَعْنَاهُ|تَاءُ التَّأْنِيثِ|السَّاكِنَةُ|اِلْتِقَاءُ السَّاكِنَيْنِ|الْعَارِضُ
+A It rebukes the speaker and stops him from what he said: "No, not so!"
+A That the subject of the verb is feminine: كتبتْ سعادُ.
+A Because two vowelless letters met, the ta and the lam of المرأة, so the ta takes a kasra to make it easy to say.
+== 55
+W فَرَجٌ=relief=relief
+W عَمِلَ=he worked=work
+W حِينَئِذٍ=at that time, then=clock
+W كُلٌّ=each one=team
+W حَرْفٌ=letter, particle=language
+W جَوَارٍ=young maidens=ffriends
+W قَاضٍ=a judge=judge
+W بَيْتُ شِعْرٍ=a line of poetry=story
+S جَاءَ [زَيْدٌ|زَيْدُ|زَيْدٍ]=mancome
+S جَاءَ [رَجُلٌ|رَجُلًا|رَجُلٍ]=man
+S [صَهٍ|غَاقِ|حَذَارِ] يَا غُلَامُ=quiet+servant
+S [حِينَئِذٍ|لَنْ|لَمْ] جَاءَ الْفَرَجُ=relief
+S [كُلٌّ|كُلًّا|كُلٍّ] يَعْمَلُ عَلَى شَاكِلَتِهِ=work+worker
+S رَأَيْتُ [مُسْلِمَاتٍ|مُسْلِمَاتًا|مُسْلِمَاتٌ]=see+women
+S مَرَرْتُ [بِجَوَارٍ|بِجَوَارًا|بِجَوَارُ]=passby+ffriends
+X حَضَرَ *رَجُلٌ=A man attended.=maninhouse :: F;فاعل مرفوع وعلامة رفعه الضمة، وتنوينه للتمكين
+X مَرَرْتُ [بِقَاضٍ|بِقَاضًا|بِقَاضِيَ]=I passed by a judge.=passby+judge :: FT;بِـ~bi&قَاضٍ~اسم مجرور وعلامة جره الكسرة المقدرة على الياء المحذوفة
+K التَّنْوِينُ|خَاصٌّ بِالِاسْمِ|التَّمْكِينُ|التَّنْكِيرُ|الْعِوَضُ|الْمُقَابَلَةُ|التَّرَنُّمُ
+A A vowelless nun that is heard at the end of a word after its vowel, but is not written as a letter.
+A For declinability (زيدٌ), indefiniteness (صهٍ), compensation (حينئذٍ) and correspondence (مسلماتٌ).
+A The tanween of the sound feminine plural, which matches the nun of the sound masculine plural: مسلماتٌ beside مسلمونَ.
+== 56
+W نَصَرَ=he helped, supported=help
+W أَهْمَلَ=he neglected=forget
+W سَاعَدَ=he assisted=volunteer
+W وَعْدٌ=promise=greet
+W اِسْتَمَعَ=he listened=listen
+W حَفِظَ=he memorised=memorise
+W نَجَاحٌ=success=winner
+W خَاتِمَةٌ=ending, conclusion=sunset
+S [اُكْتُبَنَّ|كَتَبَ|يَكْتُبُ] الدَّرْسَ=must+write
+S [اُكْتُبَنْ|كَتَبَتْ|يَكْتُبُ] يَا زَيْدُ=must+writeman
+S لَا [تَكْذِبَنَّ|تَكْذِبُ|كَذَبَ]=!liar
+S وَاللَّهِ [لَتَنْصُرَنَّ|تَنْصُرْ|نَصَرَ] الْحَقَّ=scales
+S هَلْ [تُسَافِرَنَّ|سَافِرْ|تُسَافِرَ] غَدًا=?travel@fut
+S أَلَا [تَكْتُبَنَّ|كَتَبَ|اُكْتُبْ]=?write
+S [لِيَكْتُبَنَّ|كَتَبَتْ|لَمْ] زَيْدٌ=writeman
+X اِجْتَهِدَنَّ يَا [مُحَمَّدُ|مُحَمَّدٌ|مُحَمَّدًا]=Do work hard, Muhammad!=hardworking :: فعل أمر مبني على الفتح لاتصاله بنون التوكيد، والفاعل ضمير مستتر تقديره أنت;ya;منادى مفرد علم مبني على الضم في محل نصب
+X لَا تُهْمِلَنَّ [دُرُوسَكَ|دُرُوسُكَ|دُرُوسِكَ]=Do not neglect your lessons.=!lazy :: لا الناهية حرف جزم مبني على السكون;فعل مضارع مبني على الفتح لاتصاله بنون التوكيد، في محل جزم;دُرُوسَ~مفعول به منصوب وعلامة نصبه الفتحة، وهو مضاف&كَ~ka
+K نُونُ التَّوْكِيدِ|قِسْمَانِ|الْأَمْرُ|النَّهْيُ|الِاسْتِفْهَامُ|الْعَرْضُ|الْفَتْحُ|الْقَسَمُ
+A A nun added to a command or a present verb for emphasis. It is light (نْ) or heavy (نَّ).
+A In commands, prohibitions, questions, hopes and offers, and the reply to an oath.
+A When the nun joins it directly, the verb is built on the fatha: اكتبَنَّ.

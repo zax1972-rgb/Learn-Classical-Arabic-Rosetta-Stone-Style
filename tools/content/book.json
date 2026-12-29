@@ -1,0 +1,10798 @@
+[
+{
+"n": 1,
+"en": "Definition of Nahw, the Word and its Divisions",
+"ar": "تعريف النحو والكلمة وأقسامها",
+"k": [
+{
+"t": "What is Nahw?",
+"c": [
+[
+"النحو",
+"The discipline",
+"Knowledge of the principles by which the states of word endings are known in the three parts of speech."
+],
+[
+"الإعراب والبناء",
+"Declension & construction",
+"It covers how a word's ending changes (i'rab) or stays fixed (bina'), and how one word is built with another."
+],
+[
+"صون اللسان",
+"The aim",
+"Protecting the tongue from verbal mistakes in the speech of the Arabs."
+]
+]
+},
+{
+"t": "The topics of Nahw",
+"c": [
+[
+"الكلمة",
+"The word",
+"A single expression: a noun, a verb or a particle."
+],
+[
+"الكلام",
+"Speech",
+"At least two words joined by ascription so that the listener can stay silent."
+]
+]
+},
+{
+"t": "The three types of word",
+"c": [
+[
+"الاسم",
+"Noun (ism)",
+"Has a meaning in itself, not tied to a time."
+],
+[
+"الفعل",
+"Verb (fi'l)",
+"Has a meaning in itself, tied to one of the three times."
+],
+[
+"الحرف",
+"Particle (harf)",
+"Has no meaning in itself; its meaning appears with another word."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ زيدٌ",
+"e": "Zaid came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة الظاهرة"
+]
+]
+},
+{
+"a": "ذهبَ محمدٌ إلى المدرسةِ",
+"e": "Muhammad went to the school.",
+"i": [
+[
+"ذهبَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"محمدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"إلى",
+"حرف جر مبني على السكون"
+],
+[
+"المدرسةِ",
+"اسم مجرور بإلى وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "كتبَ الطالبُ الدرسَ",
+"e": "The student wrote the lesson.",
+"i": [
+[
+"كتبَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطالبُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "اللهُ ربُّنا",
+"e": "Allah is our Lord.",
+"i": [
+[
+"اللهُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"ربُّ",
+"خبر مرفوع بالضمة وهو مضاف"
+],
+[
+"نا",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "في البيتِ رجلٌ",
+"e": "In the house is a man.",
+"i": [
+[
+"في",
+"حرف جر مبني على السكون"
+],
+[
+"البيتِ",
+"اسم مجرور بفي وعلامة جره الكسرة"
+],
+[
+"رجلٌ",
+"مبتدأ مؤخر مرفوع، والجار والمجرور خبر مقدم"
+]
+]
+},
+{
+"a": "لن يخرجَ الولدُ",
+"e": "The boy will not go out.",
+"i": [
+[
+"لن",
+"حرف نفي ونصب واستقبال مبني على السكون"
+],
+[
+"يخرجَ",
+"فعل مضارع منصوب بلن وعلامة نصبه الفتحة"
+],
+[
+"الولدُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "قرأتُ كتابًا",
+"e": "I read a book.",
+"i": [
+[
+"قرأ",
+"فعل ماضٍ مبني على السكون لاتصاله بتاء الفاعل"
+],
+[
+"تُ",
+"ضمير متصل مبني على الضم في محل رفع فاعل"
+],
+[
+"كتابًا",
+"مفعول به منصوب وعلامة نصبه الفتحة الظاهرة"
+]
+]
+}
+],
+"q": [
+"Define Nahw and state its aim.",
+"Name the three types of word and give one example of each.",
+"What is the difference between a word (kalimah) and speech (kalam)?"
+],
+"x": [
+"ذهبَ الولدُ إلى السوقِ",
+"لم يكتبْ زيدٌ الرسالةَ"
+]
+},
+{
+"n": 2,
+"en": "Definition of the Noun and the Verb",
+"ar": "تعريف الاسم والفعل",
+"k": [
+{
+"t": "The noun and its signs",
+"c": [
+[
+"الجر",
+"Jarr",
+"It can take the genitive case: بزيدٍ."
+],
+[
+"التنوين",
+"Tanween",
+"It can take nunation: رجلٌ."
+],
+[
+"النداء",
+"Nida'",
+"It can be called: يا زيدُ."
+],
+[
+"أل",
+"The definite article",
+"It can take al: الرجلُ."
+]
+]
+},
+{
+"t": "The verb and its signs",
+"c": [
+[
+"قد",
+"Qad",
+"It can take qad: قد قامَ."
+],
+[
+"السين وسوف",
+"Sin and sawfa",
+"It can take sin or sawfa: سيكتبُ."
+],
+[
+"تاء التأنيث",
+"Feminine ta",
+"An unvowelled feminine ta attaches: كتبتْ."
+],
+[
+"النون",
+"Nun of emphasis",
+"The nun of emphasis attaches: لَيَكتُبَنَّ."
+]
+]
+},
+{
+"t": "Noun versus verb",
+"c": [
+[
+"الاسم",
+"Noun",
+"Its meaning is complete in itself without a time."
+],
+[
+"الفعل",
+"Verb",
+"Its meaning is tied to the past, present or future."
+]
+]
+}
+],
+"s": [
+{
+"a": "الرجلُ في الدارِ",
+"e": "The man is in the house.",
+"i": [
+[
+"الرجلُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"في",
+"حرف جر مبني على السكون"
+],
+[
+"الدارِ",
+"اسم مجرور بفي وعلامة جره الكسرة، والجار والمجرور خبر"
+]
+]
+},
+{
+"a": "هذا كتابٌ جديدٌ",
+"e": "This is a new book.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"كتابٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+],
+[
+"جديدٌ",
+"نعت مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "قد نجحَ الطالبُ",
+"e": "The student has succeeded.",
+"i": [
+[
+"قد",
+"حرف تحقيق مبني على السكون"
+],
+[
+"نجحَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطالبُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "سوف يكتبُ الدرسَ",
+"e": "He will write the lesson.",
+"i": [
+[
+"سوف",
+"حرف استقبال مبني على الفتح"
+],
+[
+"يكتبُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "كتبتْ فاطمةُ رسالةً",
+"e": "Fatimah wrote a letter.",
+"i": [
+[
+"كتبتْ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث ساكنة"
+],
+[
+"فاطمةُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"رسالةً",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "محمدٌ يقرأُ الكتابَ",
+"e": "Muhammad reads the book.",
+"i": [
+[
+"محمدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"يقرأُ",
+"فعل مضارع مرفوع، والفاعل ضمير مستتر تقديره هو"
+],
+[
+"الكتابَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "يا ولدُ اقرأْ",
+"e": "O boy, read!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"ولدُ",
+"منادى مفرد مبني على الضم في محل نصب"
+],
+[
+"اقرأْ",
+"فعل أمر مبني على السكون، والفاعل ضمير مستتر تقديره أنت"
+]
+]
+}
+],
+"q": [
+"State four signs of the noun.",
+"State four signs of the verb.",
+"Why is كتبتْ a verb and not a noun?"
+],
+"x": [
+"سيقومُ الرجلُ",
+"قد جاءَ المعلمُ"
+]
+},
+{
+"n": 3,
+"en": "Definition of the Particle and the Meaning of Speech",
+"ar": "تعريف الحرف ومعنى الكلام",
+"k": [
+{
+"t": "The particle (harf)",
+"c": [
+[
+"الحرف",
+"Definition",
+"A word with no meaning in itself; it signifies a meaning in other than itself, like min and ila."
+],
+[
+"علاماته",
+"Its signs",
+"It accepts neither attribution nor the signs of the noun or the verb."
+],
+[
+"فوائده",
+"Its benefits",
+"It links noun to noun, noun to verb, or one sentence to another."
+]
+]
+},
+{
+"t": "Speech (kalam)",
+"c": [
+[
+"الكلام",
+"Definition",
+"An expression of at least two words joined by ascription (isnad)."
+],
+[
+"الإسناد",
+"Ascription",
+"Linking one word to another so that the listener can remain silent."
+]
+]
+},
+{
+"t": "Two kinds of sentence",
+"c": [
+[
+"الجملة الاسمية",
+"Nominal",
+"Made of two nouns: زيدٌ قائمٌ."
+],
+[
+"الجملة الفعلية",
+"Verbal",
+"Made of a verb and a noun: قامَ زيدٌ."
+]
+]
+}
+],
+"s": [
+{
+"a": "سافرتُ من البصرةِ إلى الكوفةِ",
+"e": "I traveled from Basrah to Kufah.",
+"i": [
+[
+"سافرتُ",
+"فعل ماضٍ مبني على السكون، والتاء ضمير متصل فاعل"
+],
+[
+"من",
+"حرف جر مبني على السكون"
+],
+[
+"البصرةِ",
+"اسم مجرور بمن وعلامة جره الكسرة"
+],
+[
+"إلى",
+"حرف جر مبني على السكون"
+],
+[
+"الكوفةِ",
+"اسم مجرور بإلى وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "كتبتُ بالقلمِ",
+"e": "I wrote with the pen.",
+"i": [
+[
+"كتبتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"القلمِ",
+"اسم مجرور بالباء وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "زيدٌ في الدارِ",
+"e": "Zaid is in the house.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"في",
+"حرف جر مبني على السكون"
+],
+[
+"الدارِ",
+"اسم مجرور بفي، والجار والمجرور متعلقان بمحذوف خبر"
+]
+]
+},
+{
+"a": "إنْ جاءَ سعيدٌ أكرمتُهُ",
+"e": "If Sa'eed comes, I will honor him.",
+"i": [
+[
+"إنْ",
+"حرف شرط جازم مبني على السكون"
+],
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح في محل جزم فعل الشرط"
+],
+[
+"سعيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"أكرمتُهُ",
+"فعل وفاعل ومفعول به، والجملة في محل جزم جواب الشرط"
+]
+]
+},
+{
+"a": "قامَ زيدٌ",
+"e": "Zaid stood. (verbal sentence)",
+"i": [
+[
+"قامَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "زيدٌ قائمٌ",
+"e": "Zaid is standing. (nominal sentence)",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"قائمٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "هل جاءَ خالدٌ",
+"e": "Did Khalid come?",
+"i": [
+[
+"هل",
+"حرف استفهام مبني على السكون لا محل له"
+],
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"خالدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"Define the particle and give two examples.",
+"Define speech and explain ascription.",
+"What are the two kinds of sentence?"
+],
+"x": [
+"ذهبتُ إلى المسجدِ",
+"هل نجحَ الطالبُ"
+]
+},
+{
+"n": 4,
+"en": "The Declinable Noun and Types of I'rab",
+"ar": "الاسم المعرب وأنواع الإعراب",
+"k": [
+{
+"t": "Two kinds of noun",
+"c": [
+[
+"المعرب",
+"Declinable (mu'rab)",
+"Its ending changes with the change of the governing word, like زيدٌ، زيدًا، زيدٍ."
+],
+[
+"المبني",
+"Indeclinable (mabni)",
+"Its ending stays fixed whatever governs it, like هذا and من."
+]
+]
+},
+{
+"t": "What is i'rab?",
+"c": [
+[
+"العامل",
+"The governor",
+"A change in the governing word changes the ending of the noun."
+],
+[
+"لفظي",
+"Literal change",
+"The change shows on the ending: جاءَ زيدٌ، رأيتُ زيدًا."
+],
+[
+"تقديري",
+"Estimated change",
+"The change is only understood, as with a noun ending in alif: جاءَ الفتى."
+]
+]
+},
+{
+"t": "The three cases of the noun",
+"c": [
+[
+"الرفع",
+"Rafa' (nominative)",
+"Marked by the damma."
+],
+[
+"النصب",
+"Nasb (accusative)",
+"Marked by the fatha."
+],
+[
+"الجر",
+"Jarr (genitive)",
+"Marked by the kasra."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ زيدٌ",
+"e": "Zaid came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة الظاهرة"
+]
+]
+},
+{
+"a": "رأيتُ زيدًا",
+"e": "I saw Zaid.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء ضمير متصل فاعل"
+],
+[
+"زيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة الظاهرة"
+]
+]
+},
+{
+"a": "مررتُ بزيدٍ",
+"e": "I passed by Zaid.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"زيدٍ",
+"اسم مجرور بالباء وعلامة جره الكسرة الظاهرة"
+]
+]
+},
+{
+"a": "جاءَ الفتى",
+"e": "The youth came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الفتى",
+"فاعل مرفوع وعلامة رفعه الضمة المقدرة على الألف منع من ظهورها التعذر"
+]
+]
+},
+{
+"a": "رأيتُ الفتى",
+"e": "I saw the youth.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"الفتى",
+"مفعول به منصوب وعلامة نصبه الفتحة المقدرة على الألف للتعذر"
+]
+]
+},
+{
+"a": "مررتُ بالفتى",
+"e": "I passed by the youth.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"الفتى",
+"اسم مجرور وعلامة جره الكسرة المقدرة على الألف للتعذر"
+]
+]
+},
+{
+"a": "جاءَ القاضي",
+"e": "The judge came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"القاضي",
+"فاعل مرفوع وعلامة رفعه الضمة المقدرة على الياء استثقالًا"
+]
+]
+}
+],
+"q": [
+"What is a declinable noun? Give an example.",
+"What is the difference between literal and estimated i'rab?",
+"Name the three cases of the noun and their main signs."
+],
+"x": [
+"مررتُ بالقاضي",
+"رأيتُ محمدًا"
+]
+},
+{
+"n": 5,
+"en": "The Remaining Types of I'rab of Nouns",
+"ar": "بقية أنواع إعراب الاسم",
+"k": [
+{
+"t": "Nouns raised by something other than the damma",
+"c": [
+[
+"المثنى",
+"The dual",
+"Raised by the alif: جاءَ المسلمانِ."
+],
+[
+"جمع المذكر",
+"Sound masculine plural",
+"Raised by the waw: جاءَ المسلمونَ."
+],
+[
+"الأسماء الخمسة",
+"The five nouns",
+"Raised by the waw: جاءَ أبوكَ."
+]
+]
+},
+{
+"t": "Nouns put in the accusative",
+"c": [
+[
+"الياء",
+"Ya for dual and plural",
+"The dual and the sound masculine plural take the ya."
+],
+[
+"الألف",
+"Alif for the five nouns",
+"رأيتُ أخاكَ."
+],
+[
+"الكسرة",
+"Kasra for the sound feminine plural",
+"رأيتُ المسلماتِ."
+]
+]
+},
+{
+"t": "Nouns put in the genitive",
+"c": [
+[
+"الياء",
+"Ya",
+"The dual, the sound masculine plural and the five nouns: مررتُ بأبيكَ."
+],
+[
+"الفتحة",
+"Fatha for the diptote",
+"مررتُ بأحمدَ."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ المسلمانِ",
+"e": "The two Muslims came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"المسلمانِ",
+"فاعل مرفوع وعلامة رفعه الألف لأنه مثنى، والنون عوض عن التنوين"
+]
+]
+},
+{
+"a": "رأيتُ المسلمَيْنِ",
+"e": "I saw the two Muslims.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"المسلمَيْنِ",
+"مفعول به منصوب وعلامة نصبه الياء لأنه مثنى"
+]
+]
+},
+{
+"a": "جاءَ المسلمونَ",
+"e": "The Muslims came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"المسلمونَ",
+"فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "مررتُ بالمسلمينَ",
+"e": "I passed by the Muslims.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"المسلمينَ",
+"اسم مجرور وعلامة جره الياء لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "رأيتُ المسلماتِ",
+"e": "I saw the Muslim women.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"المسلماتِ",
+"مفعول به منصوب وعلامة نصبه الكسرة نيابة عن الفتحة لأنه جمع مؤنث سالم"
+]
+]
+},
+{
+"a": "جاءَ أبوكَ",
+"e": "Your father came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"أبو",
+"فاعل مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "رأيتُ أخاكَ",
+"e": "I saw your brother.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"أخا",
+"مفعول به منصوب وعلامة نصبه الألف لأنه من الأسماء الخمسة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+}
+],
+"q": [
+"Which nouns are raised by the alif and by the waw?",
+"List the five nouns.",
+"What marks the accusative of the sound feminine plural?"
+],
+"x": [
+"مررتُ بأبيكَ",
+"جاءَ المعلمونَ"
+]
+},
+{
+"n": 6,
+"en": "Fully-Declinable and Partially-Declinable Nouns",
+"ar": "المنصرف وغير المنصرف",
+"k": [
+{
+"t": "Munsarif and ghayr munsarif",
+"c": [
+[
+"المنصرف",
+"Fully declinable",
+"Takes tanween and all three cases: رجلٌ، رجلًا، رجلٍ."
+],
+[
+"غير المنصرف",
+"Partially declinable",
+"Takes no tanween and, in the genitive, takes the fatha instead of the kasra."
+]
+]
+},
+{
+"t": "The rule of the diptote",
+"c": [
+[
+"لا تنوين",
+"No tanween",
+"جاءَ أحمدُ, with a damma only."
+],
+[
+"الجر بالفتحة",
+"Fatha in jarr",
+"مررتُ بأحمدَ."
+],
+[
+"أل والإضافة",
+"With al or idafah",
+"With the definite article or as first term of an idafah, the kasra returns: بالأحمدِ."
+]
+]
+},
+{
+"t": "Why a noun is prevented",
+"c": [
+[
+"علتان",
+"Two causes",
+"Two causes from the nine, such as proper-name status plus the form of a verb."
+],
+[
+"علة واحدة",
+"One cause",
+"One cause that stands for two, such as the alif of feminization or the plural form مساجد."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ أحمدُ",
+"e": "Ahmad came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"أحمدُ",
+"فاعل مرفوع وعلامة رفعه الضمة، ممنوع من الصرف للعلمية ووزن الفعل"
+]
+]
+},
+{
+"a": "مررتُ بأحمدَ",
+"e": "I passed by Ahmad.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"أحمدَ",
+"اسم مجرور وعلامة جره الفتحة نيابة عن الكسرة لأنه ممنوع من الصرف"
+]
+]
+},
+{
+"a": "رأيتُ أحمدَ",
+"e": "I saw Ahmad.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"أحمدَ",
+"مفعول به منصوب وعلامة نصبه الفتحة، وهو ممنوع من الصرف"
+]
+]
+},
+{
+"a": "مررتُ بالأحمدِ",
+"e": "I passed by al-Ahmad.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"الأحمدِ",
+"اسم مجرور وعلامة جره الكسرة لأنه دخلت عليه أل فلم يمنع من الصرف"
+]
+]
+},
+{
+"a": "جاءَتْ فاطمةُ",
+"e": "Fatimah came.",
+"i": [
+[
+"جاءَتْ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث ساكنة"
+],
+[
+"فاطمةُ",
+"فاعل مرفوع بالضمة، ممنوع من الصرف للعلمية والتأنيث"
+]
+]
+},
+{
+"a": "صلّيتُ في مساجدَ",
+"e": "I prayed in mosques.",
+"i": [
+[
+"صلّيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"في",
+"حرف جر مبني على السكون"
+],
+[
+"مساجدَ",
+"اسم مجرور بالفتحة نيابة عن الكسرة، ممنوع من الصرف لأنه صيغة منتهى الجموع"
+]
+]
+},
+{
+"a": "هذا إبراهيمُ",
+"e": "This is Ibrahim.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"إبراهيمُ",
+"خبر مرفوع بالضمة، ممنوع من الصرف للعلمية والعجمة"
+]
+]
+}
+],
+"q": [
+"What is the difference between munsarif and ghayr munsarif?",
+"What happens to the diptote in the genitive?",
+"When does a diptote take the kasra again?"
+],
+"x": [
+"مررتُ بعثمانَ",
+"جاءَتْ زينبُ"
+]
+},
+{
+"n": 7,
+"en": "Remaining Causes Preventing Full-Declension",
+"ar": "بقية أسباب منع الصرف",
+"k": [
+{
+"t": "Causes tied to the name",
+"c": [
+[
+"العلمية",
+"Proper name",
+"A proper name joined with a second cause is a diptote: عمرُ، عثمانُ، فاطمةُ."
+],
+[
+"العدل",
+"Deviation ('adl)",
+"A name turned from its original form, like عمر and زفر."
+],
+[
+"التركيب المزجي",
+"Compound name",
+"Two words blended into one name, like بعلبك."
+]
+]
+},
+{
+"t": "Causes tied to the form",
+"c": [
+[
+"الألف والنون",
+"Added alif and nun",
+"As in عثمان and سكران."
+],
+[
+"وزن الفعل",
+"Form of a verb",
+"As in أحمد and أكرم."
+],
+[
+"الوصفية",
+"Adjective",
+"An adjective on a verb form or with alif and nun is a diptote: أحمر، سكران."
+]
+]
+},
+{
+"t": "Feminine endings and plurals",
+"c": [
+[
+"التأنيث",
+"Femininity",
+"The alif of feminization or a name ending in ta marbuta: حمراء، فاطمة."
+],
+[
+"منتهى الجموع",
+"Limit plural",
+"The plural form مفاعل or مفاعيل: مساجد، مصابيح."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ عمرُ",
+"e": "Umar came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"عمرُ",
+"فاعل مرفوع بالضمة، ممنوع من الصرف للعلمية والعدل"
+]
+]
+},
+{
+"a": "رأيتُ عثمانَ",
+"e": "I saw Uthman.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"عثمانَ",
+"مفعول به منصوب بالفتحة، ممنوع من الصرف للعلمية والألف والنون الزائدتين"
+]
+]
+},
+{
+"a": "مررتُ ببعلبكَّ",
+"e": "I passed by Baalbek.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"بعلبكَّ",
+"اسم مجرور وعلامة جره الفتحة نيابة عن الكسرة، ممنوع من الصرف للعلمية والتركيب المزجي"
+]
+]
+},
+{
+"a": "جاءَ رجلٌ أحمرُ",
+"e": "A red man came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"رجلٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"أحمرُ",
+"نعت مرفوع بالضمة، ممنوع من الصرف للوصفية ووزن الفعل"
+]
+]
+},
+{
+"a": "رأيتُ رجلًا سكرانَ",
+"e": "I saw a drunk man.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"رجلًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"سكرانَ",
+"نعت منصوب بالفتحة، ممنوع من الصرف للوصفية والألف والنون الزائدتين"
+]
+]
+},
+{
+"a": "هذهِ صحراءُ واسعةٌ",
+"e": "This is a vast desert.",
+"i": [
+[
+"هذهِ",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"صحراءُ",
+"خبر مرفوع بالضمة، ممنوع من الصرف لألف التأنيث الممدودة"
+],
+[
+"واسعةٌ",
+"نعت مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "نظرتُ إلى زهرةٍ حمراءَ",
+"e": "I looked at a red flower.",
+"i": [
+[
+"نظرتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"إلى",
+"حرف جر مبني على السكون"
+],
+[
+"زهرةٍ",
+"اسم مجرور وعلامة جره الكسرة"
+],
+[
+"حمراءَ",
+"نعت مجرور بالفتحة نيابة عن الكسرة، ممنوع من الصرف لألف التأنيث الممدودة"
+]
+]
+}
+],
+"q": [
+"List the causes that prevent full declension.",
+"Why is عثمان a diptote?",
+"Why is أحمر a diptote when used as an adjective?"
+],
+"x": [
+"مررتُ بعمرَ",
+"رأيتُ رجلًا غضبانَ"
+]
+},
+{
+"n": 8,
+"en": "Nominative Nouns: The Verbal Subject and Proxy-Subject",
+"ar": "المرفوعات: الفاعل ونائب الفاعل",
+"k": [
+{
+"t": "The verbal subject (fa'il)",
+"c": [
+[
+"الفاعل",
+"Definition",
+"A nominative noun that comes after an active verb and does the action."
+],
+[
+"الترتيب",
+"Order",
+"The verb comes first, then the subject, then the object: كتبَ الطالبُ الدرسَ."
+],
+[
+"الضمير",
+"Hidden subject",
+"The subject may be a hidden pronoun, as in يكتبُ meaning he writes."
+]
+]
+},
+{
+"t": "The proxy-subject (na'ib fa'il)",
+"c": [
+[
+"المبني للمجهول",
+"Passive verb",
+"When the doer is dropped, the verb is made passive."
+],
+[
+"نائب الفاعل",
+"Proxy-subject",
+"The object takes the place of the subject and becomes nominative: ضُرِبَ زيدٌ."
+],
+[
+"الصيغة",
+"The form",
+"Past: damma on the first letter, kasra before the last. Present: damma first, fatha before the last."
+]
+]
+}
+],
+"s": [
+{
+"a": "قامَ زيدٌ",
+"e": "Zaid stood up.",
+"i": [
+[
+"قامَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "يكتبُ الطالبُ الدرسَ",
+"e": "The student writes the lesson.",
+"i": [
+[
+"يكتبُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة"
+],
+[
+"الطالبُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "جاءَ المسلمونَ",
+"e": "The Muslims came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"المسلمونَ",
+"فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "ضُرِبَ زيدٌ",
+"e": "Zaid was struck.",
+"i": [
+[
+"ضُرِبَ",
+"فعل ماضٍ مبني للمجهول، مبني على الفتح"
+],
+[
+"زيدٌ",
+"نائب فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "يُكتَبُ الدرسُ",
+"e": "The lesson is written.",
+"i": [
+[
+"يُكتَبُ",
+"فعل مضارع مبني للمجهول، مرفوع وعلامة رفعه الضمة"
+],
+[
+"الدرسُ",
+"نائب فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "فُتِحَ البابُ",
+"e": "The door was opened.",
+"i": [
+[
+"فُتِحَ",
+"فعل ماضٍ مبني للمجهول، مبني على الفتح"
+],
+[
+"البابُ",
+"نائب فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "نجحَ الطالبانِ",
+"e": "The two students succeeded.",
+"i": [
+[
+"نجحَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطالبانِ",
+"فاعل مرفوع وعلامة رفعه الألف لأنه مثنى"
+]
+]
+}
+],
+"q": [
+"Define the verbal subject.",
+"What is the proxy-subject and when is it used?",
+"How is the past passive verb formed?"
+],
+"x": [
+"كُسِرَ الزجاجُ",
+"حضرَ المعلمونَ"
+]
+},
+{
+"n": 9,
+"en": "Nominative Nouns: The Subject and Predicate",
+"ar": "المرفوعات: المبتدأ والخبر",
+"k": [
+{
+"t": "The mubtada' and the khabar",
+"c": [
+[
+"المبتدأ",
+"Subject (mubtada')",
+"A nominative noun at the start of the sentence, free of verbal governors."
+],
+[
+"الخبر",
+"Predicate (khabar)",
+"The nominative word that completes the meaning of the subject: زيدٌ قائمٌ."
+]
+]
+},
+{
+"t": "Kinds of khabar",
+"c": [
+[
+"مفرد",
+"A single word",
+"الطالبُ مجتهدٌ."
+],
+[
+"جملة",
+"A sentence",
+"A verbal or nominal sentence in place of nominative: زيدٌ يقرأُ."
+],
+[
+"شبه جملة",
+"Prepositional or adverbial",
+"العلمُ في الصدورِ."
+]
+]
+},
+{
+"t": "Order and agreement",
+"c": [
+[
+"المطابقة",
+"Agreement",
+"The single-word khabar agrees with the subject in number and gender."
+],
+[
+"التقديم",
+"Fronting",
+"The khabar may come first when it is a phrase and the subject is indefinite: عندَ زيدٍ كتابٌ."
+]
+]
+}
+],
+"s": [
+{
+"a": "زيدٌ قائمٌ",
+"e": "Zaid is standing.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"قائمٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "الطالبانِ مجتهدانِ",
+"e": "The two students are diligent.",
+"i": [
+[
+"الطالبانِ",
+"مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى"
+],
+[
+"مجتهدانِ",
+"خبر مرفوع وعلامة رفعه الألف لأنه مثنى"
+]
+]
+},
+{
+"a": "المسلمونَ صادقونَ",
+"e": "The Muslims are truthful.",
+"i": [
+[
+"المسلمونَ",
+"مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+],
+[
+"صادقونَ",
+"خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "زيدٌ يقرأُ",
+"e": "Zaid is reading.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"يقرأُ",
+"فعل مضارع مرفوع، والفاعل ضمير مستتر تقديره هو، والجملة في محل رفع خبر"
+]
+]
+},
+{
+"a": "العلمُ في الصدورِ",
+"e": "Knowledge is in the hearts.",
+"i": [
+[
+"العلمُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"في",
+"حرف جر مبني على السكون"
+],
+[
+"الصدورِ",
+"اسم مجرور بفي، والجار والمجرور متعلقان بمحذوف خبر"
+]
+]
+},
+{
+"a": "عندَ زيدٍ كتابٌ",
+"e": "Zaid has a book.",
+"i": [
+[
+"عندَ",
+"ظرف مكان منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"زيدٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+],
+[
+"كتابٌ",
+"مبتدأ مؤخر مرفوع، والظرف متعلق بمحذوف خبر مقدم"
+]
+]
+},
+{
+"a": "أبوكَ كريمٌ",
+"e": "Your father is generous.",
+"i": [
+[
+"أبو",
+"مبتدأ مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+],
+[
+"كريمٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"Define the mubtada' and the khabar.",
+"Name the three kinds of khabar.",
+"When may the khabar come before the mubtada'?"
+],
+"x": [
+"المعلمانِ حاضرانِ",
+"الكتابُ على المكتبِ"
+]
+},
+{
+"n": 10,
+"en": "The Remaining Nominative Nouns",
+"ar": "بقية المرفوعات",
+"k": [
+{
+"t": "Kana and her sisters",
+"c": [
+[
+"كان وأخواتها",
+"Defective verbs",
+"They enter upon the subject and predicate, keep the subject nominative as their noun and make the predicate accusative."
+],
+[
+"اسم كان",
+"Noun of kana",
+"Nominative: كانَ زيدٌ قائمًا."
+],
+[
+"أخواتها",
+"Her sisters",
+"أصبحَ، أمسى، ظلَّ، صارَ، ليسَ and others."
+]
+]
+},
+{
+"t": "Inna and her sisters",
+"c": [
+[
+"إنَّ وأخواتها",
+"Particles",
+"They enter upon the subject and predicate, making the subject accusative as their noun."
+],
+[
+"خبر إنَّ",
+"Khabar of inna",
+"Stays nominative: إنَّ اللهَ غفورٌ."
+],
+[
+"أخواتها",
+"Her sisters",
+"أنَّ، كأنَّ، لكنَّ، ليتَ، لعلَّ."
+]
+]
+},
+{
+"t": "Ma, la and la of negation",
+"c": [
+[
+"ما ولا",
+"Resembling laysa",
+"They act like laysa: the noun is nominative and the khabar is accusative."
+],
+[
+"لا النافية للجنس",
+"La of total negation",
+"It denies the khabar for the whole class: its noun is built on the fatha, and its khabar is nominative."
+]
+]
+}
+],
+"s": [
+{
+"a": "كانَ زيدٌ قائمًا",
+"e": "Zaid was standing.",
+"i": [
+[
+"كانَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"زيدٌ",
+"اسم كان مرفوع وعلامة رفعه الضمة"
+],
+[
+"قائمًا",
+"خبر كان منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "أصبحَ الجوُّ باردًا",
+"e": "The weather became cold.",
+"i": [
+[
+"أصبحَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"الجوُّ",
+"اسم أصبح مرفوع وعلامة رفعه الضمة"
+],
+[
+"باردًا",
+"خبر أصبح منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ليسَ الكسولُ ناجحًا",
+"e": "The lazy one is not successful.",
+"i": [
+[
+"ليسَ",
+"فعل ماضٍ ناقص جامد مبني على الفتح"
+],
+[
+"الكسولُ",
+"اسم ليس مرفوع وعلامة رفعه الضمة"
+],
+[
+"ناجحًا",
+"خبر ليس منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "إنَّ اللهَ غفورٌ",
+"e": "Indeed Allah is Forgiving.",
+"i": [
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"اللهَ",
+"اسم إنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"غفورٌ",
+"خبر إنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "لعلَّ الغائبَ قادمٌ",
+"e": "Perhaps the absent one is coming.",
+"i": [
+[
+"لعلَّ",
+"حرف ترجٍّ ونصب مبني على الفتح"
+],
+[
+"الغائبَ",
+"اسم لعل منصوب وعلامة نصبه الفتحة"
+],
+[
+"قادمٌ",
+"خبر لعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ما زيدٌ قائمًا",
+"e": "Zaid is not standing.",
+"i": [
+[
+"ما",
+"حرف نفي مشبه بليس مبني على السكون لا محل له"
+],
+[
+"زيدٌ",
+"اسم ما مرفوع وعلامة رفعه الضمة"
+],
+[
+"قائمًا",
+"خبر ما منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "لا رجلَ في الدارِ",
+"e": "There is no man in the house.",
+"i": [
+[
+"لا",
+"حرف نفي للجنس مبني على السكون"
+],
+[
+"رجلَ",
+"اسم لا مبني على الفتح في محل نصب"
+],
+[
+"في الدارِ",
+"جار ومجرور متعلقان بمحذوف في محل رفع خبر لا"
+]
+]
+}
+],
+"q": [
+"Which verbs are the sisters of kana?",
+"What does inna do to the subject and predicate?",
+"How does la of total negation differ from ma?"
+],
+"x": [
+"كانَ الجوُّ جميلًا",
+"إنَّ العلمَ نورٌ"
+]
+},
+{
+"n": 11,
+"en": "Accusative Nouns: The Absolute and Direct Objects",
+"ar": "المنصوبات: المفعول المطلق والمفعول به",
+"k": [
+{
+"t": "The twelve accusatives",
+"c": [
+[
+"المنصوبات",
+"The list",
+"The book lists twelve kinds of accusative noun, among them the objects, the circumstantial accusative, the specification and the exception."
+],
+[
+"أولها",
+"This lesson",
+"We start with the absolute object (maf'ul mutlaq) and the direct object (maf'ul bihi)."
+]
+]
+},
+{
+"t": "The absolute object (maf'ul mutlaq)",
+"c": [
+[
+"المصدر",
+"Verbal noun",
+"A verbal noun taken from the verb's own root: ضربتُ ضربًا."
+],
+[
+"للتوكيد",
+"Emphasis",
+"Mentioned to confirm the verb."
+],
+[
+"للنوع والعدد",
+"Type or number",
+"To show the type, as سرتُ سيرًا سريعًا, or the number, as ضربتُ ضربتينِ."
+]
+]
+},
+{
+"t": "The direct object (maf'ul bihi)",
+"c": [
+[
+"المفعول به",
+"Definition",
+"The noun on which the subject's action falls: أكرمتُ زيدًا."
+],
+[
+"التقديم",
+"Fronting",
+"It may come before its subject."
+],
+[
+"الحذف",
+"Eliding the verb",
+"The verb may be dropped when it is clear, as in the reply: خيرًا."
+]
+]
+}
+],
+"s": [
+{
+"a": "ضربتُ زيدًا ضربًا",
+"e": "I struck Zaid a striking.",
+"i": [
+[
+"ضربتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"زيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"ضربًا",
+"مفعول مطلق منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "فرحَ الطفلُ فرحًا",
+"e": "The child rejoiced greatly.",
+"i": [
+[
+"فرحَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطفلُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"فرحًا",
+"مفعول مطلق منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "أكرمتُ زيدًا",
+"e": "I honored Zaid.",
+"i": [
+[
+"أكرمتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"زيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "قرأَ الطالبُ الكتابَ",
+"e": "The student read the book.",
+"i": [
+[
+"قرأَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطالبُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"الكتابَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "سرتُ سيرًا سريعًا",
+"e": "I walked a quick walk.",
+"i": [
+[
+"سرتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"سيرًا",
+"مفعول مطلق منصوب وعلامة نصبه الفتحة"
+],
+[
+"سريعًا",
+"نعت منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ضربتُ ضربتينِ",
+"e": "I struck two strikes.",
+"i": [
+[
+"ضربتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"ضربتينِ",
+"مفعول مطلق منصوب وعلامة نصبه الياء لأنه مثنى"
+]
+]
+},
+{
+"a": "يحبُّ المؤمنونَ اللهَ",
+"e": "The believers love Allah.",
+"i": [
+[
+"يحبُّ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة"
+],
+[
+"المؤمنونَ",
+"فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+],
+[
+"اللهَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"Define the absolute object and give its three purposes.",
+"Define the direct object.",
+"Can the direct object come before the subject?"
+],
+"x": [
+"شكرتُ المعلمَ شكرًا",
+"فتحَ الولدُ البابَ"
+]
+},
+{
+"n": 12,
+"en": "Accusative Nouns: The Vocative",
+"ar": "المنصوبات: المنادى",
+"k": [
+{
+"t": "What is the vocative (munada)?",
+"c": [
+[
+"المنادى",
+"Definition",
+"A noun called by a vocative particle, such as يا."
+],
+[
+"حرف النداء",
+"The particle",
+"The particle stands in place of the verb أدعو, and may sometimes be dropped."
+]
+]
+},
+{
+"t": "Divisions of the munada",
+"c": [
+[
+"المفرد العلم",
+"Single, definite",
+"Built on what it is raised with, in the position of accusative: يا زيدُ."
+],
+[
+"المضاف",
+"Idafah",
+"Accusative: يا عبدَ اللهِ."
+],
+[
+"النكرة",
+"Indefinite",
+"Unspecified: accusative, يا غافلًا."
+]
+]
+},
+{
+"t": "Special cases",
+"c": [
+[
+"أيها",
+"Ayyuha",
+"To call a noun with al: يا أيها الناسُ."
+],
+[
+"الترخيم",
+"Contraction",
+"Dropping the last letter of a noun for lightness, as يا مالِ for يا مالك."
+]
+]
+}
+],
+"s": [
+{
+"a": "يا زيدُ",
+"e": "O Zaid!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"زيدُ",
+"منادى مفرد علم مبني على الضم في محل نصب"
+]
+]
+},
+{
+"a": "يا عبدَ اللهِ",
+"e": "O servant of Allah!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"عبدَ",
+"منادى منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"اللهِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "يا طالعًا جبلًا",
+"e": "O one climbing a mountain!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"طالعًا",
+"منادى شبيه بالمضاف منصوب وعلامة نصبه الفتحة"
+],
+[
+"جبلًا",
+"مفعول به لاسم الفاعل منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "يا رجلانِ",
+"e": "O two men!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"رجلانِ",
+"منادى مبني على الألف لأنه مثنى، في محل نصب"
+]
+]
+},
+{
+"a": "يا معلمونَ",
+"e": "O teachers!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"معلمونَ",
+"منادى مبني على الواو لأنه جمع مذكر سالم، في محل نصب"
+]
+]
+},
+{
+"a": "يا غافلًا تنبّهْ",
+"e": "O heedless one, wake up!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"غافلًا",
+"منادى نكرة غير مقصودة منصوب وعلامة نصبه الفتحة"
+],
+[
+"تنبّهْ",
+"فعل أمر مبني على السكون، والفاعل ضمير مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "يا أيها الناسُ",
+"e": "O people!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"أيُّ",
+"منادى مفرد مبني على الضم في محل نصب"
+],
+[
+"ها",
+"حرف تنبيه مبني على السكون"
+],
+[
+"الناسُ",
+"نعت لأيّ مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"Define the munada and name its particle.",
+"How is يا زيدُ different from يا عبدَ اللهِ in i'rab?",
+"What is contraction (tarkhim)?"
+],
+"x": [
+"يا محمدُ",
+"يا طالبَ العلمِ"
+]
+},
+{
+"n": 13,
+"en": "Accusative Nouns: Adverb, Purpose and Accompaniment",
+"ar": "المنصوبات: المفعول فيه ولأجله ومعه",
+"k": [
+{
+"t": "The adverb (maf'ul fihi)",
+"c": [
+[
+"المفعول فيه",
+"Definition",
+"The noun in which an action occurs, in terms of time or place."
+],
+[
+"ظرف الزمان",
+"Adverb of time",
+"Accusative on the understanding of fi: سافرتُ يومَ الجمعةِ."
+],
+[
+"ظرف المكان",
+"Adverb of place",
+"جلستُ أمامَكَ. A noun of place that is not vague needs the particle fi: جلستُ في البيتِ."
+]
+]
+},
+{
+"t": "The purpose (maf'ul lahu)",
+"c": [
+[
+"المفعول له",
+"Definition",
+"The noun for the sake of which the preceding action occurs."
+],
+[
+"العلة",
+"The reason",
+"It states why the action was done: ضربتُ الولدَ تأديبًا."
+],
+[
+"النصب",
+"Case",
+"It is accusative and indefinite: جئتُ طلبًا للعلمِ."
+]
+]
+},
+{
+"t": "The accompaniment (maf'ul ma'ahu)",
+"c": [
+[
+"المفعول معه",
+"Definition",
+"The noun after the waw meaning with, showing who accompanied the action."
+],
+[
+"واو المعية",
+"The waw",
+"سرتُ والنيلَ: I walked along with the Nile."
+],
+[
+"العطف",
+"Apposition",
+"If joining by apposition is possible, prefer it. If it is not possible, use the accusative."
+]
+]
+}
+],
+"s": [
+{
+"a": "جلستُ أمامَكَ",
+"e": "I sat in front of you.",
+"i": [
+[
+"جلستُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"أمامَ",
+"ظرف مكان منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "سافرتُ يومَ الجمعةِ",
+"e": "I traveled on Friday.",
+"i": [
+[
+"سافرتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"يومَ",
+"ظرف زمان منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"الجمعةِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جلستُ في البيتِ",
+"e": "I sat in the house.",
+"i": [
+[
+"جلستُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"في",
+"حرف جر مبني على السكون"
+],
+[
+"البيتِ",
+"اسم مجرور بفي وعلامة جره الكسرة، والجار والمجرور متعلقان بجلس"
+]
+]
+},
+{
+"a": "جئتُ طلبًا للعلمِ",
+"e": "I came seeking knowledge.",
+"i": [
+[
+"جئتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"طلبًا",
+"مفعول لأجله منصوب وعلامة نصبه الفتحة"
+],
+[
+"للعلمِ",
+"جار ومجرور متعلقان بطلبًا"
+]
+]
+},
+{
+"a": "ضربتُ الولدَ تأديبًا",
+"e": "I struck the boy to discipline him.",
+"i": [
+[
+"ضربتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"الولدَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"تأديبًا",
+"مفعول لأجله منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "سرتُ والنيلَ",
+"e": "I walked along with the Nile.",
+"i": [
+[
+"سرتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"الواو",
+"واو المعية حرف مبني على الفتح لا محل له"
+],
+[
+"النيلَ",
+"مفعول معه منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "جاءَ الأميرُ والجيشَ",
+"e": "The prince came together with the army.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الأميرُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"الجيشَ",
+"مفعول معه منصوب بعد واو المعية وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"Define the maf'ul fihi and give its two kinds.",
+"What is the difference between maf'ul lahu and maf'ul ma'ahu?",
+"When is the accusative chosen after the waw?"
+],
+"x": [
+"صمتُ طاعةً للهِ",
+"جلستُ خلفَكَ"
+]
+},
+{
+"n": 14,
+"en": "Accusative Nouns: The Circumstantial Accusative",
+"ar": "المنصوبات: الحال",
+"k": [
+{
+"t": "What is the hal?",
+"c": [
+[
+"الحال",
+"Definition",
+"A word that clarifies the condition of the subject or the object at the time of the action."
+],
+[
+"صاحب الحال",
+"Its companion",
+"The subject or object whose condition is described: جاءَ زيدٌ راكبًا."
+],
+[
+"السؤال",
+"The question",
+"It answers: in what state?"
+]
+]
+},
+{
+"t": "Rules of the hal",
+"c": [
+[
+"نكرة",
+"Indefinite",
+"The hal is always indefinite and accusative."
+],
+[
+"معرفة",
+"Definite companion",
+"The companion is mostly definite, as in all the examples."
+],
+[
+"الجملة",
+"As a sentence",
+"It may be a sentence: جاءَ زيدٌ يضحكُ."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ زيدٌ راكبًا",
+"e": "Zaid came riding.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"راكبًا",
+"حال منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "رأيتُ سعيدًا ضاحكًا",
+"e": "I saw Sa'eed laughing.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"سعيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"ضاحكًا",
+"حال منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "جاءَ الطلابُ مسرعينَ",
+"e": "The students came hurrying.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطلابُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"مسرعينَ",
+"حال منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "عادَ المسافرُ سالمًا",
+"e": "The traveler returned safe.",
+"i": [
+[
+"عادَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"المسافرُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"سالمًا",
+"حال منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "جاءَ زيدٌ يضحكُ",
+"e": "Zaid came laughing.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"يضحكُ",
+"فعل مضارع مرفوع، والفاعل مستتر تقديره هو، والجملة في محل نصب حال"
+]
+]
+},
+{
+"a": "ذهبَ خالدٌ مسرورًا",
+"e": "Khalid went happy.",
+"i": [
+[
+"ذهبَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"خالدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"مسرورًا",
+"حال منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "رأيتُ الهلالَ طالعًا",
+"e": "I saw the crescent rising.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"الهلالَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"طالعًا",
+"حال منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"Define the hal and its companion.",
+"Is the hal definite or indefinite?",
+"Can the hal be a sentence? Give an example."
+],
+"x": [
+"عادَ الجنديُّ منتصرًا",
+"رأيتُ الطفلَ باكيًا"
+]
+},
+{
+"n": 15,
+"en": "Accusative Nouns: The Specification",
+"ar": "المنصوبات: التمييز",
+"k": [
+{
+"t": "What is the tamyiz?",
+"c": [
+[
+"التمييز",
+"Definition",
+"An indefinite noun mentioned to remove ambiguity, after a quantity such as number, volume, weight or distance."
+],
+[
+"الإبهام",
+"The ambiguity",
+"عشرونَ alone leaves it unclear what is counted, so we say عشرونَ كتابًا."
+]
+]
+},
+{
+"t": "Two kinds",
+"c": [
+[
+"تمييز الذات",
+"After a quantity",
+"After a number, measure, weight or volume: رطلًا زيتًا، ذراعًا قماشًا."
+],
+[
+"تمييز النسبة",
+"After a sentence",
+"It clears up the relationship in a sentence: طابَ زيدٌ علمًا."
+],
+[
+"الحكم",
+"Case",
+"It is always indefinite and accusative."
+]
+]
+}
+],
+"s": [
+{
+"a": "عندي عشرونَ كتابًا",
+"e": "I have twenty books.",
+"i": [
+[
+"عندَ",
+"ظرف مكان منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"ي",
+"ضمير متصل مبني في محل جر مضاف إليه"
+],
+[
+"عشرونَ",
+"مبتدأ مؤخر مرفوع وعلامة رفعه الواو، ملحق بجمع المذكر السالم"
+],
+[
+"كتابًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "اشتريتُ رطلًا زيتًا",
+"e": "I bought a pound of oil.",
+"i": [
+[
+"اشتريتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"رطلًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"زيتًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "طابَ زيدٌ علمًا",
+"e": "Zaid is good in knowledge.",
+"i": [
+[
+"طابَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"علمًا",
+"تمييز نسبة منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "اشتريتُ ذراعًا قماشًا",
+"e": "I bought an arm's length of cloth.",
+"i": [
+[
+"اشتريتُ",
+"فعل ماضٍ وفاعل"
+],
+[
+"ذراعًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"قماشًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "حضرَ أحدَ عشرَ رجلًا",
+"e": "Eleven men attended.",
+"i": [
+[
+"حضرَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"أحدَ عشرَ",
+"اسم مبني على فتح الجزأين في محل رفع فاعل"
+],
+[
+"رجلًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "زيدٌ أكثرُ منكَ مالًا",
+"e": "Zaid has more wealth than you.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"أكثرُ",
+"خبر مرفوع وعلامة رفعه الضمة"
+],
+[
+"منكَ",
+"جار ومجرور متعلقان بأكثر"
+],
+[
+"مالًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "امتلأَ الإناءُ ماءً",
+"e": "The vessel filled with water.",
+"i": [
+[
+"امتلأَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الإناءُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"ماءً",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"Define the tamyiz and say why it is needed.",
+"What are the two kinds of tamyiz?",
+"Is the tamyiz definite or indefinite?"
+],
+"x": [
+"اشتريتُ كيلو تمرًا",
+"طابَ المريضُ صحةً"
+]
+},
+{
+"n": 16,
+"en": "Accusative Nouns: The Exception",
+"ar": "المنصوبات: المستثنى",
+"k": [
+{
+"t": "What is the mustathna?",
+"c": [
+[
+"المستثنى",
+"Definition",
+"A word mentioned after illa or her sisters to show that what is said of the first part does not apply to it."
+],
+[
+"المستثنى منه",
+"The excepted-from",
+"The group out of which the exception is made: جاءَ القومُ إلا زيدًا."
+]
+]
+},
+{
+"t": "Two kinds",
+"c": [
+[
+"المتصل",
+"Connected",
+"The mustathna is of the same genus as the mustathna minhu."
+],
+[
+"المنقطع",
+"Disconnected",
+"The mustathna is of a different genus: جاءَ المسافرونَ إلا أمتعتَهم."
+]
+]
+},
+{
+"t": "Its rulings",
+"c": [
+[
+"الكلام الموجب",
+"Affirmative speech",
+"The mustathna is accusative: جاءَ القومُ إلا زيدًا."
+],
+[
+"الكلام المنفي",
+"Negative speech",
+"The accusative is allowed, or it may be a substitute (badal): ما جاءَ أحدٌ إلا زيدٌ."
+],
+[
+"المفرغ",
+"Vacated",
+"If nothing precedes to except from, it takes the case its governor requires: ما جاءَ إلا زيدٌ. After غير and سوى, the next word is genitive."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ القومُ إلا زيدًا",
+"e": "The people came except Zaid.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"القومُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"إلا",
+"أداة استثناء مبنية على السكون لا محل لها"
+],
+[
+"زيدًا",
+"مستثنى بإلا منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "حضرَ الطلابُ إلا خالدًا",
+"e": "The students attended except Khalid.",
+"i": [
+[
+"حضرَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطلابُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"إلا",
+"أداة استثناء مبنية على السكون"
+],
+[
+"خالدًا",
+"مستثنى منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ما جاءَ أحدٌ إلا زيدٌ",
+"e": "No one came except Zaid.",
+"i": [
+[
+"ما جاءَ",
+"ما حرف نفي، وجاءَ فعل ماضٍ مبني على الفتح"
+],
+[
+"أحدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"إلا",
+"أداة استثناء مبنية على السكون"
+],
+[
+"زيدٌ",
+"بدل من أحد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ما رأيتُ أحدًا إلا زيدًا",
+"e": "I saw no one except Zaid.",
+"i": [
+[
+"ما رأيتُ",
+"ما حرف نفي، ورأيتُ فعل ماضٍ وفاعل"
+],
+[
+"أحدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"إلا",
+"أداة استثناء مبنية على السكون"
+],
+[
+"زيدًا",
+"بدل من أحد منصوب (ويجوز نصبه على الاستثناء)"
+]
+]
+},
+{
+"a": "ما جاءَ إلا زيدٌ",
+"e": "None came but Zaid.",
+"i": [
+[
+"ما جاءَ",
+"ما حرف نفي، وجاءَ فعل ماضٍ مبني على الفتح"
+],
+[
+"إلا",
+"أداة حصر مبنية على السكون لا محل لها"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "جاءَ القومُ غيرَ زيدٍ",
+"e": "The people came other than Zaid.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"القومُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"غيرَ",
+"مستثنى منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"زيدٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جاءَ المسافرونَ إلا أمتعتَهم",
+"e": "The travelers came except their luggage.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"المسافرونَ",
+"فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+],
+[
+"إلا",
+"أداة استثناء مبنية على السكون"
+],
+[
+"أمتعتَ",
+"مستثنى منقطع منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"هم",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+}
+],
+"q": [
+"Define the mustathna and the mustathna minhu.",
+"What is the difference between the connected and the disconnected exception?",
+"What case follows illa in affirmative speech?"
+],
+"x": [
+"نجحَ الطلابُ إلا سعيدًا",
+"ما قامَ إلا خالدٌ"
+]
+},
+{
+"n": 17,
+"en": "Accusative Nouns: The Remaining Accusatives",
+"ar": "المنصوبات: بقية المنصوبات",
+"k": [
+{
+"t": "Khabar of kana and noun of inna",
+"c": [
+[
+"خبر كان",
+"Khabar of kana",
+"Its ruling is like the khabar of the mubtada, but it is accusative: كانَ الطالبُ مجتهدًا."
+],
+[
+"اسم إنَّ",
+"Noun of inna",
+"Accusative after the particle: إنَّ الصبرَ جميلٌ."
+]
+]
+},
+{
+"t": "Total negation and ma",
+"c": [
+[
+"لا النافية",
+"La of total negation",
+"Its noun is built on the fatha in the position of accusative: لا طالبَ في الفصلِ."
+],
+[
+"ما ولا",
+"Resembling laysa",
+"Their predicate is accusative: ما هذا بشرًا."
+],
+[
+"بنو تميم",
+"Bani Tamim",
+"The Bani Tamim do not make ma govern the khabar at all."
+]
+]
+}
+],
+"s": [
+{
+"a": "كانَ الطالبُ مجتهدًا",
+"e": "The student was diligent.",
+"i": [
+[
+"كانَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"الطالبُ",
+"اسم كان مرفوع وعلامة رفعه الضمة"
+],
+[
+"مجتهدًا",
+"خبر كان منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "صارَ الطينُ إناءً",
+"e": "The clay became a vessel.",
+"i": [
+[
+"صارَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"الطينُ",
+"اسم صار مرفوع وعلامة رفعه الضمة"
+],
+[
+"إناءً",
+"خبر صار منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ليسَ الجوُّ حارًّا",
+"e": "The weather is not hot.",
+"i": [
+[
+"ليسَ",
+"فعل ماضٍ ناقص جامد مبني على الفتح"
+],
+[
+"الجوُّ",
+"اسم ليس مرفوع وعلامة رفعه الضمة"
+],
+[
+"حارًّا",
+"خبر ليس منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "إنَّ الصبرَ جميلٌ",
+"e": "Indeed patience is beautiful.",
+"i": [
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"الصبرَ",
+"اسم إنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"جميلٌ",
+"خبر إنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ليتَ الشبابَ عائدٌ",
+"e": "If only youth would return.",
+"i": [
+[
+"ليتَ",
+"حرف تمنٍّ ونصب مبني على الفتح"
+],
+[
+"الشبابَ",
+"اسم ليت منصوب وعلامة نصبه الفتحة"
+],
+[
+"عائدٌ",
+"خبر ليت مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "لا طالبَ في الفصلِ",
+"e": "There is no student in the class.",
+"i": [
+[
+"لا",
+"حرف نفي للجنس مبني على السكون"
+],
+[
+"طالبَ",
+"اسم لا مبني على الفتح في محل نصب"
+],
+[
+"في الفصلِ",
+"جار ومجرور متعلقان بمحذوف في محل رفع خبر لا"
+]
+]
+},
+{
+"a": "ما هذا بشرًا",
+"e": "This is not a human being.",
+"i": [
+[
+"ما",
+"حرف نفي مشبه بليس مبني على السكون"
+],
+[
+"هذا",
+"اسم إشارة مبني في محل رفع اسم ما"
+],
+[
+"بشرًا",
+"خبر ما منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"What case is the khabar of kana in?",
+"What case is the noun of inna in?",
+"How is the noun of la of total negation built?"
+],
+"x": [
+"أمسى الجوُّ باردًا",
+"إنَّ الكتابَ مفيدٌ"
+]
+},
+{
+"n": 18,
+"en": "The Genitive Nouns",
+"ar": "المجرورات",
+"k": [
+{
+"t": "What are the genitive nouns?",
+"c": [
+[
+"المجرورات",
+"The third aim",
+"Genitive nouns are of two kinds."
+],
+[
+"بحرف الجر",
+"By a particle",
+"A noun after a preposition: مررتُ بزيدٍ."
+],
+[
+"بالإضافة",
+"By idafah",
+"A noun after another noun: غلامُ زيدٍ."
+]
+]
+},
+{
+"t": "The idafah",
+"c": [
+[
+"المضاف",
+"The first term",
+"It loses its tanween and the definite article, and takes the case its role requires."
+],
+[
+"المضاف إليه",
+"The second term",
+"It is always genitive."
+],
+[
+"معنى الإضافة",
+"Its meanings",
+"It has the meaning of li (belonging), min (material), or fi (time/place)."
+]
+]
+}
+],
+"s": [
+{
+"a": "سلّمتُ على المعلمِ",
+"e": "I greeted the teacher.",
+"i": [
+[
+"سلّمتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"على",
+"حرف جر مبني على السكون"
+],
+[
+"المعلمِ",
+"اسم مجرور بعلى وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "هذا كتابُ الطالبِ",
+"e": "This is the student's book.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"كتابُ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"الطالبِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "بابُ البيتِ مفتوحٌ",
+"e": "The door of the house is open.",
+"i": [
+[
+"بابُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"البيتِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+],
+[
+"مفتوحٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "هذا خاتمُ فضةٍ",
+"e": "This is a ring of silver.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"خاتمُ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"فضةٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "مررتُ بغلامِ زيدٍ",
+"e": "I passed by Zaid's servant.",
+"i": [
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"غلامِ",
+"اسم مجرور بالباء وعلامة جره الكسرة، وهو مضاف"
+],
+[
+"زيدٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "كتبتُ بقلمِكَ",
+"e": "I wrote with your pen.",
+"i": [
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"قلمِ",
+"اسم مجرور بالباء وعلامة جره الكسرة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "ركبتُ سيارةَ أبيكَ",
+"e": "I rode your father's car.",
+"i": [
+[
+"ركبتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"سيارةَ",
+"مفعول به منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"أبي",
+"مضاف إليه مجرور وعلامة جره الياء لأنه من الأسماء الخمسة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+}
+],
+"q": [
+"Name the two kinds of genitive nouns.",
+"What happens to the first term of an idafah?",
+"What are the three meanings of idafah?"
+],
+"x": [
+"قرأتُ في كتابِ المعلمِ",
+"جلستُ عندَ بابِ المسجدِ"
+]
+},
+{
+"n": 19,
+"en": "The Subordinates: The Adjective",
+"ar": "التوابع: النعت",
+"k": [
+{
+"t": "What are the subordinates (tawabi')?",
+"c": [
+[
+"التابع",
+"Definition",
+"A declinable noun whose case follows the word before it rather than a new governor."
+],
+[
+"أنواعها",
+"Kinds",
+"Adjective, apposition with particles, emphasis, substitute and explicative apposition."
+]
+]
+},
+{
+"t": "The true adjective (na't haqiqi)",
+"c": [
+[
+"النعت",
+"Definition",
+"A subordinate that indicates a meaning in the word it describes: جاءَ رجلٌ عالمٌ."
+],
+[
+"المتبوع",
+"Agreement",
+"The true adjective agrees with its noun in four of ten matters: case, definiteness, number and gender."
+]
+]
+},
+{
+"t": "The causative adjective (na't sababi)",
+"c": [
+[
+"النعت السببي",
+"Definition",
+"It describes something connected to the noun, not the noun itself: مررتُ برجلٍ قائمٍ أبوهُ."
+],
+[
+"المطابقة",
+"Agreement",
+"It agrees only in the first five matters: the three cases, and definiteness."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ رجلٌ عالمٌ",
+"e": "A learned man came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"رجلٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"عالمٌ",
+"نعت مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "رأيتُ رجلًا عالمًا",
+"e": "I saw a learned man.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"رجلًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"عالمًا",
+"نعت منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "مررتُ برجلٍ عالمٍ",
+"e": "I passed by a learned man.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"برجلٍ",
+"الباء حرف جر، ورجلٍ اسم مجرور وعلامة جره الكسرة"
+],
+[
+"عالمٍ",
+"نعت مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جاءَ زيدٌ العالمُ",
+"e": "Zaid the learned came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"العالمُ",
+"نعت مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "جاءَ الرجلانِ العالمانِ",
+"e": "The two learned men came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الرجلانِ",
+"فاعل مرفوع وعلامة رفعه الألف لأنه مثنى"
+],
+[
+"العالمانِ",
+"نعت مرفوع وعلامة رفعه الألف لأنه مثنى"
+]
+]
+},
+{
+"a": "جاءَتْ امرأةٌ عالمةٌ",
+"e": "A learned woman came.",
+"i": [
+[
+"جاءَتْ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث ساكنة"
+],
+[
+"امرأةٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"عالمةٌ",
+"نعت مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "مررتُ برجلٍ قائمٍ أبوهُ",
+"e": "I passed by a man whose father stands.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"برجلٍ",
+"الباء حرف جر، ورجلٍ اسم مجرور وعلامة جره الكسرة"
+],
+[
+"قائمٍ",
+"نعت سببي مجرور وعلامة جره الكسرة"
+],
+[
+"أبوهُ",
+"أبو فاعل مرفوع بالواو لأنه من الأسماء الخمسة، والهاء مضاف إليه"
+]
+]
+}
+],
+"q": [
+"What is a subordinate (tabi')?",
+"In how many matters does the true adjective follow its noun?",
+"How does the causative adjective differ from the true adjective?"
+],
+"x": [
+"جاءَ الطالبُ المجتهدُ",
+"مررتُ بامرأةٍ كريمةٍ"
+]
+},
+{
+"n": 20,
+"en": "The Subordinates: Apposition with Particles",
+"ar": "التوابع: العطف بالحروف",
+"k": [
+{
+"t": "What is 'atf?",
+"c": [
+[
+"العطف",
+"Definition",
+"A subordinate that shares the ruling of its principle, with a particle between the two."
+],
+[
+"المعطوف عليه",
+"The principle",
+"The word the second word is joined to: جاءَ زيدٌ وعمرٌو."
+]
+]
+},
+{
+"t": "The particles of apposition",
+"c": [
+[
+"الواو والفاء وثم",
+"Waw, fa, thumma",
+"Waw joins; fa joins in order with immediacy; thumma in order with delay."
+],
+[
+"أو وأم",
+"Aw and am",
+"They give a choice or doubt."
+],
+[
+"لكن وبل ولا وحتى",
+"Lakin, bal, la, hatta",
+"They deny the first or move to the second, or raise to a limit."
+]
+]
+},
+{
+"t": "Cases",
+"c": [
+[
+"الإعراب",
+"Case follows the principle",
+"The joined noun takes the same case as the noun it is joined to."
+],
+[
+"الضمير المجرور",
+"Genitive pronoun",
+"The genitive particle is repeated when joining to a genitive pronoun."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ زيدٌ وعمرٌو",
+"e": "Zaid and Amr came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"الواو",
+"حرف عطف مبني على الفتح لا محل له"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "جاءَ زيدٌ فعمرٌو",
+"e": "Zaid came, then at once Amr.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"الفاء",
+"حرف عطف يفيد الترتيب والتعقيب"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "رأيتُ زيدًا ثم عمرًا",
+"e": "I saw Zaid then, later, Amr.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"زيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"ثم",
+"حرف عطف يفيد الترتيب والتراخي"
+],
+[
+"عمرًا",
+"معطوف على زيد منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "جاءَ زيدٌ أو عمرٌو",
+"e": "Zaid came or Amr.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"أو",
+"حرف عطف يفيد التخيير أو الشك"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ما جاءَ زيدٌ بل عمرٌو",
+"e": "Zaid did not come, rather Amr.",
+"i": [
+[
+"ما جاءَ",
+"ما حرف نفي، وجاءَ فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"بل",
+"حرف عطف للإضراب"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "مررتُ بزيدٍ وعمرٍو",
+"e": "I passed by Zaid and Amr.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بزيدٍ",
+"الباء حرف جر، وزيدٍ اسم مجرور وعلامة جره الكسرة"
+],
+[
+"الواو",
+"حرف عطف مبني على الفتح لا محل له"
+],
+[
+"عمرٍو",
+"معطوف على زيد مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جاءَ الطلابُ حتى المعلمُ",
+"e": "The students came, even the teacher.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطلابُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"حتى",
+"حرف عطف مبني على السكون"
+],
+[
+"المعلمُ",
+"معطوف على الطلاب مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"Define 'atf and name three particles of apposition.",
+"What is the difference between fa and thumma?",
+"When must the genitive particle be repeated?"
+],
+"x": [
+"قامَ سعيدٌ وخالدٌ",
+"رأيتُ محمدًا ثم عليًّا"
+]
+},
+{
+"n": 21,
+"en": "The Subordinates: Emphasis",
+"ar": "التوابع: التوكيد",
+"k": [
+{
+"t": "What is tawkid?",
+"c": [
+[
+"التوكيد",
+"Definition",
+"A subordinate word that confirms the principle in what is attributed to it: جاءَ زيدٌ نفسُهُ."
+],
+[
+"الغرض",
+"The aim",
+"To remove doubt, and to include every member of the principle."
+]
+]
+},
+{
+"t": "Two kinds",
+"c": [
+[
+"التوكيد اللفظي",
+"Literal",
+"The repetition of the first word itself: جاءَ جاءَ زيدٌ."
+],
+[
+"التوكيد المعنوي",
+"Of meaning",
+"Done with specific words: نفس، عين، كلا، كلتا، كل، جميع."
+]
+]
+},
+{
+"t": "The words of meaning",
+"c": [
+[
+"نفس وعين",
+"Nafs and 'ayn",
+"With a pronoun attached, agreeing with the principle."
+],
+[
+"كلا وكلتا",
+"Kila and kilta",
+"For the dual: جاءَ الرجلانِ كلاهما."
+],
+[
+"كل وجميع",
+"Kull and jami'",
+"For other than the dual: رأيتُ القومَ كلَّهم."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ زيدٌ نفسُهُ",
+"e": "Zaid himself came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"نفسُ",
+"توكيد معنوي مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"هُ",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "رأيتُ القومَ كلَّهم",
+"e": "I saw the people, all of them.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"القومَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"كلَّ",
+"توكيد معنوي منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"هم",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "مررتُ بالقومِ كلِّهم",
+"e": "I passed by the people, all of them.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بالقومِ",
+"الباء حرف جر، والقومِ اسم مجرور وعلامة جره الكسرة"
+],
+[
+"كلِّ",
+"توكيد معنوي مجرور وعلامة جره الكسرة، وهو مضاف"
+],
+[
+"هم",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "جاءَ الرجلانِ كلاهما",
+"e": "The two men came, both of them.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الرجلانِ",
+"فاعل مرفوع وعلامة رفعه الألف لأنه مثنى"
+],
+[
+"كلا",
+"توكيد معنوي مرفوع وعلامة رفعه الألف، وهو مضاف"
+],
+[
+"هما",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "جاءَتِ المرأتانِ كلتاهما",
+"e": "The two women came, both of them.",
+"i": [
+[
+"جاءَتِ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث"
+],
+[
+"المرأتانِ",
+"فاعل مرفوع وعلامة رفعه الألف لأنه مثنى"
+],
+[
+"كلتا",
+"توكيد معنوي مرفوع وعلامة رفعه الألف، وهو مضاف"
+],
+[
+"هما",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "جاءَ جاءَ زيدٌ",
+"e": "Zaid came, he really came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"جاءَ",
+"توكيد لفظي مبني على الفتح لا محل له"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "اشتريتُ الكتابَ عينَهُ",
+"e": "I bought the very book.",
+"i": [
+[
+"اشتريتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الكتابَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"عينَ",
+"توكيد معنوي منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"هُ",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+}
+],
+"q": [
+"Define tawkid and give its two kinds.",
+"Which words are used for emphasis of meaning?",
+"Which words are used for the dual?"
+],
+"x": [
+"جاءَ الأميرُ نفسُهُ",
+"حضرَ الطلابُ كلُّهم"
+]
+},
+{
+"n": 22,
+"en": "The Subordinates: The Substitute and Explicative Apposition",
+"ar": "التوابع: البدل وعطف البيان",
+"k": [
+{
+"t": "The substitute (badal)",
+"c": [
+[
+"البدل",
+"Definition",
+"A subordinate that carries the ruling of its principle, where the subordinate itself is the intended word."
+],
+[
+"أقسامه",
+"Four divisions",
+"Whole for whole, part for whole, inclusion, and the substitute of a mistake."
+]
+]
+},
+{
+"t": "Examples of the divisions",
+"c": [
+[
+"بدل كل من كل",
+"Whole for whole",
+"Its meaning is the full meaning of the principle: جاءَ زيدٌ أخوكَ."
+],
+[
+"بدل بعض من كل",
+"Part for whole",
+"أكلتُ الرغيفَ ثلثَهُ."
+],
+[
+"بدل الاشتمال",
+"Inclusion",
+"Connected with the principle by an attribute: أعجبني زيدٌ علمُهُ."
+]
+]
+},
+{
+"t": "Explicative apposition ('atf bayan)",
+"c": [
+[
+"عطف البيان",
+"Definition",
+"A subordinate, other than an adjective, that clarifies its principle."
+],
+[
+"الأشهر",
+"The more famous name",
+"It is the more famous of two names of one thing: جاءَ أبو حفصٍ عمرُ."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ زيدٌ أخوكَ",
+"e": "Zaid, your brother, came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"أخو",
+"بدل كل من كل مرفوع وعلامة رفعه الواو، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "أكلتُ الرغيفَ ثلثَهُ",
+"e": "I ate the loaf, a third of it.",
+"i": [
+[
+"أكلتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الرغيفَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"ثلثَ",
+"بدل بعض من كل منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"هُ",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "أعجبني زيدٌ علمُهُ",
+"e": "Zaid's knowledge impressed me.",
+"i": [
+[
+"أعجبني",
+"أعجبَ فعل ماضٍ مبني على الفتح، والنون للوقاية، والياء مفعول به"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"علمُ",
+"بدل اشتمال مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"هُ",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "جاءَ الطالبُ محمدٌ",
+"e": "The student Muhammad came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطالبُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"محمدٌ",
+"بدل كل من كل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "رأيتُ الرجلَ أخاكَ",
+"e": "I saw the man, your brother.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الرجلَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"أخا",
+"بدل منصوب وعلامة نصبه الألف لأنه من الأسماء الخمسة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "مررتُ بزيدٍ أخيكَ",
+"e": "I passed by Zaid, your brother.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بزيدٍ",
+"الباء حرف جر، وزيدٍ اسم مجرور وعلامة جره الكسرة"
+],
+[
+"أخي",
+"بدل مجرور وعلامة جره الياء لأنه من الأسماء الخمسة، وهو مضاف"
+],
+[
+"ك",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "جاءَ أبو حفصٍ عمرُ",
+"e": "Abu Hafs, Umar, came.",
+"i": [
+[
+"أبو",
+"فاعل مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة، وهو مضاف"
+],
+[
+"حفصٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+],
+[
+"عمرُ",
+"عطف بيان مرفوع بالضمة، ممنوع من الصرف للعلمية والعدل"
+]
+]
+}
+],
+"q": [
+"Define the badal and name its four divisions.",
+"What is explicative apposition?",
+"What is the difference between badal and the adjective?"
+],
+"x": [
+"جاءَ سعيدٌ أخوكَ",
+"قرأتُ الكتابَ نصفَهُ"
+]
+},
+{
+"n": 23,
+"en": "Indeclinable Nouns: The Pronouns",
+"ar": "الأسماء المبنية: الضمائر",
+"k": [
+{
+"t": "What is an indeclinable noun?",
+"c": [
+[
+"المبني",
+"Definition",
+"A noun whose ending does not change when the governor changes."
+],
+[
+"أسباب البناء",
+"Why it is built",
+"It resembles a letter in form, needs another word to complete it, or carries the meaning of a particle."
+],
+[
+"الحركات",
+"The vowels",
+"Called damm, kasr, fath and sukun."
+]
+]
+},
+{
+"t": "The pronoun (damir)",
+"c": [
+[
+"الضمير",
+"Definition",
+"A noun coined to signify the first, second or third person."
+],
+[
+"المتصل",
+"Attached",
+"A pronoun that is not used alone: كتبتُ، أكرمتُكَ، كتابُهُ."
+],
+[
+"المنفصل",
+"Detached",
+"A pronoun that stands alone: أنا، نحنُ، هو، إياكَ."
+]
+]
+},
+{
+"t": "Use of the pronouns",
+"c": [
+[
+"المستتر",
+"Concealed",
+"A nominative pronoun hidden in the verb: يكتبُ means he writes."
+],
+[
+"ضمير الفصل",
+"Separator",
+"A detached pronoun between the subject and a definite predicate."
+]
+]
+}
+],
+"s": [
+{
+"a": "أنا طالبٌ",
+"e": "I am a student.",
+"i": [
+[
+"أنا",
+"ضمير منفصل مبني على السكون في محل رفع مبتدأ"
+],
+[
+"طالبٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "نحنُ المسلمونَ",
+"e": "We are the Muslims.",
+"i": [
+[
+"نحنُ",
+"ضمير منفصل مبني على الضم في محل رفع مبتدأ"
+],
+[
+"المسلمونَ",
+"خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "كتبتُ الدرسَ",
+"e": "I wrote the lesson.",
+"i": [
+[
+"كتبَ",
+"فعل ماضٍ مبني على السكون لاتصاله بتاء الفاعل"
+],
+[
+"تُ",
+"ضمير متصل مبني على الضم في محل رفع فاعل"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "كتبوا الدرسَ",
+"e": "They wrote the lesson.",
+"i": [
+[
+"كتبوا",
+"فعل ماضٍ مبني على الضم لاتصاله بواو الجماعة"
+],
+[
+"الواو",
+"ضمير متصل مبني على السكون في محل رفع فاعل، والألف فارقة"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "أكرمتُكَ",
+"e": "I honored you.",
+"i": [
+[
+"أكرمَ",
+"فعل ماضٍ مبني على السكون لاتصاله بتاء الفاعل"
+],
+[
+"تُ",
+"ضمير متصل مبني على الضم في محل رفع فاعل"
+],
+[
+"كَ",
+"ضمير متصل مبني على الفتح في محل نصب مفعول به"
+]
+]
+},
+{
+"a": "كتابُهُ جديدٌ",
+"e": "His book is new.",
+"i": [
+[
+"كتابُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"هُ",
+"ضمير متصل مبني على الضم في محل جر مضاف إليه"
+],
+[
+"جديدٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "إياكَ نعبدُ",
+"e": "You alone we worship.",
+"i": [
+[
+"إياكَ",
+"ضمير منفصل مبني على الفتح في محل نصب مفعول به مقدم، والكاف حرف خطاب"
+],
+[
+"نعبدُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة، والفاعل ضمير مستتر تقديره نحن"
+]
+]
+}
+],
+"q": [
+"What is an indeclinable noun and why is it built?",
+"What is the difference between an attached and a detached pronoun?",
+"What is the pronoun of separation?"
+],
+"x": [
+"أنتَ معلمٌ",
+"سمعتُهُ"
+]
+},
+{
+"n": 24,
+"en": "Indeclinable Nouns: Demonstratives and Relatives",
+"ar": "الأسماء المبنية: أسماء الإشارة والموصولة",
+"k": [
+{
+"t": "The demonstrative noun (ism ishara)",
+"c": [
+[
+"اسم الإشارة",
+"Definition",
+"A noun coined to signify something pointed to."
+],
+[
+"صيغه",
+"Its forms",
+"Five forms for six meanings: هذا (m. sing.), هذه (f. sing.), هذان (m. dual), هاتان (f. dual), هؤلاء (plural)."
+],
+[
+"المسافة",
+"Distance",
+"ذا for near, ذاك for median, ذلك for distant."
+]
+]
+},
+{
+"t": "The relative noun (ism mawsul)",
+"c": [
+[
+"الاسم الموصول",
+"Definition",
+"A noun that is incomplete without a relative clause (sila) following it."
+],
+[
+"الذي والتي",
+"Singular",
+"الذي for masculine and التي for feminine."
+],
+[
+"الذين",
+"Plural",
+"الذين for the masculine plural, and اللاتي or اللائي for the feminine plural."
+]
+]
+},
+{
+"t": "The relative clause (sila)",
+"c": [
+[
+"الصلة",
+"Informative sentence",
+"It has no place in i'rab and must contain a pronoun that returns to the relative."
+],
+[
+"ما ومن",
+"Ma and man",
+"Used for all: جاءَ مَن نجحَ."
+]
+]
+}
+],
+"s": [
+{
+"a": "هذا كتابٌ",
+"e": "This is a book.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني على السكون في محل رفع مبتدأ"
+],
+[
+"كتابٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "هذهِ مدرسةٌ",
+"e": "This is a school.",
+"i": [
+[
+"هذهِ",
+"اسم إشارة مبني على الكسر في محل رفع مبتدأ"
+],
+[
+"مدرسةٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "هذانِ طالبانِ",
+"e": "These two are students.",
+"i": [
+[
+"هذانِ",
+"اسم إشارة مبني على الألف لأنه مثنى، في محل رفع مبتدأ"
+],
+[
+"طالبانِ",
+"خبر مرفوع وعلامة رفعه الألف لأنه مثنى"
+]
+]
+},
+{
+"a": "أولئكَ المؤمنونَ",
+"e": "Those are the believers.",
+"i": [
+[
+"أولاءِ",
+"اسم إشارة مبني على الكسر في محل رفع مبتدأ"
+],
+[
+"كَ",
+"حرف خطاب مبني على الفتح لا محل له"
+],
+[
+"المؤمنونَ",
+"خبر مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "جاءَ الذي نجحَ",
+"e": "The one who succeeded came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الذي",
+"اسم موصول مبني على السكون في محل رفع فاعل"
+],
+[
+"نجحَ",
+"فعل ماضٍ والفاعل مستتر، والجملة صلة الموصول لا محل لها"
+]
+]
+},
+{
+"a": "جاءَتِ التي نجحتْ",
+"e": "The woman who succeeded came.",
+"i": [
+[
+"جاءَتِ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث"
+],
+[
+"التي",
+"اسم موصول مبني على السكون في محل رفع فاعل"
+],
+[
+"نجحتْ",
+"فعل ماضٍ والفاعل مستتر، والجملة صلة الموصول لا محل لها"
+]
+]
+},
+{
+"a": "رأيتُ الذينَ حضروا",
+"e": "I saw those who attended.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الذينَ",
+"اسم موصول مبني على الفتح في محل نصب مفعول به"
+],
+[
+"حضروا",
+"فعل ماضٍ مبني على الضم، والواو فاعل، والجملة صلة الموصول لا محل لها"
+]
+]
+}
+],
+"q": [
+"Give the five forms of the demonstrative noun.",
+"What is the relative noun and why does it need a sila?",
+"What does the sila contain?"
+],
+"x": [
+"هذا بيتٌ",
+"جاءَ الذي كتبَ الدرسَ"
+]
+},
+{
+"n": 25,
+"en": "Indeclinable Nouns: Verbal Nouns, Sounds and Compounds",
+"ar": "الأسماء المبنية: أسماء الأفعال والأصوات والمركبات",
+"k": [
+{
+"t": "The fourth type: verbal nouns",
+"c": [
+[
+"اسم الفعل",
+"Definition",
+"A noun that has the meaning of a command or past-tense verb, like صَهْ meaning be silent."
+],
+[
+"مثاله",
+"Examples",
+"صهْ (be silent), هيهات (far be it), حذارِ (beware)."
+]
+]
+},
+{
+"t": "The fifth type: sounds",
+"c": [
+[
+"اسم الصوت",
+"Definition",
+"A noun that imitates a sound, such as the sound of a crow or an animal."
+],
+[
+"مثاله",
+"Examples",
+"غاقِ for the crow, and نخْ for a camel."
+]
+]
+},
+{
+"t": "The sixth type: compound words",
+"c": [
+[
+"المركب",
+"Definition",
+"A noun made of two words, with no relationship of idafah or attribution between them."
+],
+[
+"أحد عشر",
+"Numbers 11 to 19",
+"Built on the fatha for both parts: جاءَ خمسةَ عشرَ رجلًا."
+],
+[
+"اثنا عشر",
+"Twelve",
+"The first part is declined like the dual."
+]
+]
+}
+],
+"s": [
+{
+"a": "صَهْ يا زيدُ",
+"e": "Be silent, Zaid!",
+"i": [
+[
+"صَهْ",
+"اسم فعل أمر مبني على السكون، والفاعل مستتر تقديره أنت"
+],
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"زيدُ",
+"منادى مفرد علم مبني على الضم في محل نصب"
+]
+]
+},
+{
+"a": "هيهاتَ الوصولُ",
+"e": "Far is the arrival.",
+"i": [
+[
+"هيهاتَ",
+"اسم فعل ماضٍ بمعنى بَعُدَ، مبني على الفتح"
+],
+[
+"الوصولُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "حذارِ من الأسدِ",
+"e": "Beware of the lion.",
+"i": [
+[
+"حذارِ",
+"اسم فعل أمر بمعنى احذرْ، مبني على الكسر"
+],
+[
+"من",
+"حرف جر مبني على السكون"
+],
+[
+"الأسدِ",
+"اسم مجرور بمن وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "قالَ الغرابُ غاقِ",
+"e": "The crow said 'ghaq'.",
+"i": [
+[
+"قالَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الغرابُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"غاقِ",
+"اسم صوت مبني على الكسر في محل نصب مفعول به"
+]
+]
+},
+{
+"a": "جاءَ خمسةَ عشرَ رجلًا",
+"e": "Fifteen men came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"خمسةَ عشرَ",
+"اسم مبني على فتح الجزأين في محل رفع فاعل"
+],
+[
+"رجلًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "رأيتُ ثلاثةَ عشرَ طالبًا",
+"e": "I saw thirteen students.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"ثلاثةَ عشرَ",
+"اسم مبني على فتح الجزأين في محل نصب مفعول به"
+],
+[
+"طالبًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "جاءَ اثنا عشرَ رجلًا",
+"e": "Twelve men came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"اثنا",
+"فاعل مرفوع وعلامة رفعه الألف لأنه ملحق بالمثنى"
+],
+[
+"عشرَ",
+"اسم مبني على الفتح لا محل له من الإعراب"
+],
+[
+"رجلًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"Define the verbal noun and give two examples.",
+"What is the sound noun?",
+"How are the numbers from eleven to nineteen built?"
+],
+"x": [
+"هيهاتَ العقيقُ",
+"حضرَ أحدَ عشرَ طالبًا"
+]
+},
+{
+"n": 26,
+"en": "Indeclinable Nouns: The Metonymic Nouns (Kam)",
+"ar": "الأسماء المبنية: الكنايات",
+"k": [
+{
+"t": "The kinayat",
+"c": [
+[
+"الكنايات",
+"Definition",
+"Words coined to signify an ambiguous number, like كم."
+],
+[
+"كم",
+"The main one",
+"Indeclinable on the sukun. It needs a tamyiz to remove the ambiguity."
+]
+]
+},
+{
+"t": "Kam the interrogative",
+"c": [
+[
+"كم الاستفهامية",
+"Interrogative kam",
+"Its tamyiz is a singular accusative noun: كم كتابًا عندكَ؟"
+],
+[
+"معناها",
+"Meaning",
+"How many? A request for the number."
+]
+]
+},
+{
+"t": "Kam the informative",
+"c": [
+[
+"كم الخبرية",
+"Informative kam",
+"Its tamyiz is a singular genitive noun: كم رجلٍ لقيتَ."
+],
+[
+"معناها",
+"Meaning",
+"It expresses abundance: how many a man have you met."
+],
+[
+"الإعراب",
+"I'rab",
+"Kam takes the role the sentence requires: subject, object or adverb."
+]
+]
+}
+],
+"s": [
+{
+"a": "كم كتابًا عندكَ؟",
+"e": "How many books do you have?",
+"i": [
+[
+"كم",
+"اسم استفهام مبني على السكون في محل رفع مبتدأ"
+],
+[
+"كتابًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+],
+[
+"عندَ",
+"ظرف مكان منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"كَ",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "كم رجلًا لقيتَ؟",
+"e": "How many men did you meet?",
+"i": [
+[
+"كم",
+"اسم استفهام مبني على السكون في محل نصب مفعول به مقدم"
+],
+[
+"رجلًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+],
+[
+"لقيتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+]
+]
+},
+{
+"a": "كم رجلٍ لقيتَ",
+"e": "How many a man have you met!",
+"i": [
+[
+"كم",
+"اسم خبري مبني على السكون في محل نصب مفعول به مقدم"
+],
+[
+"رجلٍ",
+"تمييز مجرور وعلامة جره الكسرة"
+],
+[
+"لقيتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+]
+]
+},
+{
+"a": "كم يومًا صمتَ؟",
+"e": "How many days did you fast?",
+"i": [
+[
+"كم",
+"اسم استفهام مبني على السكون في محل نصب ظرف زمان"
+],
+[
+"يومًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+],
+[
+"صمتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+]
+]
+},
+{
+"a": "كم مالٍ أنفقتُ",
+"e": "How much wealth I have spent!",
+"i": [
+[
+"كم",
+"اسم خبري مبني على السكون في محل نصب مفعول به مقدم"
+],
+[
+"مالٍ",
+"تمييز مجرور وعلامة جره الكسرة"
+],
+[
+"أنفقتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+]
+]
+},
+{
+"a": "بكم درهمٍ اشتريتَ الكتابَ؟",
+"e": "For how many dirhams did you buy the book?",
+"i": [
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"كم",
+"اسم استفهام مبني على السكون في محل جر بالباء"
+],
+[
+"درهمٍ",
+"تمييز مجرور وعلامة جره الكسرة"
+],
+[
+"اشتريتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الكتابَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "كم مرةً زرتَ المسجدَ؟",
+"e": "How many times did you visit the mosque?",
+"i": [
+[
+"كم",
+"اسم استفهام مبني على السكون في محل نصب مفعول مطلق"
+],
+[
+"مرةً",
+"تمييز منصوب وعلامة نصبه الفتحة"
+],
+[
+"زرتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"المسجدَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"What are the kinayat?",
+"What is the case of the tamyiz after interrogative kam?",
+"What is the case of the tamyiz after informative kam?"
+],
+"x": [
+"كم طالبًا في الفصلِ؟",
+"كم كتابٍ قرأتُ"
+]
+},
+{
+"n": 27,
+"en": "Indeclinable Nouns: The Indeclinable Adverbs",
+"ar": "الأسماء المبنية: الظروف المبنية",
+"k": [
+{
+"t": "Adverbs cut off from idafah",
+"c": [
+[
+"قبلُ وبعدُ",
+"Qablu and ba'du",
+"When the second term of the idafah is dropped but intended, they are built on the damma."
+],
+[
+"مثاله",
+"Example",
+"لله الأمرُ من قبلُ ومن بعدُ: from before and from after."
+]
+]
+},
+{
+"t": "Hayth (where)",
+"c": [
+[
+"حيثُ",
+"Adverb of place",
+"Built on the damma. It must be followed by a sentence: اجلسْ حيثُ جلسَ زيدٌ."
+],
+[
+"الجملة",
+"The sentence",
+"The sentence after it is in the position of genitive by idafah."
+]
+]
+},
+{
+"t": "Idha and idh",
+"c": [
+[
+"إذا",
+"Idha (when)",
+"For the future and containing the meaning of a condition: إذا جاءَ الشتاءُ."
+],
+[
+"إذ",
+"Idh (when)",
+"For the past: جئتُ إذْ طلعتِ الشمسُ."
+]
+]
+}
+],
+"s": [
+{
+"a": "للهِ الأمرُ من قبلُ ومن بعدُ",
+"e": "The command is Allah's, before and after.",
+"i": [
+[
+"للهِ",
+"جار ومجرور متعلقان بمحذوف خبر مقدم"
+],
+[
+"الأمرُ",
+"مبتدأ مؤخر مرفوع وعلامة رفعه الضمة"
+],
+[
+"قبلُ",
+"اسم مبني على الضم في محل جر بمن، قُطع عن الإضافة"
+],
+[
+"بعدُ",
+"اسم مبني على الضم في محل جر بمن، قُطع عن الإضافة"
+]
+]
+},
+{
+"a": "جئتُ بعدُ",
+"e": "I came afterwards.",
+"i": [
+[
+"جئتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بعدُ",
+"ظرف زمان مبني على الضم في محل نصب، قُطع عن الإضافة"
+]
+]
+},
+{
+"a": "اجلسْ حيثُ جلسَ زيدٌ",
+"e": "Sit where Zaid sat.",
+"i": [
+[
+"اجلسْ",
+"فعل أمر مبني على السكون، والفاعل مستتر تقديره أنت"
+],
+[
+"حيثُ",
+"ظرف مكان مبني على الضم في محل نصب"
+],
+[
+"جلسَ زيدٌ",
+"فعل وفاعل، والجملة في محل جر بالإضافة"
+]
+]
+},
+{
+"a": "قفْ حيثُ شئتَ",
+"e": "Stand where you wish.",
+"i": [
+[
+"قفْ",
+"فعل أمر مبني على السكون، والفاعل مستتر تقديره أنت"
+],
+[
+"حيثُ",
+"ظرف مكان مبني على الضم في محل نصب"
+],
+[
+"شئتَ",
+"فعل ماضٍ وفاعل، والجملة في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "إذا جاءَ الشتاءُ لبسنا الصوفَ",
+"e": "When winter comes we wear wool.",
+"i": [
+[
+"إذا",
+"ظرف لما يستقبل من الزمان مبني على السكون في محل نصب، متضمن معنى الشرط"
+],
+[
+"جاءَ الشتاءُ",
+"فعل وفاعل، والجملة في محل جر بالإضافة"
+],
+[
+"لبسنا",
+"فعل ماضٍ مبني على السكون لاتصاله بنا الفاعلين، ونا فاعل"
+],
+[
+"الصوفَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "أزورُكَ إذا طلعتِ الشمسُ",
+"e": "I will visit you when the sun rises.",
+"i": [
+[
+"أزورُكَ",
+"فعل مضارع مرفوع، والفاعل مستتر، والكاف مفعول به"
+],
+[
+"إذا",
+"ظرف لما يستقبل من الزمان مبني على السكون في محل نصب"
+],
+[
+"طلعتِ الشمسُ",
+"فعل وفاعل، والجملة في محل جر بالإضافة"
+]
+]
+},
+{
+"a": "جئتُ إذْ طلعتِ الشمسُ",
+"e": "I came when the sun rose.",
+"i": [
+[
+"جئتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"إذْ",
+"ظرف للزمان الماضي مبني على السكون في محل نصب"
+],
+[
+"طلعتِ الشمسُ",
+"فعل وفاعل، والجملة في محل جر بالإضافة"
+]
+]
+}
+],
+"q": [
+"When are qablu and ba'du built on the damma?",
+"What does hayth require after it?",
+"What is the difference between idha and idh?"
+],
+"x": [
+"سافرتُ بعدُ",
+"قفْ حيثُ وقفَ المعلمُ"
+]
+},
+{
+"n": 28,
+"en": "Indeclinable Nouns: Adverbs of Place, Time and Manner",
+"ar": "الأسماء المبنية: ظروف المكان والزمان وكيف",
+"k": [
+{
+"t": "Where and when",
+"c": [
+[
+"أينَ",
+"Ayna (where)",
+"Place, as a question or a condition: أينَ تجلسُ؟ / أينَ تجلسْ أجلسْ."
+],
+[
+"متى",
+"Mata (when)",
+"Time, as a question or a condition: متى تسافرُ؟ / متى تسافرْ أسافرْ."
+]
+]
+},
+{
+"t": "How and since",
+"c": [
+[
+"كيفَ",
+"Kayfa (how)",
+"Asks about the state of something: كيفَ حالُكَ؟"
+],
+[
+"مذ ومنذ",
+"Mudh and mundhu",
+"Since: ما رأيتُهُ مذ يومِ الجمعةِ."
+]
+]
+},
+{
+"t": "Never",
+"c": [
+[
+"قطُّ",
+"Qattu",
+"Never, for the negated past: ما رأيتُهُ قطُّ."
+],
+[
+"عوضُ",
+"'Awd",
+"Never, for the negated future: لا أضربُهُ عوضُ."
+]
+]
+}
+],
+"s": [
+{
+"a": "أينَ تجلسُ؟",
+"e": "Where do you sit?",
+"i": [
+[
+"أينَ",
+"اسم استفهام مبني على الفتح في محل نصب ظرف مكان"
+],
+[
+"تجلسُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "أينَ تجلسْ أجلسْ",
+"e": "Wherever you sit, I will sit.",
+"i": [
+[
+"أينَ",
+"اسم شرط جازم مبني على الفتح في محل نصب ظرف مكان"
+],
+[
+"تجلسْ",
+"فعل الشرط مجزوم وعلامة جزمه السكون"
+],
+[
+"أجلسْ",
+"جواب الشرط مجزوم وعلامة جزمه السكون"
+]
+]
+},
+{
+"a": "متى تسافرُ؟",
+"e": "When are you traveling?",
+"i": [
+[
+"متى",
+"اسم استفهام مبني على السكون في محل نصب ظرف زمان"
+],
+[
+"تسافرُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "متى تسافرْ أسافرْ",
+"e": "Whenever you travel, I will travel.",
+"i": [
+[
+"متى",
+"اسم شرط جازم مبني على السكون في محل نصب ظرف زمان"
+],
+[
+"تسافرْ",
+"فعل الشرط مجزوم وعلامة جزمه السكون"
+],
+[
+"أسافرْ",
+"جواب الشرط مجزوم وعلامة جزمه السكون"
+]
+]
+},
+{
+"a": "كيفَ حالُكَ؟",
+"e": "How are you?",
+"i": [
+[
+"كيفَ",
+"اسم استفهام مبني على الفتح في محل رفع خبر مقدم"
+],
+[
+"حالُ",
+"مبتدأ مؤخر مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"كَ",
+"ضمير متصل مبني في محل جر مضاف إليه"
+]
+]
+},
+{
+"a": "ما رأيتُهُ مذ يومِ الجمعةِ",
+"e": "I have not seen him since Friday.",
+"i": [
+[
+"ما رأيتُهُ",
+"ما حرف نفي، ورأيتُهُ فعل ماضٍ وفاعل ومفعول به"
+],
+[
+"مذ",
+"حرف جر مبني على السكون"
+],
+[
+"يومِ",
+"اسم مجرور بمذ وعلامة جره الكسرة، وهو مضاف"
+],
+[
+"الجمعةِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "ما رأيتُهُ قطُّ",
+"e": "I have never seen him.",
+"i": [
+[
+"ما رأيتُهُ",
+"ما حرف نفي، ورأيتُهُ فعل ماضٍ وفاعل ومفعول به"
+],
+[
+"قطُّ",
+"ظرف زمان لاستغراق الماضي المنفي، مبني على الضم في محل نصب"
+]
+]
+}
+],
+"q": [
+"What is the difference between ayna and mata?",
+"When is kayfa used?",
+"What is the difference between mudh and qattu?"
+],
+"x": [
+"أينَ الكتابُ؟",
+"متى يحضرُ المعلمُ؟"
+]
+},
+{
+"n": 29,
+"en": "The Definite and Indefinite Noun, and Numbers",
+"ar": "المعرفة والنكرة والأعداد",
+"k": [
+{
+"t": "The definite noun (ma'rifa)",
+"c": [
+[
+"المعرفة",
+"Definition",
+"A noun that signifies something specific. It has six kinds."
+],
+[
+"أنواعها",
+"The kinds",
+"Pronoun, proper name, demonstrative, relative noun, noun with al, and the noun annexed to a definite noun."
+],
+[
+"المنادى",
+"Vocative",
+"A noun called by the vocative particle also becomes definite: يا رجلُ."
+]
+]
+},
+{
+"t": "The indefinite noun (nakira)",
+"c": [
+[
+"النكرة",
+"Definition",
+"A noun coined for something non-specific: رجلٌ."
+],
+[
+"التعريف",
+"Becoming definite",
+"An indefinite noun becomes definite by al: الرجلُ."
+]
+]
+},
+{
+"t": "Numbers",
+"c": [
+[
+"العدد",
+"Definition",
+"Words coined to signify the quantity of units of things."
+],
+[
+"أصول العدد",
+"The twelve roots",
+"One through ten, plus hundred and thousand."
+]
+]
+}
+],
+"s": [
+{
+"a": "الكتابُ مفيدٌ",
+"e": "The book is useful.",
+"i": [
+[
+"الكتابُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، وهو معرفة بأل"
+],
+[
+"مفيدٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "محمدٌ طالبٌ",
+"e": "Muhammad is a student.",
+"i": [
+[
+"محمدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، وهو علم معرفة"
+],
+[
+"طالبٌ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو نكرة"
+]
+]
+},
+{
+"a": "هذا الكتابُ جديدٌ",
+"e": "This book is new.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني على السكون في محل رفع مبتدأ"
+],
+[
+"الكتابُ",
+"بدل من اسم الإشارة مرفوع وعلامة رفعه الضمة"
+],
+[
+"جديدٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "يا رجلُ",
+"e": "O man!",
+"i": [
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"رجلُ",
+"منادى مبني على الضم في محل نصب، وصار معرفة بالنداء"
+]
+]
+},
+{
+"a": "جاءَ رجلٌ",
+"e": "A man came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"رجلٌ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو نكرة"
+]
+]
+},
+{
+"a": "عندي ثلاثةُ كتبٍ",
+"e": "I have three books.",
+"i": [
+[
+"عندَ",
+"ظرف مكان منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"ي",
+"ضمير متصل مبني في محل جر مضاف إليه"
+],
+[
+"ثلاثةُ",
+"مبتدأ مؤخر مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"كتبٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "اشتريتُ خمسةَ أقلامٍ",
+"e": "I bought five pens.",
+"i": [
+[
+"اشتريتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"خمسةَ",
+"مفعول به منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"أقلامٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+}
+],
+"q": [
+"List the six kinds of definite noun.",
+"How does an indefinite noun become definite?",
+"Which words are the roots of the numbers?"
+],
+"x": [
+"القلمُ جديدٌ",
+"عندي أربعةُ كتبٍ"
+]
+},
+{
+"n": 30,
+"en": "Numbers: Their Tamyiz and Gender",
+"ar": "الأعداد: التمييز والتذكير والتأنيث",
+"k": [
+{
+"t": "The tamyiz of numbers",
+"c": [
+[
+"واحد واثنان",
+"One and two",
+"They have no tamyiz; the noun itself shows the number: رجلانِ."
+],
+[
+"٣ – ١٠",
+"Three to ten",
+"The tamyiz is genitive and plural: ثلاثةُ رجالٍ."
+],
+[
+"١١ – ٩٩",
+"Eleven to ninety-nine",
+"The tamyiz is accusative and singular: عشرونَ رجلًا."
+]
+]
+},
+{
+"t": "Hundreds and thousands",
+"c": [
+[
+"المئة والألف",
+"Hundred, thousand",
+"The tamyiz is genitive and singular: مئةُ كتابٍ، ألفُ كتابٍ."
+],
+[
+"الترتيب",
+"Order",
+"The thousands come before the hundreds, and the ones before the tens."
+]
+]
+},
+{
+"t": "Masculine and feminine",
+"c": [
+[
+"المخالفة",
+"Opposite gender",
+"From three to ten, the number takes the opposite gender of the counted noun: ثلاثةُ رجالٍ، ثلاثُ نساءٍ."
+],
+[
+"المطابقة",
+"Agreement",
+"One and two agree with the counted noun."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ ثلاثةُ رجالٍ",
+"e": "Three men came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"ثلاثةُ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"رجالٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جاءَتْ ثلاثُ نساءٍ",
+"e": "Three women came.",
+"i": [
+[
+"جاءَتْ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث"
+],
+[
+"ثلاثُ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"نساءٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "رأيتُ عشرينَ رجلًا",
+"e": "I saw twenty men.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"عشرينَ",
+"مفعول به منصوب وعلامة نصبه الياء لأنه ملحق بجمع المذكر السالم"
+],
+[
+"رجلًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "جاءَ تسعةٌ وتسعونَ رجلًا",
+"e": "Ninety-nine men came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"تسعةٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"وتسعونَ",
+"الواو حرف عطف، وتسعونَ معطوف مرفوع وعلامة رفعه الواو"
+],
+[
+"رجلًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "عندي مئةُ كتابٍ",
+"e": "I have a hundred books.",
+"i": [
+[
+"عندَ",
+"ظرف مكان منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"ي",
+"ضمير متصل مبني في محل جر مضاف إليه"
+],
+[
+"مئةُ",
+"مبتدأ مؤخر مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"كتابٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "اشتريتُ ألفَ كتابٍ",
+"e": "I bought a thousand books.",
+"i": [
+[
+"اشتريتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"ألفَ",
+"مفعول به منصوب وعلامة نصبه الفتحة، وهو مضاف"
+],
+[
+"كتابٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "حضرَ إحدى عشرةَ امرأةً",
+"e": "Eleven women attended.",
+"i": [
+[
+"حضرَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"إحدى عشرةَ",
+"اسم مبني على فتح الجزأين في محل رفع فاعل"
+],
+[
+"امرأةً",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"What is the tamyiz of the numbers three to ten?",
+"What is the tamyiz of the numbers eleven to ninety-nine?",
+"How does a number from three to ten agree with the counted noun?"
+],
+"x": [
+"حضرَ خمسةُ طلابٍ",
+"اشتريتُ ثلاثينَ كتابًا"
+]
+},
+{
+"n": 31,
+"en": "The Masculine, the Feminine and the Dual",
+"ar": "المذكر والمؤنث والمثنى",
+"k": [
+{
+"t": "The feminine noun",
+"c": [
+[
+"علامات التأنيث",
+"The signs",
+"The ta marbuta (ة), the alif maqsura (ى) and the alif mamduda (اء)."
+],
+[
+"التأنيث الحقيقي",
+"True feminine",
+"What has a male opposite: امرأة، فاطمة."
+],
+[
+"التأنيث المجازي",
+"Figurative feminine",
+"Feminine only by usage, like الشمس and الدار."
+]
+]
+},
+{
+"t": "The verb and the feminine subject",
+"c": [
+[
+"تاء التأنيث",
+"The feminine ta",
+"A verb after a feminine subject takes the silent feminine ta: جاءَتْ هندُ."
+]
+]
+},
+{
+"t": "The dual (muthanna)",
+"c": [
+[
+"المثنى",
+"Definition",
+"A noun with alif and nun (or ya and nun) attached to its end."
+],
+[
+"إعرابه",
+"I'rab",
+"Alif in the nominative, ya in the accusative and genitive."
+],
+[
+"النون",
+"The nun",
+"It stands in place of the tanween and drops in idafah."
+]
+]
+}
+],
+"s": [
+{
+"a": "فاطمةُ طالبةٌ",
+"e": "Fatimah is a student.",
+"i": [
+[
+"فاطمةُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، ممنوع من الصرف للعلمية والتأنيث"
+],
+[
+"طالبةٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "هذهِ ذكرى طيبةٌ",
+"e": "This is a good memory.",
+"i": [
+[
+"هذهِ",
+"اسم إشارة مبني على الكسر في محل رفع مبتدأ"
+],
+[
+"ذكرى",
+"خبر مرفوع وعلامة رفعه الضمة المقدرة على الألف للتعذر"
+],
+[
+"طيبةٌ",
+"نعت مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "جاءَتْ هندُ",
+"e": "Hind came.",
+"i": [
+[
+"جاءَتْ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث ساكنة"
+],
+[
+"هندُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "طلعتِ الشمسُ",
+"e": "The sun rose.",
+"i": [
+[
+"طلعتِ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث"
+],
+[
+"الشمسُ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو مؤنث مجازي"
+]
+]
+},
+{
+"a": "جاءَ المعلمانِ",
+"e": "The two teachers came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"المعلمانِ",
+"فاعل مرفوع وعلامة رفعه الألف لأنه مثنى"
+]
+]
+},
+{
+"a": "رأيتُ المعلمَيْنِ",
+"e": "I saw the two teachers.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"المعلمَيْنِ",
+"مفعول به منصوب وعلامة نصبه الياء لأنه مثنى"
+]
+]
+},
+{
+"a": "مررتُ بالطالبتينِ",
+"e": "I passed by the two students.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"الطالبتينِ",
+"اسم مجرور وعلامة جره الياء لأنه مثنى"
+]
+]
+}
+],
+"q": [
+"Name the signs of the feminine.",
+"What is the difference between true and figurative feminine?",
+"How is the dual declined in each case?"
+],
+"x": [
+"جاءَتْ فاطمةُ",
+"مررتُ بالمعلمَيْنِ"
+]
+},
+{
+"n": 32,
+"en": "The Plurals",
+"ar": "الجموع",
+"k": [
+{
+"t": "What is a plural?",
+"c": [
+[
+"الجمع",
+"Definition",
+"A noun signifying three or more, with a change to the singular form."
+],
+[
+"السالم",
+"Sound plural",
+"The singular form is not altered."
+],
+[
+"المكسر",
+"Broken plural",
+"The singular form is altered: رجل → رجال."
+]
+]
+},
+{
+"t": "Sound plurals",
+"c": [
+[
+"جمع المذكر السالم",
+"Masculine",
+"Waw and nun (ya and nun) added: مسلمون. For rational male proper names and adjectives."
+],
+[
+"جمع المؤنث السالم",
+"Feminine",
+"Alif and ta added: مسلمات. Declined by the damma and kasra."
+]
+]
+},
+{
+"t": "The broken plural",
+"c": [
+[
+"جمع التكسير",
+"Pattern",
+"The three-letter noun has many forms: رجال، كتب، أقلام."
+],
+[
+"أوزان",
+"Forms",
+"Learned by usage, and it takes the case of any singular noun."
+]
+]
+}
+],
+"s": [
+{
+"a": "يصومُ المؤمنونَ",
+"e": "The believers fast.",
+"i": [
+[
+"يصومُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة"
+],
+[
+"المؤمنونَ",
+"فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "رأيتُ المعلمينَ",
+"e": "I saw the teachers.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"المعلمينَ",
+"مفعول به منصوب وعلامة نصبه الياء لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "جاءَتِ المسلماتُ",
+"e": "The Muslim women came.",
+"i": [
+[
+"جاءَتِ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث"
+],
+[
+"المسلماتُ",
+"فاعل مرفوع وعلامة رفعه الضمة لأنه جمع مؤنث سالم"
+]
+]
+},
+{
+"a": "مررتُ بالمعلماتِ",
+"e": "I passed by the women teachers.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"المعلماتِ",
+"اسم مجرور وعلامة جره الكسرة لأنه جمع مؤنث سالم"
+]
+]
+},
+{
+"a": "جاءَ الرجالُ",
+"e": "The men came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الرجالُ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو جمع تكسير"
+]
+]
+},
+{
+"a": "قرأتُ الكتبَ",
+"e": "I read the books.",
+"i": [
+[
+"قرأتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الكتبَ",
+"مفعول به منصوب وعلامة نصبه الفتحة، وهو جمع تكسير"
+]
+]
+},
+{
+"a": "هؤلاءِ طلابٌ",
+"e": "These are students.",
+"i": [
+[
+"هؤلاءِ",
+"اسم إشارة مبني على الكسر في محل رفع مبتدأ"
+],
+[
+"طلابٌ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو جمع تكسير"
+]
+]
+}
+],
+"q": [
+"Define the plural and name its two kinds.",
+"How is the sound masculine plural formed?",
+"What marks the sound feminine plural in each case?"
+],
+"x": [
+"جاءَ المهندسونَ",
+"رأيتُ المعلماتِ"
+]
+},
+{
+"n": 33,
+"en": "The Masdar and the Participles",
+"ar": "المصدر واسم الفاعل واسم المفعول",
+"k": [
+{
+"t": "The masdar (verbal noun)",
+"c": [
+[
+"المصدر",
+"Definition",
+"A noun signifying the action only, from which verbs are derived."
+],
+[
+"عمله",
+"Its government",
+"It governs like its verb: it takes a subject, and an object if transitive."
+],
+[
+"الترتيب",
+"Order",
+"What it governs cannot come before it."
+]
+]
+},
+{
+"t": "The active participle (ism fa'il)",
+"c": [
+[
+"اسم الفاعل",
+"Definition",
+"Derived from a verb to signify the one who performs the action: كاتبٌ."
+],
+[
+"عمله",
+"Government",
+"It governs like a verb when it means present or future: هذا كاتبٌ الدرسَ."
+],
+[
+"الماضي",
+"Past meaning",
+"Idafah is required: هذا كاتبُ الدرسِ أمسِ."
+]
+]
+},
+{
+"t": "The passive participle (ism maf'ul)",
+"c": [
+[
+"اسم المفعول",
+"Definition",
+"Derived from a passive transitive verb to signify the one upon whom the action fell: مكتوبٌ."
+],
+[
+"عمله",
+"Government",
+"It raises a proxy-subject: رجلٌ مضروبٌ غلامُهُ."
+]
+]
+}
+],
+"s": [
+{
+"a": "أعجبني قيامُ زيدٍ",
+"e": "Zaid's standing amazed me.",
+"i": [
+[
+"أعجبني",
+"أعجبَ فعل ماضٍ، والنون للوقاية، والياء ضمير مفعول به"
+],
+[
+"قيامُ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو مصدر مضاف"
+],
+[
+"زيدٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "أعجبني ضربُ زيدٍ عمرًا",
+"e": "Zaid's striking of Amr amazed me.",
+"i": [
+[
+"أعجبني",
+"فعل ماضٍ، والنون للوقاية، والياء مفعول به"
+],
+[
+"ضربُ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو مصدر مضاف"
+],
+[
+"زيدٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+],
+[
+"عمرًا",
+"مفعول به للمصدر منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "هذا كاتبٌ الدرسَ",
+"e": "This one is writing the lesson.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"كاتبٌ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو اسم فاعل"
+],
+[
+"الدرسَ",
+"مفعول به لاسم الفاعل منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "هذا كاتبُ الدرسِ أمسِ",
+"e": "This one wrote the lesson yesterday.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"كاتبُ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو مضاف"
+],
+[
+"الدرسِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+],
+[
+"أمسِ",
+"ظرف زمان مبني على الكسر في محل نصب"
+]
+]
+},
+{
+"a": "جاءَ رجلٌ ناصرٌ أباهُ",
+"e": "A man came, helping his father.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"رجلٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"ناصرٌ",
+"نعت مرفوع وعلامة رفعه الضمة، وهو اسم فاعل"
+],
+[
+"أباهُ",
+"مفعول به لاسم الفاعل منصوب وعلامة نصبه الألف، وهو مضاف، والهاء مضاف إليه"
+]
+]
+},
+{
+"a": "الكتابُ مقروءٌ",
+"e": "The book is read.",
+"i": [
+[
+"الكتابُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"مقروءٌ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو اسم مفعول"
+]
+]
+},
+{
+"a": "هذا رجلٌ مضروبٌ غلامُهُ",
+"e": "This is a man whose servant is struck.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"رجلٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+],
+[
+"مضروبٌ",
+"نعت مرفوع وعلامة رفعه الضمة، وهو اسم مفعول"
+],
+[
+"غلامُهُ",
+"غلامُ نائب فاعل لاسم المفعول مرفوع وعلامة رفعه الضمة، والهاء مضاف إليه"
+]
+]
+}
+],
+"q": [
+"Define the masdar and explain how it governs.",
+"When does the active participle govern like a verb?",
+"Define the passive participle and give one example."
+],
+"x": [
+"أعجبني كتابةُ الدرسِ",
+"هذا قارئٌ الكتابَ"
+]
+},
+{
+"n": 34,
+"en": "The Verbal Adjective and the Superlative Noun",
+"ar": "الصفة المشبهة واسم التفضيل",
+"k": [
+{
+"t": "The verbal adjective (sifa mushabbaha)",
+"c": [
+[
+"الصفة المشبهة",
+"Definition",
+"A noun derived from an intransitive verb to signify the one who does an action with a meaning of permanence."
+],
+[
+"عملها",
+"Government",
+"It governs like its verb: زيدٌ حسنٌ وجهُهُ."
+]
+]
+},
+{
+"t": "The superlative noun (ism tafdil)",
+"c": [
+[
+"اسم التفضيل",
+"Definition",
+"A noun derived to signify that two things share a quality, one exceeding the other."
+],
+[
+"وزنه",
+"Its pattern",
+"Mostly on the pattern أفعل: أفضل، أكرم."
+],
+[
+"الاستعمال",
+"Use",
+"With min, with idafah, or with al."
+]
+]
+},
+{
+"t": "Agreement of the superlative",
+"c": [
+[
+"المضاف",
+"With idafah",
+"Singular and masculine is permissible when the second term has al: زيدٌ أفضلُ الناسِ."
+],
+[
+"المؤنث",
+"Feminine",
+"فضلى for the feminine: فاطمةُ فُضلى النساءِ."
+],
+[
+"المثنى",
+"Dual",
+"الزيدانِ أفضلا الناسِ."
+]
+]
+}
+],
+"s": [
+{
+"a": "زيدٌ حسنٌ وجهُهُ",
+"e": "Zaid's face is beautiful.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"حسنٌ",
+"خبر مرفوع وعلامة رفعه الضمة، وهو صفة مشبهة"
+],
+[
+"وجهُهُ",
+"وجهُ فاعل مرفوع وعلامة رفعه الضمة، وهو مضاف، والهاء مضاف إليه"
+]
+]
+},
+{
+"a": "هذا رجلٌ حسنٌ وجهُهُ",
+"e": "This is a man with a beautiful face.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"رجلٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+],
+[
+"حسنٌ",
+"نعت مرفوع وعلامة رفعه الضمة، وهو صفة مشبهة"
+],
+[
+"وجهُهُ",
+"فاعل مرفوع وعلامة رفعه الضمة، وهو مضاف، والهاء مضاف إليه"
+]
+]
+},
+{
+"a": "زيدٌ أفضلُ الناسِ",
+"e": "Zaid is the best of the people.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"أفضلُ",
+"خبر مرفوع بالضمة، ممنوع من الصرف للوصفية ووزن الفعل، وهو مضاف"
+],
+[
+"الناسِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "فاطمةُ فُضلى النساءِ",
+"e": "Fatimah is the best of the women.",
+"i": [
+[
+"فاطمةُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"فُضلى",
+"خبر مرفوع وعلامة رفعه الضمة المقدرة على الألف للتعذر، وهو مضاف"
+],
+[
+"النساءِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "محمدٌ أكرمُ من عمرٍو",
+"e": "Muhammad is more generous than Amr.",
+"i": [
+[
+"محمدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"أكرمُ",
+"خبر مرفوع وعلامة رفعه الضمة، ممنوع من الصرف للوصفية ووزن الفعل"
+],
+[
+"من",
+"حرف جر مبني على السكون"
+],
+[
+"عمرٍو",
+"اسم مجرور بمن وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "هذا أحسنُ الطلابِ خُلقًا",
+"e": "This is the best of the students in character.",
+"i": [
+[
+"هذا",
+"اسم إشارة مبني في محل رفع مبتدأ"
+],
+[
+"أحسنُ",
+"خبر مرفوع بالضمة، ممنوع من الصرف، وهو مضاف"
+],
+[
+"الطلابِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+],
+[
+"خُلقًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "الزيدانِ أفضلا الناسِ",
+"e": "The two Zaids are the best of the people.",
+"i": [
+[
+"الزيدانِ",
+"مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى"
+],
+[
+"أفضلا",
+"خبر مرفوع وعلامة رفعه الألف لأنه مثنى، وحُذفت النون للإضافة، وهو مضاف"
+],
+[
+"الناسِ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+}
+],
+"q": [
+"Define the verbal adjective.",
+"Define the superlative noun and give its common pattern.",
+"How do you form the feminine of أفضل?"
+],
+"x": [
+"علي أفضلُ الطلابِ",
+"هذه المرأةُ حسنةٌ أخلاقُها"
+]
+},
+{
+"n": 35,
+"en": "The Verb: Past and Present, and the I'rab of the Present",
+"ar": "الفعل: الماضي والمضارع وإعراب المضارع",
+"k": [
+{
+"t": "The verb in the book's second part",
+"c": [
+[
+"الماضي",
+"The past verb",
+"Fixed (mabni): on the fatha, the sukun, or the damma."
+],
+[
+"المضارع",
+"The present verb",
+"Declinable because it resembles the noun: in letters, vowels and meaning."
+]
+]
+},
+{
+"t": "The cases of the present verb",
+"c": [
+[
+"الرفع",
+"Raised",
+"Marked by the damma: يكتبُ."
+],
+[
+"النصب",
+"Accusative",
+"Marked by the fatha: لن يكتبَ."
+],
+[
+"الجزم",
+"Jussive",
+"Marked by the sukun: لم يكتبْ."
+]
+]
+},
+{
+"t": "The four perspectives",
+"c": [
+[
+"الصحيح",
+"Sound verb",
+"Takes the damma, fatha and sukun."
+],
+[
+"الأفعال الخمسة",
+"The five verbs",
+"Raised by the presence of the nun, accusative and jussive by dropping it."
+],
+[
+"الناقص",
+"Defective verb",
+"The damma is estimated on the weak letter: يرمي."
+]
+]
+}
+],
+"s": [
+{
+"a": "يكتبُ زيدٌ",
+"e": "Zaid writes.",
+"i": [
+[
+"يكتبُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "لن يكتبَ زيدٌ",
+"e": "Zaid will not write.",
+"i": [
+[
+"لن",
+"حرف نفي ونصب واستقبال مبني على السكون"
+],
+[
+"يكتبَ",
+"فعل مضارع منصوب بلن وعلامة نصبه الفتحة"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "لم يكتبْ زيدٌ",
+"e": "Zaid did not write.",
+"i": [
+[
+"لم",
+"حرف نفي وجزم وقلب مبني على السكون"
+],
+[
+"يكتبْ",
+"فعل مضارع مجزوم بلم وعلامة جزمه السكون"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "الطالبانِ يكتبانِ",
+"e": "The two students write.",
+"i": [
+[
+"الطالبانِ",
+"مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى"
+],
+[
+"يكتبانِ",
+"فعل مضارع مرفوع وعلامة رفعه ثبوت النون لأنه من الأفعال الخمسة"
+],
+[
+"الألف",
+"ضمير متصل مبني على السكون في محل رفع فاعل"
+]
+]
+},
+{
+"a": "الطالبانِ لن يكتبا",
+"e": "The two students will not write.",
+"i": [
+[
+"الطالبانِ",
+"مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى"
+],
+[
+"لن",
+"حرف نفي ونصب واستقبال مبني على السكون"
+],
+[
+"يكتبا",
+"فعل مضارع منصوب بلن وعلامة نصبه حذف النون لأنه من الأفعال الخمسة"
+],
+[
+"الألف",
+"ضمير متصل مبني في محل رفع فاعل"
+]
+]
+},
+{
+"a": "المعلمونَ لم يكتبوا",
+"e": "The teachers did not write.",
+"i": [
+[
+"المعلمونَ",
+"مبتدأ مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+],
+[
+"لم",
+"حرف نفي وجزم وقلب مبني على السكون"
+],
+[
+"يكتبوا",
+"فعل مضارع مجزوم بلم وعلامة جزمه حذف النون لأنه من الأفعال الخمسة"
+],
+[
+"الواو",
+"ضمير متصل مبني على السكون في محل رفع فاعل، والألف فارقة"
+]
+]
+},
+{
+"a": "زيدٌ يرمي",
+"e": "Zaid throws.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"يرمي",
+"فعل مضارع مرفوع وعلامة رفعه الضمة المقدرة على الياء للثقل، والفاعل ضمير مستتر تقديره هو"
+]
+]
+}
+],
+"q": [
+"On what is the past verb built?",
+"Why is the present verb declinable?",
+"Which verbs are called the five verbs and how are they declined?"
+],
+"x": [
+"لن يذهبَ الولدُ",
+"لم يخرجْ المعلمُ"
+]
+},
+{
+"n": 36,
+"en": "The Verb: What Governs the Present Verb",
+"ar": "الفعل: نواصب المضارع وجوازمه",
+"k": [
+{
+"t": "The nasb particles",
+"c": [
+[
+"أنْ",
+"An",
+"The masdar particle: أريدُ أنْ أقرأَ."
+],
+[
+"لن",
+"Lan",
+"Negation for the future: لن أخرجَ."
+],
+[
+"كي وإذن",
+"Kay and idhan",
+"Kay shows purpose; idhan is a reply particle: إذنْ أكرمَكَ."
+]
+]
+},
+{
+"t": "The jazm particles",
+"c": [
+[
+"لم ولما",
+"Lam and lamma",
+"They negate and turn the verb to the past: لم يحضرْ."
+],
+[
+"لا الناهية",
+"Prohibitive la",
+"لا تكذبْ."
+],
+[
+"أدوات الشرط",
+"Conditional particles",
+"They jussive two verbs, the condition and the response: إنْ تدرسْ تنجحْ."
+]
+]
+}
+],
+"s": [
+{
+"a": "أريدُ أنْ أقرأَ",
+"e": "I want to read.",
+"i": [
+[
+"أريدُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة، والفاعل مستتر تقديره أنا"
+],
+[
+"أنْ",
+"حرف مصدري ونصب مبني على السكون"
+],
+[
+"أقرأَ",
+"فعل مضارع منصوب بأن وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "لن أخرجَ",
+"e": "I will not go out.",
+"i": [
+[
+"لن",
+"حرف نفي ونصب واستقبال مبني على السكون"
+],
+[
+"أخرجَ",
+"فعل مضارع منصوب بلن وعلامة نصبه الفتحة، والفاعل مستتر تقديره أنا"
+]
+]
+},
+{
+"a": "جئتُ لكي أتعلمَ",
+"e": "I came in order to learn.",
+"i": [
+[
+"جئتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"لـ",
+"حرف جر مبني على الكسر"
+],
+[
+"كي",
+"حرف مصدري ونصب مبني على السكون"
+],
+[
+"أتعلمَ",
+"فعل مضارع منصوب بكي وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "إذنْ أكرمَكَ",
+"e": "Then I will honor you.",
+"i": [
+[
+"إذنْ",
+"حرف جواب ونصب مبني على السكون"
+],
+[
+"أكرمَ",
+"فعل مضارع منصوب بإذن وعلامة نصبه الفتحة، والفاعل مستتر تقديره أنا"
+],
+[
+"كَ",
+"ضمير متصل مبني في محل نصب مفعول به"
+]
+]
+},
+{
+"a": "لم يحضرْ خالدٌ",
+"e": "Khalid did not attend.",
+"i": [
+[
+"لم",
+"حرف نفي وجزم وقلب مبني على السكون"
+],
+[
+"يحضرْ",
+"فعل مضارع مجزوم بلم وعلامة جزمه السكون"
+],
+[
+"خالدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "لا تكذبْ",
+"e": "Do not lie.",
+"i": [
+[
+"لا",
+"حرف نهي وجزم مبني على السكون"
+],
+[
+"تكذبْ",
+"فعل مضارع مجزوم بلا الناهية وعلامة جزمه السكون، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "إنْ تدرسْ تنجحْ",
+"e": "If you study, you will succeed.",
+"i": [
+[
+"إنْ",
+"حرف شرط جازم مبني على السكون"
+],
+[
+"تدرسْ",
+"فعل الشرط مجزوم بإنْ وعلامة جزمه السكون"
+],
+[
+"تنجحْ",
+"جواب الشرط مجزوم وعلامة جزمه السكون"
+]
+]
+}
+],
+"q": [
+"Name four particles that make the present verb accusative.",
+"Name three particles that make the present verb jussive.",
+"What does lam do to the meaning of the verb?"
+],
+"x": [
+"لن أسافرَ غدًا",
+"لا تتركْ الصلاةَ"
+]
+},
+{
+"n": 37,
+"en": "The Present Verb and the Words of Requital",
+"ar": "المضارع وأدوات الشرط وجوابها",
+"k": [
+{
+"t": "Condition and requital",
+"c": [
+[
+"أداة الشرط",
+"Word of requital",
+"A particle or noun entered on two sentences to show that the first is the cause of the second."
+],
+[
+"الشرط",
+"The condition",
+"The first sentence."
+],
+[
+"الجواب",
+"The requital",
+"The second sentence, which follows the condition."
+]
+]
+},
+{
+"t": "The ruling on the two verbs",
+"c": [
+[
+"مضارعان",
+"Both present",
+"Both are jussive: إنْ تدرسْ تنجحْ."
+],
+[
+"ماضيان",
+"Both past",
+"Both are in the position of jussive, built on their endings: إنْ جئتَ أكرمتُكَ."
+],
+[
+"الأدوات",
+"Particles and nouns",
+"إنْ، مَنْ، ما، مهما، أينما and others."
+]
+]
+},
+{
+"t": "The fa of the requital",
+"c": [
+[
+"الفاء",
+"When the fa is required",
+"When the requital is not a verb able to take the jussive, such as a nominal sentence, a negated verb or a command."
+],
+[
+"الموضع",
+"Position",
+"The requital is then in the position of jussive."
+]
+]
+}
+],
+"s": [
+{
+"a": "مَنْ يجتهدْ ينجحْ",
+"e": "Whoever strives succeeds.",
+"i": [
+[
+"مَنْ",
+"اسم شرط جازم مبني على السكون في محل رفع مبتدأ"
+],
+[
+"يجتهدْ",
+"فعل الشرط مجزوم وعلامة جزمه السكون"
+],
+[
+"ينجحْ",
+"جواب الشرط مجزوم وعلامة جزمه السكون"
+]
+]
+},
+{
+"a": "ما تفعلْ أفعلْ",
+"e": "Whatever you do, I will do.",
+"i": [
+[
+"ما",
+"اسم شرط جازم مبني على السكون في محل نصب مفعول به مقدم"
+],
+[
+"تفعلْ",
+"فعل الشرط مجزوم وعلامة جزمه السكون"
+],
+[
+"أفعلْ",
+"جواب الشرط مجزوم وعلامة جزمه السكون"
+]
+]
+},
+{
+"a": "إنْ جئتَني أكرمْكَ",
+"e": "If you come to me, I will honor you.",
+"i": [
+[
+"إنْ",
+"حرف شرط جازم مبني على السكون"
+],
+[
+"جئتَني",
+"فعل ماضٍ في محل جزم فعل الشرط، والتاء فاعل، والنون للوقاية، والياء مفعول به"
+],
+[
+"أكرمْكَ",
+"جواب الشرط مجزوم بالسكون، والفاعل مستتر تقديره أنا، والكاف مفعول به"
+]
+]
+},
+{
+"a": "إنْ تدرسْ فأنتَ ناجحٌ",
+"e": "If you study, then you are successful.",
+"i": [
+[
+"إنْ",
+"حرف شرط جازم مبني على السكون"
+],
+[
+"تدرسْ",
+"فعل الشرط مجزوم وعلامة جزمه السكون"
+],
+[
+"الفاء",
+"رابطة لجواب الشرط حرف مبني على الفتح"
+],
+[
+"أنتَ ناجحٌ",
+"مبتدأ وخبر، والجملة في محل جزم جواب الشرط"
+]
+]
+},
+{
+"a": "مهما تقلْ أسمعْ",
+"e": "Whatever you say, I will hear.",
+"i": [
+[
+"مهما",
+"اسم شرط جازم مبني على السكون في محل نصب مفعول به مقدم"
+],
+[
+"تقلْ",
+"فعل الشرط مجزوم بحذف حرف العلة"
+],
+[
+"أسمعْ",
+"جواب الشرط مجزوم وعلامة جزمه السكون"
+]
+]
+},
+{
+"a": "أينما تذهبْ أذهبْ",
+"e": "Wherever you go, I will go.",
+"i": [
+[
+"أينما",
+"أين اسم شرط جازم ظرف مكان مبني على الفتح في محل نصب، وما زائدة"
+],
+[
+"تذهبْ",
+"فعل الشرط مجزوم وعلامة جزمه السكون"
+],
+[
+"أذهبْ",
+"جواب الشرط مجزوم وعلامة جزمه السكون"
+]
+]
+},
+{
+"a": "إنْ تكذبْ فلن تنجحَ",
+"e": "If you lie, you will not succeed.",
+"i": [
+[
+"إنْ",
+"حرف شرط جازم مبني على السكون"
+],
+[
+"تكذبْ",
+"فعل الشرط مجزوم وعلامة جزمه السكون"
+],
+[
+"الفاء",
+"رابطة لجواب الشرط حرف مبني على الفتح"
+],
+[
+"لن تنجحَ",
+"لن حرف نصب، وتنجحَ فعل مضارع منصوب، والجملة في محل جزم جواب الشرط"
+]
+]
+}
+],
+"q": [
+"Define the word of requital.",
+"Name three conditional nouns or particles.",
+"When must the fa join the requital?"
+],
+"x": [
+"مَنْ يزرعْ يحصدْ",
+"إنْ تصدقْ فأنتَ فائزٌ"
+]
+},
+{
+"n": 38,
+"en": "The Command Verb and the Passive Verb",
+"ar": "فعل الأمر وفعل المجهول",
+"k": [
+{
+"t": "The command verb",
+"c": [
+[
+"فعل الأمر",
+"Definition",
+"A word seeking an action from the one addressed, formed by dropping the present particle."
+],
+[
+"همزة الوصل",
+"The hamza",
+"A hamza is added if what follows is vowelless."
+],
+[
+"بناؤه",
+"Built",
+"On the sign of the jussive: sukun, dropping the nun, or dropping the weak letter."
+]
+]
+},
+{
+"t": "The passive verb",
+"c": [
+[
+"المجهول",
+"Definition",
+"A verb whose subject is dropped and whose object is put in its place."
+],
+[
+"الماضي",
+"Past",
+"Damma on the first letter, kasra before the last: كُتِبَ."
+],
+[
+"المضارع",
+"Present",
+"Damma on the first letter, fatha before the last: يُفتَحُ."
+]
+]
+}
+],
+"s": [
+{
+"a": "اكتبْ الدرسَ",
+"e": "Write the lesson.",
+"i": [
+[
+"اكتبْ",
+"فعل أمر مبني على السكون، والفاعل مستتر تقديره أنت"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "قومي يا هندُ",
+"e": "Stand, Hind!",
+"i": [
+[
+"قومي",
+"فعل أمر مبني على حذف النون لأنه من الأفعال الخمسة، والياء فاعل"
+],
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"هندُ",
+"منادى مفرد علم مبني على الضم في محل نصب"
+]
+]
+},
+{
+"a": "اذهبوا إلى المدرسةِ",
+"e": "Go to school.",
+"i": [
+[
+"اذهبوا",
+"فعل أمر مبني على حذف النون، والواو فاعل، والألف فارقة"
+],
+[
+"إلى",
+"حرف جر مبني على السكون"
+],
+[
+"المدرسةِ",
+"اسم مجرور بإلى وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "اخشَ اللهَ",
+"e": "Fear Allah.",
+"i": [
+[
+"اخشَ",
+"فعل أمر مبني على حذف حرف العلة، والفاعل مستتر تقديره أنت"
+],
+[
+"اللهَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "يُفتحُ البابُ",
+"e": "The door is opened.",
+"i": [
+[
+"يُفتحُ",
+"فعل مضارع مبني للمجهول مرفوع وعلامة رفعه الضمة"
+],
+[
+"البابُ",
+"نائب فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "قيلَ الحقُّ",
+"e": "The truth was said.",
+"i": [
+[
+"قيلَ",
+"فعل ماضٍ مبني للمجهول مبني على الفتح"
+],
+[
+"الحقُّ",
+"نائب فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "أُكرِمَ المجتهدُ",
+"e": "The diligent one was honored.",
+"i": [
+[
+"أُكرِمَ",
+"فعل ماضٍ مبني للمجهول مبني على الفتح"
+],
+[
+"المجتهدُ",
+"نائب فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"How is the command verb formed from the present verb?",
+"On what is the command verb built?",
+"How is the past passive verb formed?"
+],
+"x": [
+"اجلسْ هنا",
+"فُتِحَ الكتابُ"
+]
+},
+{
+"n": 39,
+"en": "Transitive and Intransitive Verbs, and the Verbs of the Heart",
+"ar": "الفعل اللازم والمتعدي وأفعال القلوب",
+"k": [
+{
+"t": "Two divisions of the verb",
+"c": [
+[
+"اللازم",
+"Intransitive",
+"The action stays with the subject: نامَ الطفلُ."
+],
+[
+"المتعدي",
+"Transitive",
+"The action passes to an object: أكرمتُ زيدًا."
+]
+]
+},
+{
+"t": "Two objects",
+"c": [
+[
+"مفعولان",
+"Not from the heart",
+"Verbs like أعطى and كسا take two objects: أعطيتُ زيدًا درهمًا."
+],
+[
+"التقديم",
+"Order",
+"Either object may be omitted, unlike the verbs of the heart."
+]
+]
+},
+{
+"t": "Verbs of the heart",
+"c": [
+[
+"أفعال القلوب",
+"Meaning",
+"They convey certainty or preponderance: ظنَّ، حسبَ، علمَ، وجدَ."
+],
+[
+"عملها",
+"Government",
+"They enter on the subject and predicate and make both accusative as objects."
+],
+[
+"الإلغاء",
+"Cancelling",
+"The verb may be cancelled when it falls in the middle or at the end."
+]
+]
+}
+],
+"s": [
+{
+"a": "أعطيتُ زيدًا درهمًا",
+"e": "I gave Zaid a dirham.",
+"i": [
+[
+"أعطيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"زيدًا",
+"مفعول به أول منصوب وعلامة نصبه الفتحة"
+],
+[
+"درهمًا",
+"مفعول به ثانٍ منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "علمتُ زيدًا فاضلًا",
+"e": "I knew Zaid to be virtuous.",
+"i": [
+[
+"علمتُ",
+"فعل ماضٍ من أفعال القلوب مبني على السكون، والتاء فاعل"
+],
+[
+"زيدًا",
+"مفعول به أول منصوب وعلامة نصبه الفتحة"
+],
+[
+"فاضلًا",
+"مفعول به ثانٍ منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ظننتُ الجوَّ باردًا",
+"e": "I thought the weather was cold.",
+"i": [
+[
+"ظننتُ",
+"فعل ماضٍ من أفعال القلوب مبني على السكون، والتاء فاعل"
+],
+[
+"الجوَّ",
+"مفعول به أول منصوب وعلامة نصبه الفتحة"
+],
+[
+"باردًا",
+"مفعول به ثانٍ منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "وجدتُ العلمَ نافعًا",
+"e": "I found knowledge beneficial.",
+"i": [
+[
+"وجدتُ",
+"فعل ماضٍ من أفعال القلوب مبني على السكون، والتاء فاعل"
+],
+[
+"العلمَ",
+"مفعول به أول منصوب وعلامة نصبه الفتحة"
+],
+[
+"نافعًا",
+"مفعول به ثانٍ منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "حسبتُ المسألةَ سهلةً",
+"e": "I reckoned the question easy.",
+"i": [
+[
+"حسبتُ",
+"فعل ماضٍ من أفعال القلوب مبني على السكون، والتاء فاعل"
+],
+[
+"المسألةَ",
+"مفعول به أول منصوب وعلامة نصبه الفتحة"
+],
+[
+"سهلةً",
+"مفعول به ثانٍ منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "كسوتُ الفقيرَ ثوبًا",
+"e": "I clothed the poor man with a garment.",
+"i": [
+[
+"كسوتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الفقيرَ",
+"مفعول به أول منصوب وعلامة نصبه الفتحة"
+],
+[
+"ثوبًا",
+"مفعول به ثانٍ منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "نامَ الطفلُ",
+"e": "The child slept.",
+"i": [
+[
+"نامَ",
+"فعل ماضٍ لازم مبني على الفتح"
+],
+[
+"الطفلُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"What is the difference between a transitive and an intransitive verb?",
+"Name three verbs that take two objects, not from the heart.",
+"What do the verbs of the heart do to the subject and predicate?"
+],
+"x": [
+"ظننتُ الأمرَ سهلًا",
+"جلسَ الضيفُ"
+]
+},
+{
+"n": 40,
+"en": "The Defective Verbs and the Verbs of Approximation",
+"ar": "الأفعال الناقصة وأفعال المقاربة",
+"k": [
+{
+"t": "The defective verbs",
+"c": [
+[
+"الأفعال الناقصة",
+"Definition",
+"Verbs coined to affirm a description for the subject, entered on the subject and predicate."
+],
+[
+"عملها",
+"Government",
+"The subject stays nominative as its noun; the predicate becomes accusative as its khabar."
+],
+[
+"أمثلتها",
+"Examples",
+"كان، أمسى، أصبح، ظلَّ، صار، ما زال."
+]
+]
+},
+{
+"t": "The verbs of approximation",
+"c": [
+[
+"أفعال المقاربة",
+"Definition",
+"Verbs coined to show how near the khabar is to happening."
+],
+[
+"كاد",
+"Kada",
+"Its khabar is a present verb: كادَ الغريقُ يموتُ."
+],
+[
+"عسى",
+"'Asa",
+"Its khabar is usually an + a present verb: عسى اللهُ أنْ يشفيَكَ."
+]
+]
+}
+],
+"s": [
+{
+"a": "أمسى الجوُّ باردًا",
+"e": "The weather became cold in the evening.",
+"i": [
+[
+"أمسى",
+"فعل ماضٍ ناقص مبني على الفتح المقدر على الألف للتعذر"
+],
+[
+"الجوُّ",
+"اسم أمسى مرفوع وعلامة رفعه الضمة"
+],
+[
+"باردًا",
+"خبر أمسى منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ظلَّ الطالبُ ساهرًا",
+"e": "The student remained awake.",
+"i": [
+[
+"ظلَّ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"الطالبُ",
+"اسم ظل مرفوع وعلامة رفعه الضمة"
+],
+[
+"ساهرًا",
+"خبر ظل منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ما زالَ زيدٌ مجتهدًا",
+"e": "Zaid is still diligent.",
+"i": [
+[
+"ما",
+"حرف نفي مبني على السكون لا محل له"
+],
+[
+"زالَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"زيدٌ",
+"اسم زال مرفوع وعلامة رفعه الضمة"
+],
+[
+"مجتهدًا",
+"خبر زال منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "كانَ زيدٌ يكتبُ",
+"e": "Zaid was writing.",
+"i": [
+[
+"كانَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"زيدٌ",
+"اسم كان مرفوع وعلامة رفعه الضمة"
+],
+[
+"يكتبُ",
+"فعل مضارع مرفوع، والفاعل مستتر تقديره هو، والجملة في محل نصب خبر كان"
+]
+]
+},
+{
+"a": "صارَ الماءُ بخارًا",
+"e": "The water became steam.",
+"i": [
+[
+"صارَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"الماءُ",
+"اسم صار مرفوع وعلامة رفعه الضمة"
+],
+[
+"بخارًا",
+"خبر صار منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "عسى اللهُ أنْ يشفيَكَ",
+"e": "Perhaps Allah will heal you.",
+"i": [
+[
+"عسى",
+"فعل ماضٍ ناقص من أفعال المقاربة مبني على الفتح المقدر على الألف"
+],
+[
+"اللهُ",
+"اسم عسى مرفوع وعلامة رفعه الضمة"
+],
+[
+"أنْ يشفيَكَ",
+"أنْ حرف مصدري ونصب، ويشفيَ فعل مضارع منصوب، والكاف مفعول به، والمصدر المؤول في محل نصب خبر عسى"
+]
+]
+},
+{
+"a": "كادَ الغريقُ يموتُ",
+"e": "The drowning man almost died.",
+"i": [
+[
+"كادَ",
+"فعل ماضٍ ناقص من أفعال المقاربة مبني على الفتح"
+],
+[
+"الغريقُ",
+"اسم كاد مرفوع وعلامة رفعه الضمة"
+],
+[
+"يموتُ",
+"فعل مضارع مرفوع، والفاعل مستتر تقديره هو، والجملة في محل نصب خبر كاد"
+]
+]
+}
+],
+"q": [
+"What do the defective verbs do to the subject and predicate?",
+"Name the verbs of approximation.",
+"What is the khabar of kada?"
+],
+"x": [
+"أصبحَ الطالبُ نشيطًا",
+"كادَ المطرُ ينزلُ"
+]
+},
+{
+"n": 41,
+"en": "The Verb of Surprise, Praise and Blame",
+"ar": "فعل التعجب وأفعال المدح والذم",
+"k": [
+{
+"t": "The verb of surprise",
+"c": [
+[
+"التعجب",
+"Definition",
+"A verb coined to show surprise."
+],
+[
+"ما أفعلَهُ",
+"First form",
+"ما أحسنَ زيدًا: How beautiful Zaid is."
+],
+[
+"أفعِلْ به",
+"Second form",
+"أحسِنْ بزيدٍ."
+]
+]
+},
+{
+"t": "Verbs of praise and blame",
+"c": [
+[
+"نِعمَ وحبَّذا",
+"Praise",
+"نِعمَ الرجلُ زيدٌ، حبَّذا زيدٌ."
+],
+[
+"بئسَ",
+"Blame",
+"بئسَ الرجلُ خالدٌ."
+],
+[
+"المخصوص",
+"The specified",
+"The one praised or blamed, after the verb and its subject."
+]
+]
+}
+],
+"s": [
+{
+"a": "ما أحسنَ زيدًا",
+"e": "How good Zaid is!",
+"i": [
+[
+"ما",
+"اسم تعجب مبني على السكون في محل رفع مبتدأ"
+],
+[
+"أحسنَ",
+"فعل ماضٍ للتعجب مبني على الفتح، والفاعل مستتر تقديره هو يعود إلى ما"
+],
+[
+"زيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة، والجملة في محل رفع خبر ما"
+]
+]
+},
+{
+"a": "ما أجملَ السماءَ",
+"e": "How beautiful the sky is!",
+"i": [
+[
+"ما",
+"اسم تعجب مبني على السكون في محل رفع مبتدأ"
+],
+[
+"أجملَ",
+"فعل ماضٍ للتعجب مبني على الفتح، والفاعل مستتر تقديره هو"
+],
+[
+"السماءَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "أحسِنْ بزيدٍ",
+"e": "How good Zaid is!",
+"i": [
+[
+"أحسِنْ",
+"فعل ماضٍ جاء على صورة الأمر للتعجب، مبني على الفتح"
+],
+[
+"بـ",
+"حرف جر زائد مبني على الكسر"
+],
+[
+"زيدٍ",
+"فاعل مرفوع محلًا مجرور لفظًا بالباء الزائدة"
+]
+]
+},
+{
+"a": "نِعمَ الرجلُ زيدٌ",
+"e": "What a good man Zaid is.",
+"i": [
+[
+"نِعمَ",
+"فعل ماضٍ جامد لإنشاء المدح مبني على الفتح"
+],
+[
+"الرجلُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"زيدٌ",
+"المخصوص بالمدح مبتدأ مؤخر مرفوع، والجملة قبله خبر مقدم"
+]
+]
+},
+{
+"a": "بئسَ الرجلُ خالدٌ",
+"e": "What a bad man Khalid is.",
+"i": [
+[
+"بئسَ",
+"فعل ماضٍ جامد لإنشاء الذم مبني على الفتح"
+],
+[
+"الرجلُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"خالدٌ",
+"المخصوص بالذم مبتدأ مؤخر مرفوع، والجملة قبله خبر مقدم"
+]
+]
+},
+{
+"a": "نِعمَ رجلًا زيدٌ",
+"e": "What a good man Zaid is.",
+"i": [
+[
+"نِعمَ",
+"فعل ماضٍ جامد لإنشاء المدح مبني على الفتح، والفاعل مستتر تقديره هو"
+],
+[
+"رجلًا",
+"تمييز منصوب وعلامة نصبه الفتحة"
+],
+[
+"زيدٌ",
+"المخصوص بالمدح مبتدأ مؤخر مرفوع"
+]
+]
+},
+{
+"a": "حبَّذا زيدٌ",
+"e": "How lovable Zaid is.",
+"i": [
+[
+"حبَّ",
+"فعل ماضٍ لإنشاء المدح مبني على الفتح"
+],
+[
+"ذا",
+"اسم إشارة مبني على السكون في محل رفع فاعل"
+],
+[
+"زيدٌ",
+"المخصوص بالمدح مبتدأ مؤخر مرفوع، والجملة قبله خبر مقدم"
+]
+]
+}
+],
+"q": [
+"What are the two forms of the verb of surprise?",
+"Which verbs express praise and which blame?",
+"What is the makhsus?"
+],
+"x": [
+"ما أطيبَ الخبزَ",
+"نِعمَ الصديقُ سعيدٌ"
+]
+},
+{
+"n": 42,
+"en": "The Particles: The Genitive Particles",
+"ar": "الحروف: حروف الجر",
+"k": [
+{
+"t": "What are the genitive particles?",
+"c": [
+[
+"حروف الجر",
+"Definition",
+"Particles coined to connect a verb or a word resembling a verb to a noun, and to make the noun genitive."
+],
+[
+"عددها",
+"Seventeen",
+"من، إلى، عن، على، في، الباء، اللام، الكاف، حتى، مذ، منذ، ربَّ، الواو، التاء and others."
+]
+]
+},
+{
+"t": "Common meanings",
+"c": [
+[
+"من",
+"Min",
+"The beginning of the distance: خرجتُ من البيتِ."
+],
+[
+"إلى وحتى",
+"Ila and hatta",
+"The end of the distance: سرتُ إلى المسجدِ، نمتُ حتى الصباحِ."
+],
+[
+"على وفي",
+"'Ala and fi",
+"Being upon something and being within something."
+]
+]
+},
+{
+"t": "Others",
+"c": [
+[
+"اللام والكاف",
+"Lam and kaf",
+"Lam for ownership, kaf for comparison: المالُ للهِ، زيدٌ كالأسدِ."
+],
+[
+"الواو والتاء",
+"Waw and ta",
+"Particles of an oath: واللهِ، تاللهِ."
+]
+]
+}
+],
+"s": [
+{
+"a": "خرجتُ من البيتِ",
+"e": "I went out of the house.",
+"i": [
+[
+"خرجتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"من",
+"حرف جر مبني على السكون"
+],
+[
+"البيتِ",
+"اسم مجرور بمن وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "سرتُ إلى المسجدِ",
+"e": "I walked to the mosque.",
+"i": [
+[
+"سرتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"إلى",
+"حرف جر مبني على السكون"
+],
+[
+"المسجدِ",
+"اسم مجرور بإلى وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "نمتُ حتى الصباحِ",
+"e": "I slept until morning.",
+"i": [
+[
+"نمتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"حتى",
+"حرف جر مبني على السكون"
+],
+[
+"الصباحِ",
+"اسم مجرور بحتى وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جلستُ على الكرسيِّ",
+"e": "I sat on the chair.",
+"i": [
+[
+"جلستُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"على",
+"حرف جر مبني على السكون"
+],
+[
+"الكرسيِّ",
+"اسم مجرور بعلى وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "المالُ للهِ",
+"e": "The wealth belongs to Allah.",
+"i": [
+[
+"المالُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"لـ",
+"حرف جر مبني على الكسر"
+],
+[
+"اللهِ",
+"اسم مجرور باللام وعلامة جره الكسرة، والجار والمجرور خبر"
+]
+]
+},
+{
+"a": "زيدٌ كالأسدِ",
+"e": "Zaid is like the lion.",
+"i": [
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"كـ",
+"حرف جر للتشبيه مبني على الفتح"
+],
+[
+"الأسدِ",
+"اسم مجرور بالكاف وعلامة جره الكسرة، والجار والمجرور خبر"
+]
+]
+},
+{
+"a": "واللهِ لأجتهدنَّ",
+"e": "By Allah, I will strive.",
+"i": [
+[
+"الواو",
+"حرف قسم وجر مبني على الفتح"
+],
+[
+"اللهِ",
+"اسم مجرور بالواو وعلامة جره الكسرة، والجار والمجرور متعلقان بفعل القسم المحذوف"
+],
+[
+"لأجتهدنَّ",
+"اللام واقعة في جواب القسم، وأجتهدنَّ فعل مضارع مبني على الفتح لاتصاله بنون التوكيد"
+]
+]
+}
+],
+"q": [
+"How many genitive particles are there and what is their function?",
+"What is the difference between min and ila?",
+"Which genitive particles are used in an oath?"
+],
+"x": [
+"ذهبتُ إلى السوقِ",
+"الكتابُ على الطاولةِ"
+]
+},
+{
+"n": 43,
+"en": "Completion of the Genitive Particles",
+"ar": "تتمة حروف الجر",
+"k": [
+{
+"t": "The ba' and the lam",
+"c": [
+[
+"الباء",
+"Ba'",
+"For attachment, for the instrument, for exchange (اشتريتُ الفرسَ بألفٍ), and as an extraneous particle in the khabar: ما زيدٌ بقائمٍ."
+],
+[
+"اللام",
+"Lam",
+"For ownership (المالُ لزيدٍ), for specification, and for the reason: ضربتُهُ للتأديبِ."
+]
+]
+},
+{
+"t": "Fi, 'an and rubba",
+"c": [
+[
+"في",
+"Fi",
+"For containment, whether of place or of time: نظرتُ في الكتابِ."
+],
+[
+"عن",
+"'An",
+"For departing from something: رميتُ السهمَ عن القوسِ."
+],
+[
+"ربَّ",
+"Rubba",
+"For few or many. It enters on an indefinite noun at the start of speech."
+]
+]
+}
+],
+"s": [
+{
+"a": "اشتريتُ الفرسَ بألفٍ",
+"e": "I bought the horse for a thousand.",
+"i": [
+[
+"اشتريتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الفرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"بـ",
+"حرف جر للمقابلة مبني على الكسر"
+],
+[
+"ألفٍ",
+"اسم مجرور بالباء وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "المالُ لزيدٍ",
+"e": "The wealth is Zaid's.",
+"i": [
+[
+"المالُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"لـ",
+"حرف جر للملك مبني على الكسر"
+],
+[
+"زيدٍ",
+"اسم مجرور باللام وعلامة جره الكسرة، والجار والمجرور خبر"
+]
+]
+},
+{
+"a": "ضربتُهُ للتأديبِ",
+"e": "I struck him for discipline.",
+"i": [
+[
+"ضربتُهُ",
+"فعل ماضٍ وفاعل ومفعول به"
+],
+[
+"لـ",
+"حرف جر للتعليل مبني على الكسر"
+],
+[
+"التأديبِ",
+"اسم مجرور باللام وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "نظرتُ في الكتابِ",
+"e": "I looked into the book.",
+"i": [
+[
+"نظرتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"في",
+"حرف جر للظرفية مبني على السكون"
+],
+[
+"الكتابِ",
+"اسم مجرور بفي وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "رميتُ السهمَ عن القوسِ",
+"e": "I shot the arrow from the bow.",
+"i": [
+[
+"رميتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"السهمَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"عن",
+"حرف جر للمجاوزة مبني على السكون"
+],
+[
+"القوسِ",
+"اسم مجرور بعن وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "ما زيدٌ بقائمٍ",
+"e": "Zaid is not standing.",
+"i": [
+[
+"ما",
+"حرف نفي مشبه بليس مبني على السكون"
+],
+[
+"زيدٌ",
+"اسم ما مرفوع وعلامة رفعه الضمة"
+],
+[
+"بـ",
+"حرف جر زائد مبني على الكسر"
+],
+[
+"قائمٍ",
+"خبر ما مجرور لفظًا بالباء الزائدة منصوب محلًا"
+]
+]
+}
+],
+"q": [
+"List three meanings of the ba'.",
+"What is the difference between the lam of ownership and the lam of reason?",
+"When is rubba used?"
+],
+"x": [
+"نظرتُ في المرآةِ",
+"ما الطالبُ بكسولٍ"
+]
+},
+{
+"n": 44,
+"en": "The Remaining Genitive Particles",
+"ar": "بقية حروف الجر",
+"k": [
+{
+"t": "Particles of the oath",
+"c": [
+[
+"الواو والباء والتاء",
+"Waw, ba' and ta'",
+"The waw goes on an apparent noun; the ba' goes on an apparent noun or a pronoun; the ta' is only for the name of Allah."
+],
+[
+"جواب القسم",
+"The reply",
+"The reply to the oath is a sentence, usually with inna, or lam in the nominal sentence."
+]
+]
+},
+{
+"t": "Others",
+"c": [
+[
+"الكاف",
+"Kaf",
+"For comparison: مررتُ برجلٍ كالأسدِ."
+],
+[
+"مذ ومنذ",
+"Mudh and mundhu",
+"For time: ما رأيتُهُ منذُ الصباحِ."
+],
+[
+"خلا وعدا وحاشا",
+"Exception",
+"They may be used as genitive particles for the exception: جاءَ القومُ خلا زيدٍ."
+]
+]
+}
+],
+"s": [
+{
+"a": "باللهِ إنَّ زيدًا عادلٌ",
+"e": "By Allah, Zaid is just.",
+"i": [
+[
+"بـ",
+"حرف قسم وجر مبني على الكسر"
+],
+[
+"اللهِ",
+"اسم مجرور وعلامة جره الكسرة، والجار والمجرور متعلقان بفعل القسم المحذوف"
+],
+[
+"إنَّ زيدًا عادلٌ",
+"جملة جواب القسم لا محل لها: إنَّ حرف توكيد، وزيدًا اسمها، وعادلٌ خبرها"
+]
+]
+},
+{
+"a": "تاللهِ لأفعلنَّ الخيرَ",
+"e": "By Allah, I will do good.",
+"i": [
+[
+"تـ",
+"حرف قسم وجر خاص بلفظ الجلالة"
+],
+[
+"اللهِ",
+"اسم مجرور بالتاء وعلامة جره الكسرة"
+],
+[
+"لأفعلنَّ",
+"اللام واقعة في جواب القسم، وأفعلنَّ فعل مضارع مبني على الفتح لاتصاله بنون التوكيد"
+],
+[
+"الخيرَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "مررتُ برجلٍ كالأسدِ",
+"e": "I passed a man like a lion.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"برجلٍ",
+"الباء حرف جر، ورجلٍ اسم مجرور وعلامة جره الكسرة"
+],
+[
+"كـ",
+"حرف جر للتشبيه مبني على الفتح"
+],
+[
+"الأسدِ",
+"اسم مجرور بالكاف، والجار والمجرور متعلقان بمحذوف نعت لرجل"
+]
+]
+},
+{
+"a": "ما رأيتُهُ منذُ الصباحِ",
+"e": "I have not seen him since morning.",
+"i": [
+[
+"ما رأيتُهُ",
+"ما حرف نفي، ورأيتُهُ فعل ماضٍ وفاعل ومفعول به"
+],
+[
+"منذُ",
+"حرف جر مبني على الضم"
+],
+[
+"الصباحِ",
+"اسم مجرور بمنذ وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جئتُ من عندِ زيدٍ",
+"e": "I came from Zaid's place.",
+"i": [
+[
+"جئتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"من",
+"حرف جر مبني على السكون"
+],
+[
+"عندِ",
+"اسم مجرور بمن وعلامة جره الكسرة، وهو مضاف"
+],
+[
+"زيدٍ",
+"مضاف إليه مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جاءَ القومُ خلا زيدٍ",
+"e": "The people came except Zaid.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"القومُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"خلا",
+"حرف جر للاستثناء مبني على الفتح المقدر على الألف"
+],
+[
+"زيدٍ",
+"اسم مجرور بخلا وعلامة جره الكسرة"
+]
+]
+}
+],
+"q": [
+"Name the particles of the oath and the difference between them.",
+"What does the reply to an oath look like?",
+"Which genitive particles are used for the exception?"
+],
+"x": [
+"واللهِ إنَّ العلمَ نافعٌ",
+"ما رأيتُهُ منذُ أمسِ"
+]
+},
+{
+"n": 45,
+"en": "The Particles Resembling a Verb",
+"ar": "الحروف المشبهة بالفعل",
+"k": [
+{
+"t": "Inna and her sisters",
+"c": [
+[
+"الحروف المشبهة",
+"Definition",
+"Particles entered on a nominal sentence; they make the noun accusative and the khabar nominative."
+],
+[
+"ستة",
+"The six",
+"إنَّ، أنَّ، كأنَّ، لكنَّ، ليتَ، لعلَّ."
+]
+]
+},
+{
+"t": "Their meanings",
+"c": [
+[
+"إنَّ وأنَّ",
+"Inna and anna",
+"For emphasis: إنَّ زيدًا قائمٌ."
+],
+[
+"كأنَّ ولكنَّ",
+"Ka'anna and lakinna",
+"Comparison and correction."
+],
+[
+"ليتَ ولعلَّ",
+"Layta and la'alla",
+"Wish and hope."
+]
+]
+},
+{
+"t": "Inna versus anna",
+"c": [
+[
+"إنَّ بالكسر",
+"With kasra",
+"Begins the sentence and does not change its meaning."
+],
+[
+"أنَّ بالفتح",
+"With fatha",
+"Makes the sentence a verbal noun: علمتُ أنَّكَ قائمٌ."
+]
+]
+}
+],
+"s": [
+{
+"a": "إنَّ في الدارِ رجلًا",
+"e": "Indeed, in the house is a man.",
+"i": [
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"في الدارِ",
+"جار ومجرور متعلقان بمحذوف خبر إنَّ مقدم"
+],
+[
+"رجلًا",
+"اسم إنَّ مؤخر منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "علمتُ أنَّكَ قائمٌ",
+"e": "I knew that you are standing.",
+"i": [
+[
+"علمتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"أنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"كَ",
+"ضمير متصل مبني في محل نصب اسم أنَّ"
+],
+[
+"قائمٌ",
+"خبر أنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "كأنَّ زيدًا أسدٌ",
+"e": "It is as if Zaid is a lion.",
+"i": [
+[
+"كأنَّ",
+"حرف تشبيه ونصب مبني على الفتح"
+],
+[
+"زيدًا",
+"اسم كأنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"أسدٌ",
+"خبر كأنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "الجوُّ باردٌ لكنَّ الشمسَ ساطعةٌ",
+"e": "The weather is cold but the sun is bright.",
+"i": [
+[
+"الجوُّ باردٌ",
+"مبتدأ مرفوع وخبر مرفوع"
+],
+[
+"لكنَّ",
+"حرف استدراك ونصب مبني على الفتح"
+],
+[
+"الشمسَ",
+"اسم لكنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"ساطعةٌ",
+"خبر لكنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ليتَ الشبابَ يعودُ",
+"e": "If only youth would return.",
+"i": [
+[
+"ليتَ",
+"حرف تمنٍّ ونصب مبني على الفتح"
+],
+[
+"الشبابَ",
+"اسم ليت منصوب وعلامة نصبه الفتحة"
+],
+[
+"يعودُ",
+"فعل مضارع مرفوع، والفاعل مستتر تقديره هو، والجملة في محل رفع خبر ليت"
+]
+]
+},
+{
+"a": "لعلَّ اللهَ يرحمُنا",
+"e": "Perhaps Allah will have mercy on us.",
+"i": [
+[
+"لعلَّ",
+"حرف ترجٍّ ونصب مبني على الفتح"
+],
+[
+"اللهَ",
+"اسم لعل منصوب وعلامة نصبه الفتحة"
+],
+[
+"يرحمُنا",
+"فعل مضارع مرفوع، ونا مفعول به، والفاعل مستتر، والجملة في محل رفع خبر لعل"
+]
+]
+},
+{
+"a": "إنَّ زيدًا قائمٌ",
+"e": "Indeed Zaid is standing.",
+"i": [
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"زيدًا",
+"اسم إنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"قائمٌ",
+"خبر إنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"Name the six particles resembling a verb.",
+"What is the difference between inna and anna?",
+"What do layta and la'alla mean?"
+],
+"x": [
+"إنَّ الصدقَ منجاةٌ",
+"لعلَّ المطرَ نازلٌ"
+]
+},
+{
+"n": 46,
+"en": "The Remaining Particles Resembling a Verb",
+"ar": "بقية الحروف المشبهة بالفعل",
+"k": [
+{
+"t": "The lightened inna",
+"c": [
+[
+"إنْ المخففة",
+"Lightened inna",
+"When lightened, it usually stops governing: إنْ زيدٌ لقائمٌ."
+],
+[
+"اللام الفارقة",
+"The distinguishing lam",
+"A lam enters the khabar to tell the lightened inna from the negative inna."
+]
+]
+},
+{
+"t": "The lightened anna and ka'anna",
+"c": [
+[
+"أنْ المخففة",
+"Lightened anna",
+"Its noun is a dropped pronoun of the matter, and its khabar is a sentence."
+],
+[
+"كأنْ",
+"Lightened ka'anna",
+"Likewise governs only a dropped pronoun of the matter."
+]
+]
+},
+{
+"t": "The lightened lakinna",
+"c": [
+[
+"لكنْ",
+"Lightened lakin",
+"It stops governing, and becomes either a particle of beginning or of apposition."
+],
+[
+"الإعراب",
+"I'rab",
+"After a sentence it is a particle of beginning: قامَ أحمدُ لكنْ حميدٌ جالسٌ."
+]
+]
+}
+],
+"s": [
+{
+"a": "إنْ زيدٌ لقائمٌ",
+"e": "Zaid is indeed standing.",
+"i": [
+[
+"إنْ",
+"حرف توكيد مخفف من الثقيلة مهمل لا عمل له مبني على السكون"
+],
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"لقائمٌ",
+"اللام فارقة، وقائمٌ خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "إنْ كانَ زيدٌ لمجتهدًا",
+"e": "Zaid was indeed diligent.",
+"i": [
+[
+"إنْ",
+"حرف توكيد مخفف من الثقيلة مهمل مبني على السكون"
+],
+[
+"كانَ",
+"فعل ماضٍ ناقص مبني على الفتح"
+],
+[
+"زيدٌ",
+"اسم كان مرفوع وعلامة رفعه الضمة"
+],
+[
+"لمجتهدًا",
+"اللام فارقة، ومجتهدًا خبر كان منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "علمتُ أنْ زيدٌ قائمٌ",
+"e": "I knew that Zaid is standing.",
+"i": [
+[
+"علمتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"أنْ",
+"مخففة من الثقيلة، واسمها ضمير الشأن محذوف"
+],
+[
+"زيدٌ قائمٌ",
+"مبتدأ وخبر، والجملة في محل رفع خبر أنْ"
+]
+]
+},
+{
+"a": "ما جاءَ سعيدٌ لكنْ حميدٌ",
+"e": "Sa'eed did not come but Hamid did.",
+"i": [
+[
+"ما جاءَ",
+"ما حرف نفي، وجاءَ فعل ماضٍ مبني على الفتح"
+],
+[
+"سعيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"لكنْ",
+"حرف عطف مخفف من لكنَّ مبني على السكون"
+],
+[
+"حميدٌ",
+"معطوف على سعيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "كأنْ زيدٌ أسدٌ",
+"e": "It is as if Zaid is a lion.",
+"i": [
+[
+"كأنْ",
+"حرف تشبيه مخفف من كأنَّ، واسمها ضمير الشأن محذوف"
+],
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"أسدٌ",
+"خبر مرفوع وعلامة رفعه الضمة، والجملة خبر كأنْ"
+]
+]
+},
+{
+"a": "قامَ أحمدُ لكنْ حميدٌ جالسٌ",
+"e": "Ahmad stood but Hamid is sitting.",
+"i": [
+[
+"قامَ أحمدُ",
+"فعل ماضٍ وفاعل مرفوع بالضمة، ممنوع من الصرف"
+],
+[
+"لكنْ",
+"حرف ابتداء مخفف مبني على السكون لا عمل له"
+],
+[
+"حميدٌ جالسٌ",
+"مبتدأ مرفوع وخبر مرفوع"
+]
+]
+},
+{
+"a": "إنَّ زيدًا لقائمٌ",
+"e": "Indeed Zaid is standing.",
+"i": [
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"زيدًا",
+"اسم إنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"لقائمٌ",
+"اللام المزحلقة لام التوكيد، وقائمٌ خبر إنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"What happens to inna when it is lightened?",
+"What is the distinguishing lam?",
+"What is the noun of the lightened anna?"
+],
+"x": [
+"إنْ محمدٌ لمجتهدٌ",
+"علمتُ أنْ خالدٌ حاضرٌ"
+]
+},
+{
+"n": 47,
+"en": "The Appositive Particles, Part 1",
+"ar": "حروف العطف ١",
+"k": [
+{
+"t": "The ten particles",
+"c": [
+[
+"عشرة",
+"The ten",
+"The waw, fa, thumma, hatta, aw, imma, am, la, bal and lakin."
+],
+[
+"العطف",
+"Their action",
+"The word after them takes the case of the word before them."
+]
+]
+},
+{
+"t": "Waw, fa, thumma and hatta",
+"c": [
+[
+"الواو",
+"Waw",
+"For absolute joining, with no order or delay: قامَ سعيدٌ وحميدٌ."
+],
+[
+"الفاء",
+"Fa",
+"For sequence without delay: قامَ سعيدٌ فحميدٌ."
+],
+[
+"ثم وحتى",
+"Thumma and hatta",
+"Thumma for sequence with delay; hatta is like it, but its delay is shorter."
+]
+]
+},
+{
+"t": "Aw and imma",
+"c": [
+[
+"أو",
+"Aw",
+"For establishing a ruling for one of two matters: مررتُ برجلٍ أو امرأةٍ."
+],
+[
+"إمّا",
+"Imma",
+"A particle of detail; the second imma is accompanied by the waw."
+]
+]
+}
+],
+"s": [
+{
+"a": "قامَ سعيدٌ وحميدٌ",
+"e": "Sa'eed and Hamid stood.",
+"i": [
+[
+"قامَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"سعيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"وحميدٌ",
+"الواو حرف عطف لمطلق الجمع، وحميدٌ معطوف مرفوع"
+]
+]
+},
+{
+"a": "قامَ سعيدٌ فحميدٌ",
+"e": "Sa'eed stood, then Hamid immediately.",
+"i": [
+[
+"قامَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"سعيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"فحميدٌ",
+"الفاء حرف عطف للترتيب والتعقيب، وحميدٌ معطوف مرفوع"
+]
+]
+},
+{
+"a": "دخلَ زيدٌ ثمَّ عمرٌو",
+"e": "Zaid entered, then later Amr.",
+"i": [
+[
+"دخلَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"ثمَّ",
+"حرف عطف للترتيب والتراخي مبني على الفتح"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ماتَ الناسُ حتى الأنبياءُ",
+"e": "People died, even the prophets.",
+"i": [
+[
+"ماتَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الناسُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"حتى",
+"حرف عطف مبني على السكون المقدر على الألف"
+],
+[
+"الأنبياءُ",
+"معطوف على الناس مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "مررتُ برجلٍ أو امرأةٍ",
+"e": "I passed by a man or a woman.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"برجلٍ",
+"الباء حرف جر، ورجلٍ اسم مجرور وعلامة جره الكسرة"
+],
+[
+"أو",
+"حرف عطف مبني على السكون"
+],
+[
+"امرأةٍ",
+"معطوف على رجل مجرور وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "جاءَني إمّا زيدٌ وإمّا عمرٌو",
+"e": "Either Zaid or Amr came to me.",
+"i": [
+[
+"جاءَني",
+"فعل ماضٍ، والنون للوقاية، والياء مفعول به"
+],
+[
+"إمّا",
+"الأولى حرف تفصيل مبني على الفتح لا محل له"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"وإمّا",
+"الواو حرف عطف، وإمّا حرف تفصيل"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "جاءَ الطلابُ فالمعلمونَ",
+"e": "The students came, then the teachers.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الطلابُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"فالمعلمونَ",
+"الفاء حرف عطف للترتيب والتعقيب، والمعلمونَ معطوف مرفوع وعلامة رفعه الواو"
+]
+]
+}
+],
+"q": [
+"Name the ten appositive particles.",
+"What is the difference between thumma and fa?",
+"How is imma used?"
+],
+"x": [
+"جاءَ زيدٌ ثمَّ سعيدٌ",
+"قرأتُ كتابًا أو مجلةً"
+]
+},
+{
+"n": 48,
+"en": "The Appositive Particles, Part 2",
+"ar": "حروف العطف ٢",
+"k": [
+{
+"t": "Am (the connected am)",
+"c": [
+[
+"أم",
+"Am",
+"Used after the hamza of questioning when one of two matters is to be specified."
+],
+[
+"الشروط",
+"Three conditions",
+"The hamza precedes it; what follows is like what follows the hamza; and one of the two matters is known to the questioner."
+],
+[
+"الجواب",
+"The reply",
+"The reply specifies one of the two, not yes or no."
+]
+]
+},
+{
+"t": "Bal, la and lakin",
+"c": [
+[
+"بل",
+"Bal",
+"Turns away from the first to the second: جاءَ زيدٌ بل عمرٌو."
+],
+[
+"لا",
+"La",
+"Denies what came after it for the one joined: جاءَ زيدٌ لا عمرٌو."
+],
+[
+"لكنْ",
+"Lakin",
+"Corrects after a negation: ما قامَ زيدٌ لكنْ عمرٌو."
+]
+]
+}
+],
+"s": [
+{
+"a": "أزيدٌ عندكَ أمْ عمرٌو",
+"e": "Is Zaid with you, or Amr?",
+"i": [
+[
+"أ",
+"همزة استفهام مبنية على الفتح لا محل لها"
+],
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"عندَكَ",
+"ظرف مكان منصوب مضاف، والكاف مضاف إليه، متعلق بمحذوف خبر"
+],
+[
+"أمْ",
+"حرف عطف متصلة مبني على السكون"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "أعندَكَ شايٌ أمْ قهوةٌ",
+"e": "Do you have tea or coffee?",
+"i": [
+[
+"أ",
+"همزة استفهام مبنية على الفتح"
+],
+[
+"عندَكَ",
+"ظرف مكان متعلق بمحذوف خبر مقدم، والكاف مضاف إليه"
+],
+[
+"شايٌ",
+"مبتدأ مؤخر مرفوع وعلامة رفعه الضمة"
+],
+[
+"أمْ",
+"حرف عطف مبني على السكون"
+],
+[
+"قهوةٌ",
+"معطوف على شاي مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "أقادمٌ أنتَ أمْ مسافرٌ",
+"e": "Are you arriving or traveling?",
+"i": [
+[
+"أ",
+"همزة استفهام مبنية على الفتح"
+],
+[
+"قادمٌ",
+"خبر مقدم مرفوع وعلامة رفعه الضمة"
+],
+[
+"أنتَ",
+"ضمير منفصل مبني في محل رفع مبتدأ مؤخر"
+],
+[
+"أمْ مسافرٌ",
+"حرف عطف، ومسافرٌ معطوف على قادم مرفوع"
+]
+]
+},
+{
+"a": "جاءَ زيدٌ بل عمرٌو",
+"e": "Zaid came, rather Amr.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"بل",
+"حرف عطف للإضراب مبني على السكون"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "جاءَ زيدٌ لا عمرٌو",
+"e": "Zaid came, not Amr.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"لا",
+"حرف عطف يفيد النفي مبني على السكون"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ما قامَ زيدٌ لكنْ عمرٌو",
+"e": "Zaid did not stand, but Amr did.",
+"i": [
+[
+"ما قامَ",
+"ما حرف نفي، وقامَ فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"لكنْ",
+"حرف عطف للاستدراك مبني على السكون"
+],
+[
+"عمرٌو",
+"معطوف على زيد مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "اشتريتُ الكتابَ لا القلمَ",
+"e": "I bought the book, not the pen.",
+"i": [
+[
+"اشتريتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الكتابَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+],
+[
+"لا",
+"حرف عطف يفيد النفي مبني على السكون"
+],
+[
+"القلمَ",
+"معطوف على الكتاب منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"State the three conditions of am.",
+"What is the difference between bal and lakin?",
+"What does la signify as an appositive?"
+],
+"x": [
+"أمحمدٌ في البيتِ أمْ خالدٌ",
+"رأيتُ سعيدًا لا حميدًا"
+]
+},
+{
+"n": 49,
+"en": "Particles of Notice, Vocative and Reply",
+"ar": "حروف التنبيه والنداء والجواب",
+"k": [
+{
+"t": "Particles of notice",
+"c": [
+[
+"التنبيه",
+"Definition",
+"Particles that alert the listener so he does not miss part of the ruling."
+],
+[
+"ألا وأما وها",
+"The three",
+"ألا and أما enter on a sentence; ها enters on a pronoun or a demonstrative."
+]
+]
+},
+{
+"t": "Vocative particles",
+"c": [
+[
+"للقريب",
+"For the near",
+"The hamza: أزيدُ أقبلْ."
+],
+[
+"للبعيد",
+"For the far",
+"أيا، هيا: أيا زيدُ."
+],
+[
+"يا",
+"Ya",
+"For the near, the far and the median."
+]
+]
+},
+{
+"t": "Particles of reply",
+"c": [
+[
+"نعم",
+"Na'am",
+"Affirms previous speech, positive or negative."
+],
+[
+"بلى",
+"Bala",
+"Particular to replies to a negation, to cancel it."
+],
+[
+"أخرى",
+"Others",
+"إي (with an oath), جير, أجل, إنْ."
+]
+]
+}
+],
+"s": [
+{
+"a": "ألا إنَّ حزبَ اللهِ هم المفلحونَ",
+"e": "Truly, the party of Allah are the successful.",
+"i": [
+[
+"ألا",
+"حرف تنبيه مبني على السكون لا محل له"
+],
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"حزبَ اللهِ",
+"اسم إنَّ منصوب وعلامة نصبه الفتحة، وهو مضاف، ولفظ الجلالة مضاف إليه"
+],
+[
+"المفلحونَ",
+"هم ضمير فصل لا محل له، والمفلحونَ خبر إنَّ مرفوع وعلامة رفعه الواو"
+]
+]
+},
+{
+"a": "أما إنَّ العلمَ نورٌ",
+"e": "Surely knowledge is light.",
+"i": [
+[
+"أما",
+"حرف تنبيه مبني على السكون لا محل له"
+],
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"العلمَ",
+"اسم إنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"نورٌ",
+"خبر إنَّ مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "ها أنتَ تقرأُ",
+"e": "Here you are reading.",
+"i": [
+[
+"ها",
+"حرف تنبيه مبني على السكون لا محل له"
+],
+[
+"أنتَ",
+"ضمير منفصل مبني في محل رفع مبتدأ"
+],
+[
+"تقرأُ",
+"فعل مضارع مرفوع، والفاعل مستتر، والجملة في محل رفع خبر"
+]
+]
+},
+{
+"a": "أيا زيدُ",
+"e": "O Zaid!",
+"i": [
+[
+"أيا",
+"حرف نداء للبعيد مبني على السكون"
+],
+[
+"زيدُ",
+"منادى مفرد علم مبني على الضم في محل نصب"
+]
+]
+},
+{
+"a": "هيا عليُّ",
+"e": "O Ali!",
+"i": [
+[
+"هيا",
+"حرف نداء للبعيد مبني على السكون"
+],
+[
+"عليُّ",
+"منادى مفرد علم مبني على الضم في محل نصب"
+]
+]
+},
+{
+"a": "أزيدُ أقبلْ",
+"e": "O Zaid, come forward.",
+"i": [
+[
+"أ",
+"حرف نداء للقريب مبني على الفتح"
+],
+[
+"زيدُ",
+"منادى مفرد علم مبني على الضم في محل نصب"
+],
+[
+"أقبلْ",
+"فعل أمر مبني على السكون، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "ألم يقمْ زيدٌ؟ بلى",
+"e": "Did Zaid not stand? Yes, he did.",
+"i": [
+[
+"ألم",
+"الهمزة للاستفهام، ولم حرف نفي وجزم وقلب"
+],
+[
+"يقمْ",
+"فعل مضارع مجزوم بلم وعلامة جزمه السكون"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+],
+[
+"بلى",
+"حرف جواب لإبطال النفي مبني على السكون المقدر"
+]
+]
+}
+],
+"q": [
+"Name the particles of notice.",
+"Which vocative particles are for the near and which for the far?",
+"What is the difference between na'am and bala?"
+],
+"x": [
+"ألا إنَّ الصبرَ جميلٌ",
+"أيا محمدُ"
+]
+},
+{
+"n": 50,
+"en": "The Extraneous Particles and the Masdar Particles",
+"ar": "الحروف الزائدة والمصدرية",
+"k": [
+{
+"t": "The extraneous particles",
+"c": [
+[
+"الزائدة",
+"Definition",
+"Particles whose removal does not change the meaning of the speech."
+],
+[
+"سبعة",
+"The seven",
+"إنْ، أنْ، ما، لا، مِن، الباء، اللام."
+]
+]
+},
+{
+"t": "Where they occur",
+"c": [
+[
+"ما النافية",
+"With negation",
+"ما جاءَني من أحدٍ: the min is extraneous."
+],
+[
+"بعد حرف الجر",
+"After a genitive particle",
+"عمّا قليلٍ، فبما رحمةٍ."
+]
+]
+},
+{
+"t": "The masdar particles",
+"c": [
+[
+"ما وأنْ وأنَّ ولو",
+"The four",
+"They enter on a sentence and make it equal to a masdar."
+],
+[
+"المؤول",
+"The interpreted masdar",
+"يعجبني أنْ تجتهدَ means: your striving pleases me."
+]
+]
+}
+],
+"s": [
+{
+"a": "ما جاءَني من أحدٍ",
+"e": "Nobody came to me.",
+"i": [
+[
+"ما جاءَني",
+"ما حرف نفي، وجاءَ فعل ماضٍ، والنون للوقاية، والياء مفعول به"
+],
+[
+"من",
+"حرف جر زائد مبني على السكون"
+],
+[
+"أحدٍ",
+"فاعل مجرور لفظًا بمن الزائدة مرفوع محلًا"
+]
+]
+},
+{
+"a": "عمّا قليلٍ",
+"e": "In a little while.",
+"i": [
+[
+"عن",
+"حرف جر مبني على السكون، أُدغمت نونه في ميم ما"
+],
+[
+"ما",
+"حرف زائد مبني على السكون لا محل له"
+],
+[
+"قليلٍ",
+"اسم مجرور بعن وعلامة جره الكسرة"
+]
+]
+},
+{
+"a": "اجتهدْ ما دمتَ حيًّا",
+"e": "Strive as long as you are alive.",
+"i": [
+[
+"اجتهدْ",
+"فعل أمر مبني على السكون، والفاعل مستتر تقديره أنت"
+],
+[
+"ما",
+"حرف مصدري ظرفي مبني على السكون لا محل له"
+],
+[
+"دمتَ",
+"فعل ماضٍ ناقص مبني على السكون، والتاء اسم دام"
+],
+[
+"حيًّا",
+"خبر دام منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "يعجبني أنْ تجتهدَ",
+"e": "Your striving pleases me.",
+"i": [
+[
+"يعجبني",
+"فعل مضارع مرفوع، والنون للوقاية، والياء مفعول به"
+],
+[
+"أنْ",
+"حرف مصدري ونصب مبني على السكون"
+],
+[
+"تجتهدَ",
+"فعل مضارع منصوب بأن، والفاعل مستتر، والمصدر المؤول في محل رفع فاعل"
+]
+]
+},
+{
+"a": "يسرُّني أنَّكَ ناجحٌ",
+"e": "It pleases me that you are successful.",
+"i": [
+[
+"يسرُّني",
+"فعل مضارع مرفوع، والنون للوقاية، والياء مفعول به"
+],
+[
+"أنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"كَ",
+"ضمير متصل مبني في محل نصب اسم أنَّ"
+],
+[
+"ناجحٌ",
+"خبر أنَّ مرفوع، والمصدر المؤول في محل رفع فاعل"
+]
+]
+},
+{
+"a": "وددتُ لو تزورُني",
+"e": "I wished you would visit me.",
+"i": [
+[
+"وددتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"لو",
+"حرف مصدري مبني على السكون لا محل له"
+],
+[
+"تزورُني",
+"فعل مضارع مرفوع، والفاعل مستتر، والنون للوقاية، والياء مفعول به"
+]
+]
+},
+{
+"a": "أعجبَني ما صنعتَ",
+"e": "What you did pleased me.",
+"i": [
+[
+"أعجبَني",
+"فعل ماضٍ مبني على الفتح، والنون للوقاية، والياء مفعول به"
+],
+[
+"ما",
+"حرف مصدري مبني على السكون لا محل له"
+],
+[
+"صنعتَ",
+"فعل ماضٍ وفاعل، والمصدر المؤول في محل رفع فاعل"
+]
+]
+}
+],
+"q": [
+"Name the seven extraneous particles.",
+"Name the four masdar particles.",
+"What does it mean for a particle to be extraneous?"
+],
+"x": [
+"ما حضرَ من طالبٍ",
+"يسرُّني أنْ تنجحَ"
+]
+},
+{
+"n": 51,
+"en": "The Particles of Incitement and Explanation",
+"ar": "حروف التحضيض والتفسير",
+"k": [
+{
+"t": "Particles of incitement",
+"c": [
+[
+"التحضيض",
+"The four",
+"هلّا، ألّا، لولا، لوما."
+],
+[
+"معناها",
+"Meaning",
+"To incite an action with the present verb, and to rebuke with the past: هلّا أكرمتَ زيدًا."
+],
+[
+"تدخل",
+"Rule",
+"They enter only on verbs."
+]
+]
+},
+{
+"t": "Lawla and lawma",
+"c": [
+[
+"لولا ولوما",
+"Obstruction",
+"They can also show that the second sentence is blocked by the existence of the first: لولا عليٌّ لهلكَ عمرُ."
+]
+]
+},
+{
+"t": "Particles of explanation",
+"c": [
+[
+"أي",
+"Ay",
+"Explains a noun: عندي عسجدٌ أي ذهبٌ."
+],
+[
+"أنْ",
+"An",
+"Explains a verb in the sense of saying: أشرتُ إليه أنْ اجلسْ."
+]
+]
+}
+],
+"s": [
+{
+"a": "هلّا تأكلُ",
+"e": "Will you not eat?",
+"i": [
+[
+"هلّا",
+"حرف تحضيض مبني على السكون لا محل له"
+],
+[
+"تأكلُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "هلّا أكرمتَ زيدًا",
+"e": "Why did you not honor Zaid?",
+"i": [
+[
+"هلّا",
+"حرف توبيخ مبني على السكون لا محل له"
+],
+[
+"أكرمتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"زيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ألّا تدرسُ",
+"e": "Will you not study?",
+"i": [
+[
+"ألّا",
+"حرف تحضيض مبني على السكون لا محل له"
+],
+[
+"تدرسُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "لولا عليٌّ لهلكَ عمرُ",
+"e": "Were it not for Ali, Umar would have perished.",
+"i": [
+[
+"لولا",
+"حرف امتناع لوجود مبني على السكون"
+],
+[
+"عليٌّ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، والخبر محذوف وجوبًا"
+],
+[
+"لهلكَ",
+"اللام واقعة في جواب لولا، وهلكَ فعل ماضٍ مبني على الفتح"
+],
+[
+"عمرُ",
+"فاعل مرفوع بالضمة، ممنوع من الصرف للعلمية والعدل"
+]
+]
+},
+{
+"a": "لوما المطرُ لجفَّتِ الأرضُ",
+"e": "Were it not for the rain, the earth would have dried.",
+"i": [
+[
+"لوما",
+"حرف امتناع لوجود مبني على السكون"
+],
+[
+"المطرُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، والخبر محذوف وجوبًا"
+],
+[
+"لجفَّتِ",
+"اللام واقعة في جواب لوما، وجفَّتِ فعل ماضٍ، والتاء للتأنيث"
+],
+[
+"الأرضُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "أشرتُ إليه أنْ اجلسْ",
+"e": "I signaled to him: sit.",
+"i": [
+[
+"أشرتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"إليه",
+"جار ومجرور متعلقان بأشار"
+],
+[
+"أنْ",
+"حرف تفسير مبني على السكون لا محل له"
+],
+[
+"اجلسْ",
+"فعل أمر مبني على السكون، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "عندي عسجدٌ أي ذهبٌ",
+"e": "I have 'asjad, that is gold.",
+"i": [
+[
+"عندي",
+"ظرف مكان منصوب مضاف، والياء مضاف إليه، متعلق بمحذوف خبر مقدم"
+],
+[
+"عسجدٌ",
+"مبتدأ مؤخر مرفوع وعلامة رفعه الضمة"
+],
+[
+"أي",
+"حرف تفسير مبني على السكون لا محل له"
+],
+[
+"ذهبٌ",
+"عطف بيان مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"Name the four particles of incitement.",
+"What does hallâ mean with a past verb?",
+"What do ay and an explain?"
+],
+"x": [
+"هلّا ذاكرتَ دروسَكَ",
+"لولا المعلمُ لضاعَ الطلابُ"
+]
+},
+{
+"n": 52,
+"en": "The Particle of Anticipation and the Particles of Interrogation",
+"ar": "حرف التوقع وحرفا الاستفهام",
+"k": [
+{
+"t": "Qad, the particle of anticipation",
+"c": [
+[
+"قد",
+"Definition",
+"A particle that enters on the past verb to bring it closer to the present: قد ركبَ الأميرُ."
+],
+[
+"التحقيق",
+"Emphasis",
+"It can confirm a statement, as in the reply to a questioner."
+],
+[
+"مع المضارع",
+"With the present",
+"It signifies lessening: قد يصدقُ الكذوبُ."
+]
+]
+},
+{
+"t": "The two interrogative particles",
+"c": [
+[
+"الهمزة",
+"The hamza",
+"Used on nominal and verbal sentences: أتحبُّ العلمَ؟"
+],
+[
+"هل",
+"Hal",
+"Used for asking whether something is established: هل رأيتَ زيدًا؟"
+],
+[
+"الفرق",
+"The difference",
+"Hal is more often used with verbal sentences; the hamza has more freedom."
+]
+]
+}
+],
+"s": [
+{
+"a": "قد ركبَ الأميرُ",
+"e": "The prince has just ridden.",
+"i": [
+[
+"قد",
+"حرف تحقيق وتقريب مبني على السكون"
+],
+[
+"ركبَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الأميرُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "قد يصدقُ الكذوبُ",
+"e": "The liar sometimes tells the truth.",
+"i": [
+[
+"قد",
+"حرف تقليل مبني على السكون"
+],
+[
+"يصدقُ",
+"فعل مضارع مرفوع وعلامة رفعه الضمة"
+],
+[
+"الكذوبُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "قد أفلحَ المؤمنونَ",
+"e": "The believers have succeeded.",
+"i": [
+[
+"قد",
+"حرف تحقيق مبني على السكون"
+],
+[
+"أفلحَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"المؤمنونَ",
+"فاعل مرفوع وعلامة رفعه الواو لأنه جمع مذكر سالم"
+]
+]
+},
+{
+"a": "هل الكتابُ مفيدٌ",
+"e": "Is the book useful?",
+"i": [
+[
+"هل",
+"حرف استفهام مبني على السكون لا محل له"
+],
+[
+"الكتابُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"مفيدٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "أتحبُّ العلمَ",
+"e": "Do you love knowledge?",
+"i": [
+[
+"أ",
+"همزة استفهام مبنية على الفتح لا محل لها"
+],
+[
+"تحبُّ",
+"فعل مضارع مرفوع، والفاعل مستتر تقديره أنت"
+],
+[
+"العلمَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "هل رأيتَ زيدًا",
+"e": "Did you see Zaid?",
+"i": [
+[
+"هل",
+"حرف استفهام مبني على السكون لا محل له"
+],
+[
+"رأيتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"زيدًا",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "أكتبتَ الدرسَ",
+"e": "Did you write the lesson?",
+"i": [
+[
+"أ",
+"همزة استفهام مبنية على الفتح لا محل لها"
+],
+[
+"كتبتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+}
+],
+"q": [
+"What does qad do to the past verb?",
+"What does qad do with the present verb?",
+"What is the difference between hal and the hamza?"
+],
+"x": [
+"قد وصلَ المسافرُ",
+"هل سافرَ خالدٌ"
+]
+},
+{
+"n": 53,
+"en": "The Conditional Particles",
+"ar": "حروف الشرط",
+"k": [
+{
+"t": "The three conditional particles",
+"c": [
+[
+"إنْ",
+"In",
+"For the future, even if entered on a past verb: إنْ زرتَني أكرمتُكَ."
+],
+[
+"لو",
+"Law",
+"For the past: لو زرتَني لأكرمتُكَ. It makes the second part blocked by the first."
+],
+[
+"أمّا",
+"Amma",
+"A particle of condition and detail: أمّا زيدٌ فقائمٌ."
+]
+]
+},
+{
+"t": "How they work",
+"c": [
+[
+"جملتان",
+"Two sentences",
+"Each enters on two sentences, both nominal or both verbal."
+],
+[
+"الفاء",
+"The fa",
+"The fa is required in the answer of amma."
+],
+[
+"القسم",
+"With an oath",
+"If an oath precedes, the second sentence answers the oath, not the condition."
+]
+]
+}
+],
+"s": [
+{
+"a": "إنْ زرتَني أكرمتُكَ",
+"e": "If you visit me, I will honor you.",
+"i": [
+[
+"إنْ",
+"حرف شرط جازم مبني على السكون"
+],
+[
+"زرتَني",
+"فعل ماضٍ في محل جزم فعل الشرط، والتاء فاعل، والنون للوقاية، والياء مفعول به"
+],
+[
+"أكرمتُكَ",
+"فعل وفاعل ومفعول به، والجملة في محل جزم جواب الشرط"
+]
+]
+},
+{
+"a": "لو زرتَني لأكرمتُكَ",
+"e": "Had you visited me, I would have honored you.",
+"i": [
+[
+"لو",
+"حرف شرط غير جازم للماضي مبني على السكون"
+],
+[
+"زرتَني",
+"فعل وفاعل ومفعول به، والجملة فعل الشرط لا محل لها"
+],
+[
+"لأكرمتُكَ",
+"اللام واقعة في جواب لو، وأكرمتُكَ فعل وفاعل ومفعول به لا محل لها"
+]
+]
+},
+{
+"a": "لو اجتهدتَ لنجحتَ",
+"e": "Had you strived, you would have succeeded.",
+"i": [
+[
+"لو",
+"حرف شرط غير جازم مبني على السكون"
+],
+[
+"اجتهدتَ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل، والجملة فعل الشرط"
+],
+[
+"لنجحتَ",
+"اللام واقعة في جواب لو، ونجحتَ فعل وفاعل لا محل لها"
+]
+]
+},
+{
+"a": "أمّا زيدٌ فقائمٌ",
+"e": "As for Zaid, he is standing.",
+"i": [
+[
+"أمّا",
+"حرف شرط وتفصيل مبني على الفتح"
+],
+[
+"زيدٌ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"الفاء",
+"رابطة لجواب أمّا حرف مبني على الفتح"
+],
+[
+"قائمٌ",
+"خبر مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "أمّا المجتهدُ فينجحُ",
+"e": "As for the diligent one, he succeeds.",
+"i": [
+[
+"أمّا",
+"حرف شرط وتفصيل مبني على الفتح"
+],
+[
+"المجتهدُ",
+"مبتدأ مرفوع وعلامة رفعه الضمة"
+],
+[
+"الفاء",
+"رابطة لجواب أمّا"
+],
+[
+"ينجحُ",
+"فعل مضارع مرفوع، والفاعل مستتر، والجملة في محل رفع خبر"
+]
+]
+},
+{
+"a": "لو لم تدرسْ لرسبتَ",
+"e": "Had you not studied, you would have failed.",
+"i": [
+[
+"لو",
+"حرف شرط غير جازم مبني على السكون"
+],
+[
+"لم",
+"حرف نفي وجزم وقلب مبني على السكون"
+],
+[
+"تدرسْ",
+"فعل مضارع مجزوم بلم وعلامة جزمه السكون"
+],
+[
+"لرسبتَ",
+"اللام واقعة في جواب لو، ورسبتَ فعل وفاعل"
+]
+]
+},
+{
+"a": "إنْ سافرتَ سافرتُ معكَ",
+"e": "If you travel, I will travel with you.",
+"i": [
+[
+"إنْ",
+"حرف شرط جازم مبني على السكون"
+],
+[
+"سافرتَ",
+"فعل ماضٍ في محل جزم فعل الشرط، والتاء فاعل"
+],
+[
+"سافرتُ",
+"فعل ماضٍ في محل جزم جواب الشرط، والتاء فاعل"
+],
+[
+"معَ",
+"ظرف مكان منصوب مضاف، والكاف مضاف إليه"
+]
+]
+}
+],
+"q": [
+"Name the three conditional particles.",
+"What is the difference between in and law?",
+"When is the fa required?"
+],
+"x": [
+"إنْ جئتَ جئتُ",
+"أمّا الصدقُ فنجاةٌ"
+]
+},
+{
+"n": 54,
+"en": "The Particle of Restriction and the Silent Ta",
+"ar": "حرف الردع وتاء التأنيث الساكنة",
+"k": [
+{
+"t": "Kalla, the particle of restriction",
+"c": [
+[
+"كلّا",
+"Definition",
+"A particle that censures the speaker and restrains him from what he said."
+],
+[
+"معناه",
+"Meaning",
+"Nay! Not so! كلّا سوفَ تعلمونَ."
+]
+]
+},
+{
+"t": "The feminine ta",
+"c": [
+[
+"تاء التأنيث",
+"The silent ta",
+"A particle attached to a past verb to show its subject is feminine: أكلتْ هندُ."
+],
+[
+"الساكنة",
+"Sakin",
+"It is vowelless; if it meets another vowelless letter, it takes a kasra: ذهبتِ المرأةُ."
+]
+]
+},
+{
+"t": "Meeting of two sakins",
+"c": [
+[
+"التقاء الساكنين",
+"Rule",
+"The sakin letter takes a kasra to avoid two sukuns in a row: لم يكنِ الولدُ."
+],
+[
+"العارض",
+"Incidental",
+"The kasra is temporary and does not bring back anything dropped."
+]
+]
+}
+],
+"s": [
+{
+"a": "كلّا سوفَ تعلمونَ",
+"e": "Nay, you will soon know.",
+"i": [
+[
+"كلّا",
+"حرف ردع وزجر مبني على السكون"
+],
+[
+"سوفَ",
+"حرف استقبال مبني على الفتح"
+],
+[
+"تعلمونَ",
+"فعل مضارع مرفوع وعلامة رفعه ثبوت النون، والواو فاعل"
+]
+]
+},
+{
+"a": "كلّا لا تطعْهُ",
+"e": "Nay, do not obey him.",
+"i": [
+[
+"كلّا",
+"حرف ردع وزجر مبني على السكون"
+],
+[
+"لا",
+"حرف نهي وجزم مبني على السكون"
+],
+[
+"تطعْ",
+"فعل مضارع مجزوم بلا وعلامة جزمه السكون، والفاعل مستتر تقديره أنت، والهاء مفعول به"
+]
+]
+},
+{
+"a": "أكلتْ هندُ",
+"e": "Hind ate.",
+"i": [
+[
+"أكلتْ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث ساكنة"
+],
+[
+"هندُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "قامتْ فاطمةُ",
+"e": "Fatimah stood.",
+"i": [
+[
+"قامتْ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث ساكنة"
+],
+[
+"فاطمةُ",
+"فاعل مرفوع بالضمة، ممنوع من الصرف للعلمية والتأنيث"
+]
+]
+},
+{
+"a": "ذهبتِ المرأةُ",
+"e": "The woman went.",
+"i": [
+[
+"ذهبتِ",
+"فعل ماضٍ مبني على الفتح، والتاء للتأنيث كُسرت لالتقاء الساكنين"
+],
+[
+"المرأةُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "لم يكنِ الولدُ مهملًا",
+"e": "The boy was not negligent.",
+"i": [
+[
+"لم",
+"حرف نفي وجزم وقلب مبني على السكون"
+],
+[
+"يكنِ",
+"فعل مضارع ناقص مجزوم بلم وحُرِّك بالكسر لالتقاء الساكنين"
+],
+[
+"الولدُ",
+"اسم يكن مرفوع وعلامة رفعه الضمة"
+],
+[
+"مهملًا",
+"خبر يكن منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "كلّا إنَّ الإنسانَ ليطغى",
+"e": "Nay, man transgresses.",
+"i": [
+[
+"كلّا",
+"حرف ردع وزجر مبني على السكون"
+],
+[
+"إنَّ",
+"حرف توكيد ونصب مبني على الفتح"
+],
+[
+"الإنسانَ",
+"اسم إنَّ منصوب وعلامة نصبه الفتحة"
+],
+[
+"ليطغى",
+"اللام المزحلقة، ويطغى فعل مضارع مرفوع بالضمة المقدرة على الألف للتعذر، والجملة خبر إنَّ"
+]
+]
+}
+],
+"q": [
+"What does kalla signify?",
+"What does the feminine ta show on the past verb?",
+"Why does the ta take a kasra in ذهبتِ المرأةُ؟"
+],
+"x": [
+"كلّا لا تكذبْ",
+"كتبتْ سعادُ الرسالةَ"
+]
+},
+{
+"n": 55,
+"en": "Tanween and Its Divisions",
+"ar": "التنوين وأقسامه",
+"k": [
+{
+"t": "What is tanween?",
+"c": [
+[
+"التنوين",
+"Definition",
+"A vowelless nun that follows the vowel at the end of a word and is not part of it in writing."
+],
+[
+"خاص بالاسم",
+"Particular to the noun",
+"Four kinds belong only to the noun."
+]
+]
+},
+{
+"t": "The four kinds particular to the noun",
+"c": [
+[
+"التمكين",
+"Declinability",
+"Shows the noun is fully declinable: زيدٌ."
+],
+[
+"التنكير",
+"Indefiniteness",
+"Shows the noun is indefinite: صهٍ."
+],
+[
+"العوض",
+"Compensation",
+"Replaces a dropped word, sentence or letter: حينئذٍ، كلٌّ، جوارٍ."
+],
+[
+"المقابلة",
+"Correspondence",
+"On the sound feminine plural, matching the nun of the masculine plural: مسلماتٌ."
+]
+]
+},
+{
+"t": "A fifth kind",
+"c": [
+[
+"الترنم",
+"Of melody",
+"Not particular to the noun: it is added to the ends of verses in poetry."
+]
+]
+}
+],
+"s": [
+{
+"a": "جاءَ زيدٌ",
+"e": "Zaid came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة، وتنوينه تنوين التمكين"
+]
+]
+},
+{
+"a": "جاءَ رجلٌ",
+"e": "A man came.",
+"i": [
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"رجلٌ",
+"فاعل مرفوع وعلامة رفعه الضمة، وتنوينه للتمكين والتنكير"
+]
+]
+},
+{
+"a": "صهٍ يا غلامُ",
+"e": "Be silent, boy, for any silence.",
+"i": [
+[
+"صهٍ",
+"اسم فعل أمر بمعنى اسكتْ مبني على الكسر، وتنوينه تنوين التنكير"
+],
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"غلامُ",
+"منادى مفرد مبني على الضم في محل نصب"
+]
+]
+},
+{
+"a": "حينئذٍ جاءَ الفرجُ",
+"e": "Then relief came.",
+"i": [
+[
+"حينئذٍ",
+"حينَ ظرف زمان منصوب مضاف، وإذٍ مضاف إليه مبني على السكون في محل جر، والتنوين عوض عن جملة محذوفة"
+],
+[
+"جاءَ",
+"فعل ماضٍ مبني على الفتح"
+],
+[
+"الفرجُ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+},
+{
+"a": "كلٌّ يعملُ على شاكلتِهِ",
+"e": "Each one acts according to his nature.",
+"i": [
+[
+"كلٌّ",
+"مبتدأ مرفوع وعلامة رفعه الضمة، والتنوين عوض عن المضاف إليه"
+],
+[
+"يعملُ",
+"فعل مضارع مرفوع، والفاعل مستتر، والجملة خبر"
+],
+[
+"على شاكلتِهِ",
+"جار ومجرور متعلقان بيعمل"
+]
+]
+},
+{
+"a": "رأيتُ مسلماتٍ",
+"e": "I saw Muslim women.",
+"i": [
+[
+"رأيتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"مسلماتٍ",
+"مفعول به منصوب بالكسرة نيابة عن الفتحة لأنه جمع مؤنث سالم، وتنوينه تنوين المقابلة"
+]
+]
+},
+{
+"a": "مررتُ بجوارٍ",
+"e": "I passed by maidens.",
+"i": [
+[
+"مررتُ",
+"فعل ماضٍ مبني على السكون، والتاء فاعل"
+],
+[
+"بـ",
+"حرف جر مبني على الكسر"
+],
+[
+"جوارٍ",
+"اسم مجرور بالكسرة المقدرة على الياء المحذوفة للثقل، والتنوين عوض عن الياء"
+]
+]
+}
+],
+"q": [
+"Define tanween.",
+"List the four kinds of tanween particular to the noun.",
+"What is the tanween of correspondence?"
+],
+"x": [
+"حضرَ رجلٌ",
+"مررتُ بقاضٍ"
+]
+},
+{
+"n": 56,
+"en": "The Nun of Emphasis",
+"ar": "نون التوكيد",
+"k": [
+{
+"t": "What is the nun of emphasis?",
+"c": [
+[
+"نون التوكيد",
+"Definition",
+"A nun coined to emphasize a command or a present verb when a request or wish is intended."
+],
+[
+"قسمان",
+"Two types",
+"Lightened (ن) and heavy (نّ)."
+]
+]
+},
+{
+"t": "Where it enters",
+"c": [
+[
+"الأمر",
+"Command",
+"اكتبَنَّ الدرسَ."
+],
+[
+"النهي",
+"Prohibition",
+"لا تكذبَنَّ."
+],
+[
+"الاستفهام",
+"Interrogation",
+"هل تسافرنَّ؟"
+],
+[
+"العرض",
+"Hope and offer",
+"ألا تكتبَنَّ؟"
+]
+]
+},
+{
+"t": "The effect on the verb",
+"c": [
+[
+"الفتح",
+"Built on fatha",
+"A verb attached directly to the nun is built on the fatha."
+],
+[
+"القسم",
+"With an oath",
+"The nun is required in the reply to the oath: لتنصرنَّ الحقَّ."
+]
+]
+}
+],
+"s": [
+{
+"a": "اكتبَنَّ الدرسَ",
+"e": "Do write the lesson!",
+"i": [
+[
+"اكتبَنَّ",
+"فعل أمر مبني على الفتح لاتصاله بنون التوكيد الثقيلة، والفاعل مستتر تقديره أنت"
+],
+[
+"الدرسَ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "اكتبَنْ يا زيدُ",
+"e": "Do write, Zaid!",
+"i": [
+[
+"اكتبَنْ",
+"فعل أمر مبني على الفتح لاتصاله بنون التوكيد الخفيفة، والفاعل مستتر تقديره أنت"
+],
+[
+"يا",
+"حرف نداء مبني على السكون"
+],
+[
+"زيدُ",
+"منادى مفرد علم مبني على الضم في محل نصب"
+]
+]
+},
+{
+"a": "لا تكذبَنَّ",
+"e": "Do not lie!",
+"i": [
+[
+"لا",
+"حرف نهي وجزم مبني على السكون"
+],
+[
+"تكذبَنَّ",
+"فعل مضارع مبني على الفتح لاتصاله بنون التوكيد الثقيلة في محل جزم، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "واللهِ لتنصرنَّ الحقَّ",
+"e": "By Allah, you will support the truth.",
+"i": [
+[
+"الواو",
+"حرف قسم وجر مبني على الفتح"
+],
+[
+"اللهِ",
+"اسم مجرور بالواو وعلامة جره الكسرة"
+],
+[
+"لتنصرنَّ",
+"اللام واقعة في جواب القسم، وتنصرنَّ فعل مضارع مبني على الفتح لاتصاله بنون التوكيد"
+],
+[
+"الحقَّ",
+"مفعول به منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "هل تسافرنَّ غدًا؟",
+"e": "Will you travel tomorrow?",
+"i": [
+[
+"هل",
+"حرف استفهام مبني على السكون لا محل له"
+],
+[
+"تسافرنَّ",
+"فعل مضارع مبني على الفتح لاتصاله بنون التوكيد، والفاعل مستتر تقديره أنت"
+],
+[
+"غدًا",
+"ظرف زمان منصوب وعلامة نصبه الفتحة"
+]
+]
+},
+{
+"a": "ألا تكتبَنَّ",
+"e": "Will you not write?",
+"i": [
+[
+"ألا",
+"حرف عرض مبني على السكون لا محل له"
+],
+[
+"تكتبَنَّ",
+"فعل مضارع مبني على الفتح لاتصاله بنون التوكيد الثقيلة، والفاعل مستتر تقديره أنت"
+]
+]
+},
+{
+"a": "ليكتبَنَّ زيدٌ",
+"e": "Let Zaid indeed write.",
+"i": [
+[
+"لـ",
+"لام الأمر حرف جزم مبني على الكسر"
+],
+[
+"يكتبَنَّ",
+"فعل مضارع مبني على الفتح لاتصاله بنون التوكيد الثقيلة في محل جزم"
+],
+[
+"زيدٌ",
+"فاعل مرفوع وعلامة رفعه الضمة"
+]
+]
+}
+],
+"q": [
+"Define the nun of emphasis and name its two types.",
+"In which kinds of speech does it enter?",
+"What happens to the verb's ending when the nun attaches?"
+],
+"x": [
+"اجتهدَنَّ يا محمدُ",
+"لا تهملَنَّ دروسَكَ"
+]
+}
+]

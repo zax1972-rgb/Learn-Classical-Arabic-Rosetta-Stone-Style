@@ -1,0 +1,384 @@
+# The word and the declinable noun|الْكَلِمَةُ وَالِاسْمُ الْمُعْرَبُ
+== 1
+W طَالِبٌ=student=schoolboy
+W دَرْسٌ=lesson=lesson
+W كِتَابٌ=book=closedbook
+W مَدْرَسَةٌ=school=school
+W بَيْتٌ=house=house
+W رَجُلٌ=man=man
+W وَلَدٌ=boy=boy
+W سُوقٌ=market=market
+W كَتَبَ=he wrote=write
+W ذَهَبَ=he went=go
+S جَاءَ *زَيْدٌ=mancome
+S ذَهَبَ مُحَمَّدٌ إِلَى *الْمَدْرَسَةِ=go+school
+S كَتَبَ *الطَّالِبُ الدَّرْسَ=write
+S *اللَّهُ رَبُّنَا=allah
+S فِي *الْبَيْتِ رَجُلٌ=maninhouse
+S لَنْ ^يَخْرُجَ الْوَلَدُ=!goout
+S قَرَأْتُ *كِتَابًا=read
+X ذَهَبَ الْوَلَدُ إِلَى *السُّوقِ=The boy went to the market.=go+market :: F;fa;H;j:إلى
+X لَمْ يَكْتُبْ زَيْدٌ *الرِّسَالَةَ=Zaid did not write the letter.=!letter :: lam;vj;fa;mf
+K النَّحْوُ|الْإِعْرَابُ وَالْبِنَاءُ|صَوْنُ اللِّسَانِ|الْكَلِمَةُ|الْكَلَامُ|الِاسْمُ|الْفِعْلُ|الْحَرْفُ
+A Nahw is the knowledge of how the endings of words behave, and how words are put together. Its aim is to protect the tongue from mistakes in speech.
+A Noun (رجلٌ), verb (كتبَ) and particle (في).
+A A word is one single expression. Speech is at least two words joined so that the meaning is complete and the listener needs nothing more.
+== 2
+W دَارٌ=house, home=oldhouse
+W جَدِيدٌ=new=newbook
+W رِسَالَةٌ=letter=letter
+W مُعَلِّمٌ=teacher (m)=mteacher
+W قَلَمٌ=pen=pen
+W بِنْتٌ=girl=girl
+W نَجَحَ=he succeeded=winner
+W قَرَأَ=he read=memorise
+W قَامَ=he stood up=standing
+S *الرَّجُلُ فِي الدَّارِ=maninhouse
+S هَذَا *كِتَابٌ جَدِيدٌ=near:newbook
+S قَدْ نَجَحَ *الطَّالِبُ=winner
+S سَوْفَ يَكْتُبُ *الدَّرْسَ=write@fut
+S كَتَبَتْ *فَاطِمَةُ رِسَالَةً=gwrite+letter
+S مُحَمَّدٌ يَقْرَأُ *الْكِتَابَ=read
+S يَا [وَلَدُ|وَلَدٌ|وَلَدِ] اقْرَأْ=callout+read
+X سَيَقُومُ *الرَّجُلُ=The man will stand up.=riseup@fut :: سَ~حرف استقبال مبني على الفتح&يَقُومُ~vr;fa
+X قَدْ جَاءَ *الْمُعَلِّمُ=The teacher has come.=mteacher :: qad;F;fa
+K الْجَرُّ|التَّنْوِينُ|النِّدَاءُ|أَلْ|قَدْ|السِّينُ وَسَوْفَ|تَاءُ التَّأْنِيثِ|النُّونُ|الِاسْمُ|الْفِعْلُ
+A It can take jarr, tanween, a call (نداء) and the definite article (أل).
+A It can take قد, س or سوف, the silent feminine ta, and the nun of emphasis.
+A It carries a time (the past), and it takes the silent feminine ta, which is a sign of the verb.
+== 3
+W حِبْرٌ=ink=manpen
+W مَسْجِدٌ=mosque=masjid
+W مُسَافِرٌ=traveller=traveller
+W ضَيْفٌ=guest=guest
+W طَرِيقٌ=road=road
+W بَابٌ=door=door
+W سَافَرَ=he travelled=mantravel
+W أَكْرَمَ=he honoured=welcome
+W قَائِمٌ=standing=standing
+S سَافَرْتُ مِنَ *الْبَصْرَةِ إِلَى الْكُوفَةِ=mantravel
+S كَتَبْتُ *بِالْقَلَمِ=manpen
+S زَيْدٌ فِي *الدَّارِ=maninhouse
+S إِنْ جَاءَ *سَعِيدٌ أَكْرَمْتُهُ=welcome
+S قَامَ *زَيْدٌ=riseup
+S زَيْدٌ *قَائِمٌ=standing
+S هَلْ جَاءَ *خَالِدٌ=?mancome
+X ذَهَبْتُ إِلَى *الْمَسْجِدِ=I went to the mosque.=go+masjid :: FT;H;j:إلى
+X هَلْ نَجَحَ *الطَّالِبُ=Did the student succeed?=?winner :: hal;F;fa
+K الْحَرْفُ|عَلَامَاتُهُ|فَوَائِدُهُ|الْكَلَامُ|الْإِسْنَادُ|الْجُمْلَةُ الِاسْمِيَّةُ|الْجُمْلَةُ الْفِعْلِيَّةُ
+A A particle is a word with no meaning in itself; its meaning appears with another word, like من and إلى.
+A Speech is at least two words joined by ascription (إسناد): one word is linked to another so that the listener can stay silent.
+A The nominal sentence, which begins with a noun (زيدٌ قائمٌ), and the verbal sentence, which begins with a verb (قامَ زيدٌ).
+== 4
+W فَتًى=youth, young man=youth
+W قَاضٍ=judge=judge
+W رَأَى=he saw=see
+W مَرَّ=he passed by=passby
+W شَارِعٌ=street=street
+W صَدِيقٌ=friend=mfriends
+W عَيْنٌ=eye=eye
+W مَدِينَةٌ=city=city
+S جَاءَ *زَيْدٌ=mancome
+S رَأَيْتُ *زَيْدًا=see+man
+S مَرَرْتُ *بِزَيْدٍ=passby
+S [جَاءَ|رَأَيْتُ|مَرَرْتُ] الْفَتَى=youth
+S [رَأَيْتُ|جَاءَ|فِي] الْفَتَى=see+youth
+S مَرَرْتُ [بِالْفَتَى|الْفَتَى|لِلْفَتَى]=passby+youth
+S جَاءَ [الْقَاضِي|قَاضٍ|الْقَاضِيَ]=judge
+X مَرَرْتُ [بِالْقَاضِي|بِالْقَاضِيَ|الْقَاضِيَ]=I passed by the judge.=passby+judge :: FT;بِـ~bi&الْقَاضِي~اسم مجرور وعلامة جره الكسرة المقدرة على الياء استثقالًا
+X رَأَيْتُ *مُحَمَّدًا=I saw Muhammad.=see+boy :: FT;mf
+K الْمُعْرَبُ|الْمَبْنِيُّ|الْعَامِلُ|لَفْظِيٌّ|تَقْدِيرِيٌّ|الرَّفْعُ|النَّصْبُ|الْجَرُّ
+A A noun whose ending changes when the governing word changes, like زيدٌ، زيدًا، زيدٍ.
+A Literal i'rab shows on the ending (جاءَ زيدٌ). Estimated i'rab is only understood, because the last letter cannot carry the vowel (جاءَ الفتى).
+A Raf' with the damma, nasb with the fatha, and jarr with the kasra.
+== 5
+W مُسْلِمَانِ=two Muslims=twomen
+W مُسْلِمُونَ=Muslims (m)=men
+W مُسْلِمَاتٌ=Muslim women=women
+W أَبٌ=father=father
+W أَخٌ=brother=brother
+W أُمٌّ=mother=mother
+W أُخْتٌ=sister=sister
+W مُعَلِّمُونَ=teachers=twoteachers
+S جَاءَ [الْمُسْلِمَانِ|الْمُسْلِمَيْنِ|الْمُسْلِمِينَ]=twomen
+S رَأَيْتُ [الْمُسْلِمَيْنِ|الْمُسْلِمَانِ|الْمُسْلِمُونَ]=see+twomen
+S جَاءَ [الْمُسْلِمُونَ|الْمُسْلِمِينَ|الْمُسْلِمَيْنِ]=men
+S مَرَرْتُ [بِالْمُسْلِمِينَ|بِالْمُسْلِمُونَ|بِالْمُسْلِمَانِ]=passby+men
+S رَأَيْتُ [الْمُسْلِمَاتِ|الْمُسْلِمَاتَ|الْمُسْلِمَاتُ]=see+women
+S جَاءَ [أَبُوكَ|أَبَاكَ|أَبِيكَ]=father@you
+S رَأَيْتُ [أَخَاكَ|أَخُوكَ|أَخِيكَ]=see+brother
+X مَرَرْتُ [بِأَبِيكَ|بِأَبُوكَ|بِأَبَاكَ]=I passed by your father.=passby+father :: FT;بِـ~bi&أَبِي~اسم مجرور وعلامة جره الياء لأنه من الأسماء الخمسة، وهو مضاف&كَ~ka
+X جَاءَ [الْمُعَلِّمُونَ|الْمُعَلِّمِينَ|الْمُعَلِّمَيْنِ]=The teachers came.=twoteachers :: F;faw
+K الْمُثَنَّى|جَمْعُ الْمُذَكَّرِ|الْأَسْمَاءُ الْخَمْسَةُ|الْيَاءُ|الْأَلِفُ|الْكَسْرَةُ|الْيَاءُ|الْفَتْحَةُ
+A The dual is raised by the alif (المسلمانِ). The sound masculine plural and the five nouns are raised by the waw (المسلمونَ، أبوكَ).
+A أبٌ، أخٌ، حمٌ، فو، ذو: father, brother, father-in-law, mouth, and possessor of.
+A The kasra in place of the fatha: رأيتُ المسلماتِ.
+== 6
+W مَسَاجِدُ=mosques=masjid*3
+W أَحْمَرُ=red=redman
+W صَلَّى=he prayed=prayer
+W سَجَدَ=he prostrated=sujud
+W مِئْذَنَةٌ=minaret=minaret
+W سَجَّادَةٌ=prayer mat=prayermat
+W مُؤَذِّنٌ=caller to prayer=muadhin
+W مِنْبَرٌ=pulpit=minbar
+S جَاءَ *أَحْمَدُ=boy
+S مَرَرْتُ [بِأَحْمَدَ|بِأَحْمَدِ|بِأَحْمَدٍ]=passby+boy
+S رَأَيْتُ [أَحْمَدَ|أَحْمَدًا|أَحْمَدُ]=see+boy
+S مَرَرْتُ [بِالْأَحْمَدِ|بِالْأَحْمَدَ|بِالْأَحْمَدُ]=passby+schoolboy
+S جَاءَتْ [فَاطِمَةُ|فَاطِمَةٌ|فَاطِمَةَ]=womancome
+S صَلَّيْتُ فِي [مَسَاجِدَ|مَسَاجِدٍ|مَسَاجِدِ]=masjid*3
+S هَذَا [إِبْرَاهِيمُ|إِبْرَاهِيمٌ|إِبْرَاهِيمَ]=near:boy
+X مَرَرْتُ [بِعُثْمَانَ|بِعُثْمَانِ|بِعُثْمَانٍ]=I passed by Uthman.=passby+brother :: FT;بِـ~bi&عُثْمَانَ~اسم مجرور وعلامة جره الفتحة نيابة عن الكسرة، ممنوع من الصرف للعلمية والألف والنون الزائدتين
+X جَاءَتْ [زَيْنَبُ|زَيْنَبٌ|زَيْنَبَ]=Zainab came.=girl :: Fta;فاعل مرفوع بالضمة، ممنوع من الصرف للعلمية والتأنيث
+K الْمُنْصَرِفُ|غَيْرُ الْمُنْصَرِفِ|لَا تَنْوِينَ|الْجَرُّ بِالْفَتْحَةِ|أَلْ وَالْإِضَافَةُ|عِلَّتَانِ|عِلَّةٌ وَاحِدَةٌ
+A The munsarif takes tanween and all three vowels. The ghayr munsarif (diptote) takes no tanween, and no kasra in jarr.
+A It takes a fatha in place of the kasra: مررتُ بأحمدَ.
+A When it has أل or is the first term of an idafah: مررتُ بالأحمدِ.
+== 7
+W صَحْرَاءُ=desert=desert
+W زَهْرَةٌ=flower=flower
+W غَضْبَانُ=angry=angryman
+W حَمْرَاءُ=red (f)=rose
+W مَصَابِيحُ=lamps=lamp*3
+W وَاسِعٌ=wide, vast=meadow
+W أَعْمِدَةٌ=pillars=ruins
+W نَظَرَ=he looked=see
+S جَاءَ [عُمَرُ|عُمَرٌ|عُمَرَ]=open
+S رَأَيْتُ [عُثْمَانَ|عُثْمَانًا|عُثْمَانُ]=see+brother
+S مَرَرْتُ [بِبَعْلَبَكَّ|بِبَعْلَبَكٍّ|بِبَعْلَبَكُّ]=ruins
+S جَاءَ رَجُلٌ [أَحْمَرُ|أَحْمَرٌ|أَحْمَرَ]=redman
+S رَأَيْتُ رَجُلًا [سَكْرَانَ|سَكْرَانًا|سَكْرَانُ]=dizzy
+S هَذِهِ [صَحْرَاءُ|صَحْرَاءٌ|صَحْرَاءَ] وَاسِعَةٌ=desert
+S نَظَرْتُ إِلَى زَهْرَةٍ [حَمْرَاءَ|حَمْرَاءٍ|حَمْرَاءِ]=see+rose
+X مَرَرْتُ [بِعُمَرَ|بِعُمَرِ|بِعُمَرٍ]=I passed by Umar.=street :: FT;بِـ~bi&عُمَرَ~اسم مجرور وعلامة جره الفتحة نيابة عن الكسرة، ممنوع من الصرف للعلمية والعدل
+X رَأَيْتُ رَجُلًا [غَضْبَانَ|غَضْبَانًا|غَضْبَانُ]=I saw an angry man.=angryman :: FT;mf;نعت منصوب بالفتحة، ممنوع من الصرف للوصفية والألف والنون الزائدتين
+K الْعَلَمِيَّةُ|الْعَدْلُ|التَّرْكِيبُ الْمَزْجِيُّ|الْأَلِفُ وَالنُّونُ|وَزْنُ الْفِعْلِ|الْوَصْفِيَّةُ|التَّأْنِيثُ|مُنْتَهَى الْجُمُوعِ
+A Proper name, deviation ('adl), compound name, added alif and nun, form of a verb, adjective, femininity, the limit plural and foreign origin.
+A It is a proper name and ends in an added alif and nun.
+A It is an adjective on the pattern of a verb (أفعل), so two causes meet in it.
+# The nominative nouns|الْمَرْفُوعَاتُ
+== 8
+W مَفْتُوحٌ=open=open
+W طَالِبَانِ=two students=twostudents
+W زُجَاجٌ=glass=brokenglass
+W فَتَحَ=he opened=openwindow
+W كَسَرَ=he broke=break
+W ضَرَبَ=he struck=drum
+W حَضَرَ=he attended=classroom
+W دَفْتَرٌ=exercise book=exbook
+S قَامَ *زَيْدٌ=riseup
+S يَكْتُبُ [الطَّالِبُ|الطَّالِبَ|الطَّالِبِ] الدَّرْسَ=write@now
+S جَاءَ [الْمُسْلِمُونَ|الْمُسْلِمِينَ|الْمُسْلِمَيْنِ]=men
+S [ضُرِبَ|ضَرَبَ|يَضْرِبُ] زَيْدٌ=pain
+S يُكْتَبُ *الدَّرْسُ=exbook
+S فُتِحَ *الْبَابُ=open
+S نَجَحَ [الطَّالِبَانِ|الطَّالِبَيْنِ|الطَّالِبِينَ]=twostudents
+X كُسِرَ *الزُّجَاجُ=The glass was broken.=brokenglass :: Fm;na
+X حَضَرَ [الْمُعَلِّمُونَ|الْمُعَلِّمِينَ|الْمُعَلِّمَيْنِ]=The teachers attended.=twoteachers :: F;faw
+K الْفَاعِلُ|التَّرْتِيبُ|الضَّمِيرُ|الْمَبْنِيُّ لِلْمَجْهُولِ|نَائِبُ الْفَاعِلِ|الصِّيغَةُ
+A A nominative noun that comes after an active verb and does the action: جاءَ زيدٌ.
+A It is the object that takes the place of the doer when the doer is not mentioned: ضُرِبَ زيدٌ. It becomes nominative.
+A A damma on the first letter and a kasra on the letter before the last: كَتَبَ becomes كُتِبَ.
+== 9
+W مُجْتَهِدٌ=hardworking=hardworking
+W صَادِقٌ=truthful=honest
+W كَرِيمٌ=generous=generous
+W عِلْمٌ=knowledge=bookglow
+W صَدْرٌ=chest, heart=loveheart
+W مَكْتَبٌ=desk=desk
+W عِنْدَ=with, at=pos:near
+W حَاضِرٌ=present=answer
+S زَيْدٌ *قَائِمٌ=standing
+S الطَّالِبَانِ [مُجْتَهِدَانِ|مُجْتَهِدَيْنِ|مُجْتَهِدٌ]=twostudents
+S الْمُسْلِمُونَ [صَادِقُونَ|صَادِقِينَ|صَادِقٌ]=men
+S زَيْدٌ [يَقْرَأُ|تَقْرَأُ|يَقْرَؤُونَ]=readman
+S *الْعِلْمُ فِي الصُّدُورِ=bookglow+heart
+S عِنْدَ زَيْدٍ *كِتَابٌ=man+closedbook
+S [أَبُوكَ|أَبَاكَ|أَبِيكَ] كَرِيمٌ=father+gift
+X الْمُعَلِّمَانِ [حَاضِرَانِ|حَاضِرَيْنِ|حَاضِرٌ]=The two teachers are present.=twoteachers :: مبتدأ مرفوع وعلامة رفعه الألف لأنه مثنى;خبر مرفوع وعلامة رفعه الألف لأنه مثنى
+X *الْكِتَابُ عَلَى الْمَكْتَبِ=The book is on the desk.=closedbook+desk :: mb;H;اسم مجرور بعلى وعلامة جره الكسرة، والجار والمجرور خبر
+K الْمُبْتَدَأُ|الْخَبَرُ|مُفْرَدٌ|جُمْلَةٌ|شِبْهُ جُمْلَةٍ|الْمُطَابَقَةُ|التَّقْدِيمُ
+A The mubtada is the nominative noun that begins the sentence. The khabar is what completes its meaning: زيدٌ قائمٌ.
+A A single word, a sentence, and a phrase (a preposition or adverb with its noun).
+A When it is a phrase and the mubtada is indefinite: عندَ زيدٍ كتابٌ.
+== 10
+W جَوٌّ=weather=weather
+W بَارِدٌ=cold=cold
+W كَسُولٌ=lazy=lazy
+W نَاجِحٌ=successful=medal
+W غَفُورٌ=forgiving=allah
+W قَادِمٌ=coming=mancome
+W جَمِيلٌ=beautiful=garden
+W نُورٌ=light=lamp
+S كَانَ زَيْدٌ *قَائِمًا=standing@past
+S أَصْبَحَ *الْجَوُّ بَارِدًا=weather+cold
+S لَيْسَ الْكَسُولُ *نَاجِحًا=lazy+!medal
+S إِنَّ *اللَّهَ غَفُورٌ=allah
+S لَعَلَّ *الْغَائِبَ قَادِمٌ=perhaps+mancome
+S مَا [زَيْدٌ|زَيْدًا|زَيْدٍ] قَائِمًا=!standing
+S لَا [رَجُلَ|رَجُلًا|رَجُلٍ] فِي الدَّارِ=!maninhouse
+X كَانَ الْجَوُّ *جَمِيلًا=The weather was beautiful.=garden+sun :: kana;اسم كان مرفوع وعلامة رفعه الضمة;خبر كان منصوب وعلامة نصبه الفتحة
+X إِنَّ الْعِلْمَ *نُورٌ=Indeed knowledge is light.=bookglow :: inna;اسم إنَّ منصوب وعلامة نصبه الفتحة;خبر إنَّ مرفوع وعلامة رفعه الضمة
+K كَانَ وَأَخَوَاتُهَا|اسْمُ كَانَ|أَخَوَاتُهَا|إِنَّ وَأَخَوَاتُهَا|خَبَرُ إِنَّ|أَخَوَاتُهَا|مَا وَلَا|لَا النَّافِيَةُ لِلْجِنْسِ
+A أصبحَ، أمسى، ظلَّ، صارَ، ليسَ، ما زالَ and others.
+A It makes the subject accusative as its noun, and leaves the predicate nominative as its khabar.
+A لا denies the whole class, and its noun is built on the fatha (لا رجلَ). ما works like ليسَ: its noun is nominative and its khabar accusative.
+# The accusative nouns|الْمَنْصُوبَاتُ
+== 11
+W طِفْلٌ=child=babyboy
+W فَرِحَ=he rejoiced=icecream
+W سَارَ=he walked=walk
+W سَرِيعٌ=quick=runner
+W مُؤْمِنُونَ=believers=jamaah
+W أَحَبَّ=he loved=loveheart
+W شَكَرَ=he thanked=thankyou
+W ضَرْبَةٌ=a strike, a beat=drum
+S ضَرَبْتُ زَيْدًا *ضَرْبًا=pain
+S فَرِحَ الطِّفْلُ *فَرَحًا=icecream
+S أَكْرَمْتُ *زَيْدًا=welcome
+S قَرَأَ الطَّالِبُ *الْكِتَابَ=read
+S سِرْتُ سَيْرًا *سَرِيعًا=runner
+S ضَرَبْتُ [ضَرْبَتَيْنِ|ضَرْبَتَانِ|ضَرْبَةٌ]=drum
+S يُحِبُّ [الْمُؤْمِنُونَ|الْمُؤْمِنِينَ|الْمُؤْمِنَيْنِ] اللَّهَ=jamaah+heart
+X شَكَرْتُ الْمُعَلِّمَ *شُكْرًا=I thanked the teacher warmly.=thankyou+mteacher :: FT;mf;mm
+X فَتَحَ الْوَلَدُ *الْبَابَ=The boy opened the door.=visit :: F;fa;mf
+K الْمَنْصُوبَاتُ|أَوَّلُهَا|الْمَصْدَرُ|لِلتَّوْكِيدِ|لِلنَّوْعِ وَالْعَدَدِ|الْمَفْعُولُ بِهِ|التَّقْدِيمُ|الْحَذْفُ
+A A verbal noun from the verb's own root. It is used for emphasis (ضربتُ ضربًا), to show the type (سيرًا سريعًا), or to show the number (ضربتينِ).
+A The noun on which the action of the doer falls: أكرمتُ زيدًا.
+A Yes. It may come before its subject, because the endings show which is which.
+== 12
+W عَبْدٌ=servant, slave=sujud
+W جَبَلٌ=mountain=mountain
+W طَالِعٌ=climbing=climbmount
+W غَافِلٌ=heedless=forget
+W نَاسٌ=people=crowded
+W رَجُلَانِ=two men=twomen
+W نَادَى=he called out=callout
+W تَنَبَّهَ=he woke up, took notice=wakeup
+S يَا [زَيْدُ|زَيْدٌ|زَيْدًا]=callout+man
+S يَا [عَبْدَ|عَبْدُ|عَبْدٌ] اللَّهِ=callout+sujud
+S يَا [طَالِعًا|طَالِعُ|طَالِعٌ] جَبَلًا=climbmount
+S يَا [رَجُلَانِ|رَجُلَيْنِ|رَجُلًا]=callout+twomen
+S يَا [مُعَلِّمُونَ|مُعَلِّمِينَ|مُعَلِّمًا]=callout+twoteachers
+S يَا [غَافِلًا|غَافِلٌ|غَافِلٍ] تَنَبَّهْ=callout+forget
+S يَا أَيُّهَا *النَّاسُ=callout+crowded
+X يَا [مُحَمَّدُ|مُحَمَّدٌ|مُحَمَّدًا]=O Muhammad!=callout+boy :: ya;منادى مفرد علم مبني على الضم في محل نصب
+X يَا [طَالِبَ|طَالِبُ|طَالِبٌ] الْعِلْمِ=O seeker of knowledge!=callout+gstudy :: ya;منادى منصوب وعلامة نصبه الفتحة، وهو مضاف;md
+K الْمُنَادَى|حَرْفُ النِّدَاءِ|الْمُفْرَدُ الْعَلَمُ|الْمُضَافُ|النَّكِرَةُ|أَيُّهَا|التَّرْخِيمُ
+A A noun that is called by a vocative particle. The main particle is يا.
+A زيدُ is a single proper name, so it is built on the damma. عبدَ is the first term of an idafah, so it is accusative.
+A Dropping the last letter of the name for lightness: يا مالِ for يا مالك.
+== 13
+W أَمَامَ=in front of=pos:front
+W خَلْفَ=behind=pos:behind
+W يَوْمُ الْجُمُعَةِ=Friday=cal:5
+W نَهْرُ النِّيلِ=the river Nile=river
+W أَمِيرٌ=prince=princestand
+W جَيْشٌ=army=army
+W صَامَ=he fasted=ramadan
+W جَلَسَ=he sat=sitting
+W مَكْتَبَةٌ=library=library
+S جَلَسْتُ [أَمَامَكَ|أَمَامُكَ|أَمَامِكَ]=pos:front
+S سَافَرْتُ [يَوْمَ|يَوْمُ|يَوْمِ] الْجُمُعَةِ=cal:5+mantravel
+S جَلَسْتُ فِي *الْبَيْتِ=guestsit
+S جِئْتُ *طَلَبًا لِلْعِلْمِ=library
+S ضَرَبْتُ الْوَلَدَ *تَأْدِيبًا=punish
+S سِرْتُ وَ[النِّيلَ|النِّيلُ|النِّيلِ]=river+walk
+S جَاءَ *الْأَمِيرُ وَالْجَيْشَ=prince+army
+X صُمْتُ *طَاعَةً لِلَّهِ=I fasted in obedience to Allah.=ramadan+dates :: FT;مفعول لأجله منصوب وعلامة نصبه الفتحة;جار ومجرور متعلقان بطاعة
+X جَلَسْتُ [خَلْفَكَ|خَلْفُكَ|خَلْفِكَ]=I sat behind you.=pos:behind :: FT;خَلْفَ~zm&كَ~ka
+K الْمَفْعُولُ فِيهِ|ظَرْفُ الزَّمَانِ|ظَرْفُ الْمَكَانِ|الْمَفْعُولُ لَهُ|الْعِلَّةُ|النَّصْبُ|الْمَفْعُولُ مَعَهُ|وَاوُ الْمَعِيَّةِ|الْعَطْفُ
+A The noun in which the action takes place. It is an adverb of time (يومَ الجمعةِ) or of place (أمامَكَ).
+A The maf'ul lahu gives the reason for the action (تأديبًا). The maf'ul ma'ahu comes after the waw that means "with" (سرتُ والنيلَ).
+A When joining by apposition is not possible, as in سرتُ والنيلَ, since the Nile did not walk.
+== 14
+W رَاكِبٌ=riding=ridehorse
+W ضَاحِكٌ=laughing=laugh
+W مُسْرِعُونَ=hurrying (plural)=runstudents
+W سَالِمٌ=safe=return
+W مَسْرُورٌ=happy=happy
+W هِلَالٌ=crescent=moon
+W جُنْدِيٌّ=soldier=soldier
+W بَاكٍ=crying=cry
+W مُنْتَصِرٌ=victorious=winner
+S جَاءَ زَيْدٌ *رَاكِبًا=ridehorse
+S رَأَيْتُ سَعِيدًا *ضَاحِكًا=see+laugh
+S جَاءَ الطُّلَّابُ [مُسْرِعِينَ|مُسْرِعُونَ|مُسْرِعٌ]=runstudents
+S عَادَ الْمُسَافِرُ *سَالِمًا=mantravel+house
+S جَاءَ زَيْدٌ [يَضْحَكُ|تَضْحَكُ|ضَاحِكٌ]=mancome+laugh
+S ذَهَبَ خَالِدٌ *مَسْرُورًا=like
+S رَأَيْتُ الْهِلَالَ *طَالِعًا=see+moon
+X عَادَ الْجُنْدِيُّ *مُنْتَصِرًا=The soldier returned victorious.=soldier+medal :: F;fa;hal2
+X رَأَيْتُ الطِّفْلَ *بَاكِيًا=I saw the child crying.=see+cry :: FT;mf;hal2
+K الْحَالُ|صَاحِبُ الْحَالِ|السُّؤَالُ|نَكِرَةٌ|مَعْرِفَةٌ|الْجُمْلَةُ
+A The hal describes the state of someone at the time of the action. Its companion is the subject or object that is described: in جاءَ زيدٌ راكبًا the companion is زيدٌ.
+A It is indefinite and accusative. Its companion is mostly definite.
+A Yes: جاءَ زيدٌ يضحكُ, Zaid came laughing.
+== 15
+W زَيْتٌ=oil=oil
+W قُمَاشٌ=cloth=cloth
+W مَالٌ=money, wealth=coins
+W مَاءٌ=water=water
+W إِنَاءٌ=vessel, pot=waterjug
+W تَمْرٌ=dates=dates
+W مَرِيضٌ=ill, a patient=sick
+W صِحَّةٌ=health=healthy
+W عِشْرُونَ=twenty=num:20
+S عِنْدِي عِشْرُونَ *كِتَابًا=num:20+closedbook
+S اِشْتَرَيْتُ رِطْلًا *زَيْتًا=buy+oil
+S طَابَ زَيْدٌ *عِلْمًا=scholar
+S اِشْتَرَيْتُ ذِرَاعًا *قُمَاشًا=buy+cloth
+S حَضَرَ أَحَدَ عَشَرَ *رَجُلًا=num:11+man
+S زَيْدٌ أَكْثَرُ مِنْكَ *مَالًا=profit
+S اِمْتَلَأَ الْإِنَاءُ *مَاءً=jugfull
+X اِشْتَرَيْتُ كِيلُو *تَمْرًا=I bought a kilo of dates.=buy+dates :: FT;مفعول به منصوب وعلامة نصبه الفتحة المقدرة;tmz
+X طَابَ الْمَرِيضُ *صِحَّةً=The patient got well in health.=sick+healthy :: F;fa;تمييز نسبة منصوب وعلامة نصبه الفتحة
+K التَّمْيِيزُ|الْإِبْهَامُ|تَمْيِيزُ الذَّاتِ|تَمْيِيزُ النِّسْبَةِ|الْحُكْمُ
+A An indefinite noun that removes ambiguity. Without it, عشرونَ does not tell us twenty of what.
+A After a quantity (رطلًا زيتًا), and after a whole sentence (طابَ زيدٌ علمًا).
+A It is always indefinite and accusative.
+== 16
+W قَوْمٌ=people, a group=men
+W أَمْتِعَةٌ=luggage=luggage
+W مُسَافِرُونَ=travellers=travel
+W أَحَدٌ=one, anyone=num:1
+W طُلَّابٌ=students=lesson
+W قِطَارٌ=train=train
+W حَقِيبَةٌ=bag=schoolbag
+W سَفِينَةٌ=ship=ship
+S جَاءَ الْقَوْمُ إِلَّا *زَيْدًا=men+!man
+S حَضَرَ الطُّلَّابُ إِلَّا *خَالِدًا=lesson+!schoolboy
+S مَا جَاءَ *أَحَدٌ إِلَّا زَيْدٌ=!men+mancome
+S مَا رَأَيْتُ *أَحَدًا إِلَّا زَيْدًا=see+man
+S مَا جَاءَ إِلَّا *زَيْدٌ=mancome
+S جَاءَ الْقَوْمُ غَيْرَ *زَيْدٍ=twomen+!man
+S جَاءَ الْمُسَافِرُونَ إِلَّا [أَمْتِعَتَهُمْ|أَمْتِعَتُهُمْ|أَمْتِعَتِهِمْ]=travel+!luggage
+X نَجَحَ الطُّلَّابُ إِلَّا *سَعِيدًا=The students passed except Sa'eed.=twostudents+fail :: F;fa;illa;مستثنى منصوب وعلامة نصبه الفتحة
+X مَا قَامَ إِلَّا *خَالِدٌ=None stood but Khalid.=riseup :: ma;F;أداة حصر مبنية على السكون لا محل لها;fa
+K الْمُسْتَثْنَى|الْمُسْتَثْنَى مِنْهُ|الْمُتَّصِلُ|الْمُنْقَطِعُ|الْكَلَامُ الْمُوجَبُ|الْكَلَامُ الْمَنْفِيُّ|الْمُفَرَّغُ
+A The mustathna is the word after إلا that is left out of the ruling. The mustathna minhu is the group it is taken from: جاءَ القومُ إلا زيدًا.
+A In the connected exception it is of the same kind as the group (زيدًا from القوم). In the disconnected it is of a different kind (أمتعتَهم from المسافرون).
+A The accusative: جاءَ القومُ إلا زيدًا.
+== 17
+W طِينٌ=clay=brokenpot
+W صَبْرٌ=patience=wait
+W شَبَابٌ=youth=youth
+W حَارٌّ=hot=hot
+W فَصْلٌ=classroom=classroom
+W مُفِيدٌ=useful=better
+W مَسَاءٌ=evening=sunset
+W شَيْخٌ=old man=grandfather
+S كَانَ الطَّالِبُ *مُجْتَهِدًا=hardworking@past
+S صَارَ الطِّينُ *إِنَاءً=potter
+S لَيْسَ الْجَوُّ *حَارًّا=!hot
+S إِنَّ *الصَّبْرَ جَمِيلٌ=wait
+S لَيْتَ *الشَّبَابَ عَائِدٌ=grandfather+youth
+S لَا [طَالِبَ|طَالِبًا|طَالِبٍ] فِي الْفَصْلِ=classroom
+S مَا هَذَا [بَشَرًا|بَشَرٍ|بَشَرِ]=!man
+X أَمْسَى الْجَوُّ *بَارِدًا=The weather became cold in the evening.=sunset+cold :: فعل ماضٍ ناقص مبني على الفتح المقدر;اسم أمسى مرفوع وعلامة رفعه الضمة;خبر أمسى منصوب وعلامة نصبه الفتحة
+X إِنَّ *الْكِتَابَ مُفِيدٌ=Indeed the book is useful.=closedbook+better :: inna;اسم إنَّ منصوب وعلامة نصبه الفتحة;خبر إنَّ مرفوع وعلامة رفعه الضمة
+K خَبَرُ كَانَ|اسْمُ إِنَّ|لَا النَّافِيَةُ|مَا وَلَا|بَنُو تَمِيمٍ
+A The accusative: كانَ الطالبُ مجتهدًا.
+A The accusative: إنَّ الصبرَ جميلٌ.
+A It is built on the fatha, in the position of nasb: لا طالبَ في الفصلِ.

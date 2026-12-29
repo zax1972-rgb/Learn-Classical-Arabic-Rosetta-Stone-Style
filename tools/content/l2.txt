@@ -1,0 +1,377 @@
+# The genitive nouns and the followers|الْمَجْرُورَاتُ وَالتَّوَابِعُ
+== 18
+W خَاتَمٌ=ring=ring
+W فِضَّةٌ=silver=silverring
+W سَيَّارَةٌ=car=car
+W غُلَامٌ=servant boy=servant
+W مَفْتُوحٌ=open=open
+W سَلَّمَ=he greeted=greet
+W رَكِبَ=he rode=ride
+W مِفْتَاحٌ=key=key
+S سَلَّمْتُ عَلَى *الْمُعَلِّمِ=greet
+S هَذَا كِتَابُ *الطَّالِبِ=closedbook+schoolboy
+S بَابُ *الْبَيْتِ مَفْتُوحٌ=open
+S هَذَا خَاتَمُ *فِضَّةٍ=silverring
+S مَرَرْتُ بِغُلَامِ *زَيْدٍ=passby+servant
+S كَتَبْتُ [بِقَلَمِكَ|بِقَلَمَكَ|بِقَلَمُكَ]=manpen@you
+S رَكِبْتُ سَيَّارَةَ [أَبِيكَ|أَبُوكَ|أَبَاكَ]=driver
+X قَرَأْتُ فِي كِتَابِ *الْمُعَلِّمِ=I read in the teacher's book.=read+mteacher :: FT;H;اسم مجرور بفي وعلامة جره الكسرة، وهو مضاف;md
+X جَلَسْتُ عِنْدَ بَابِ *الْمَسْجِدِ=I sat at the door of the mosque.=sitting+masjid :: FT;zm;مضاف إليه مجرور وعلامة جره الكسرة، وهو مضاف;md
+K الْمَجْرُورَاتُ|بِحَرْفِ الْجَرِّ|بِالْإِضَافَةِ|الْمُضَافُ|الْمُضَافُ إِلَيْهِ|مَعْنَى الْإِضَافَةِ
+A A noun after a genitive particle (مررتُ بزيدٍ), and a noun after another noun in an idafah (غلامُ زيدٍ).
+A It loses its tanween and أل, and takes the case that its place in the sentence needs.
+A Belonging (لِ), material (مِن, as in خاتمُ فضةٍ), and time or place (في).
+== 19
+W عَالِمٌ=scholar, learned=scholar
+W امْرَأَةٌ=woman=wife
+W عَالِمَةٌ=learned woman=fteacher
+W كَرِيمَةٌ=generous (f)=grandmother
+W طَوِيلٌ=tall=tall
+W كَبِيرٌ=big=big
+W صَغِيرٌ=small=small
+W قَوِيٌّ=strong=strong
+S جَاءَ رَجُلٌ *عَالِمٌ=scholar
+S رَأَيْتُ رَجُلًا *عَالِمًا=see+scholar
+S مَرَرْتُ بِرَجُلٍ *عَالِمٍ=passby+scholar
+S جَاءَ زَيْدٌ *الْعَالِمُ=mancome+scholar
+S جَاءَ الرَّجُلَانِ [الْعَالِمَانِ|الْعَالِمَيْنِ|الْعَالِمُ]=scholar*2
+S جَاءَتِ [امْرَأَةٌ|امْرَأَةً|امْرَأَةٍ] عَالِمَةٌ=fteacher
+S مَرَرْتُ بِرَجُلٍ *قَائِمٍ أَبُوهُ=passby+grandfather
+X جَاءَ الطَّالِبُ *الْمُجْتَهِدُ=The hardworking student came.=hardworking :: F;fa;nR
+X مَرَرْتُ بِامْرَأَةٍ *كَرِيمَةٍ=I passed by a generous woman.=passby+grandmother :: FT;بِـ~bi&امْرَأَةٍ~j:الباء;nJ
+K التَّابِعُ|أَنْوَاعُهَا|النَّعْتُ|الْمَتْبُوعُ|النَّعْتُ السَّبَبِيُّ|الْمُطَابَقَةُ
+A A word whose case follows the word before it, not a new governor.
+A In four out of ten: one of the three cases, definite or indefinite, singular, dual or plural, and masculine or feminine.
+A The causative adjective describes something connected to the noun, not the noun itself: مررتُ برجلٍ قائمٍ أبوهُ. It agrees only in case and definiteness.
+== 20
+W وَ=and=boy+girl
+W ثُمَّ=then (later)=then
+W أَوْ=or=twoways
+W حَتَّى=until, even=pos:far
+W بَلْ=rather, but=!ring+silverring
+W رِجَالٌ=men=man*3
+W مَعًا=together=mfriends
+W دَخَلَ=he entered=enter
+S جَاءَ زَيْدٌ وَ[عَمْرٌو|عَمْرًا|عَمْرٍو]=man+husband
+S جَاءَ زَيْدٌ فَ[عَمْرٌو|عَمْرًا|عَمْرٍو]=man>husband
+S رَأَيْتُ زَيْدًا ثُمَّ *عَمْرًا=man+then+husband
+S جَاءَ زَيْدٌ [أَوْ|ثُمَّ|بَلْ] عَمْرٌو=twoways+man
+S مَا جَاءَ زَيْدٌ [بَلْ|أَوْ|ثُمَّ] عَمْرٌو=!man+husband
+S مَرَرْتُ بِزَيْدٍ وَ[عَمْرٍو|عَمْرٌو|عَمْرًا]=passby
+S جَاءَ الطُّلَّابُ [حَتَّى|بَلْ|أَوْ] الْمُعَلِّمُ=runstudents+mteacher
+X قَامَ سَعِيدٌ وَ[خَالِدٌ|خَالِدًا|خَالِدٍ]=Sa'eed and Khalid stood.=standing*2 :: F;fa;وَ~wa&خَالِدٌ~معطوف مرفوع وعلامة رفعه الضمة
+X رَأَيْتُ مُحَمَّدًا ثُمَّ *عَلِيًّا=I saw Muhammad, then Ali.=boy+then+brother :: FT;mf;حرف عطف مبني على الفتح;معطوف منصوب وعلامة نصبه الفتحة
+K الْعَطْفُ|الْمَعْطُوفُ عَلَيْهِ|الْوَاوُ وَالْفَاءُ وَثُمَّ|أَوْ وَأَمْ|لَكِنْ وَبَلْ وَلَا وَحَتَّى|الْإِعْرَابُ|الضَّمِيرُ الْمَجْرُورُ
+A Joining a word to the one before it with a particle, so that both share one ruling. Three of the particles are و، ف، ثمَّ.
+A Both show order. فَ means straight after; ثُمَّ means after a delay.
+A When you join a noun to a genitive pronoun: مررتُ بكَ وبزيدٍ.
+== 21
+W كُلٌّ=all, every=fruits
+W نِصْفٌ=half=orange
+W خُبْزٌ=bread=bread
+W امْرَأَتَانِ=two women=twowomen
+W اِشْتَرَى=he bought=buy
+W مَلِكٌ=king=king
+W قَصْرٌ=palace=palace
+W كِلَا=both (m)=twins
+S جَاءَ زَيْدٌ [نَفْسُهُ|نَفْسَهُ|نَفْسِهِ]=mancome
+S رَأَيْتُ الْقَوْمَ [كُلَّهُمْ|كُلُّهُمْ|كُلِّهِمْ]=see+men
+S مَرَرْتُ بِالْقَوْمِ [كُلِّهِمْ|كُلَّهُمْ|كُلُّهُمْ]=passby+men
+S جَاءَ الرَّجُلَانِ [كِلَاهُمَا|كِلَيْهِمَا|كِلْتَاهُمَا]=twomen
+S جَاءَتِ الْمَرْأَتَانِ [كِلْتَاهُمَا|كِلْتَيْهِمَا|كِلَاهُمَا]=twowomen
+S جَاءَ [جَاءَ|جَاءُوا|يَجِيءُ] زَيْدٌ=mancome*2
+S اِشْتَرَيْتُ الْكِتَابَ [عَيْنَهُ|عَيْنُهُ|عَيْنِهِ]=buy+closedbook
+X جَاءَ الْأَمِيرُ [نَفْسُهُ|نَفْسَهُ|نَفْسِهِ]=The prince himself came.=princestand :: F;fa;نَفْسُ~توكيد معنوي مرفوع وعلامة رفعه الضمة، وهو مضاف&هُ~ka
+X حَضَرَ الطُّلَّابُ [كُلُّهُمْ|كُلَّهُمْ|كُلِّهِمْ]=The students attended, all of them.=lesson :: F;fa;كُلُّ~توكيد معنوي مرفوع وعلامة رفعه الضمة، وهو مضاف&هُمْ~ka
+K التَّوْكِيدُ|الْغَرَضُ|التَّوْكِيدُ اللَّفْظِيُّ|التَّوْكِيدُ الْمَعْنَوِيُّ|نَفْسٌ وَعَيْنٌ|كِلَا وَكِلْتَا|كُلٌّ وَجَمِيعٌ
+A A follower that confirms the word before it. It is literal (repeating the word) or of meaning (using special words).
+A نفس، عين، كلا، كلتا، كل، جميع.
+A كلا for two masculine nouns and كلتا for two feminine nouns.
+== 22
+W رَغِيفٌ=loaf=bread
+W ثُلُثٌ=a third=breadslice
+W أَكَلَ=he ate=eat
+W أَعْجَبَ=it pleased, impressed=like
+W عَائِلَةٌ=family=family
+W وَالِدَانِ=parents=parents
+W عَمٌّ=paternal uncle=uncle
+W جَدٌّ=grandfather=grandfather
+S جَاءَ زَيْدٌ [أَخُوكَ|أَخَاكَ|أَخِيكَ]=brother@you
+S أَكَلْتُ الرَّغِيفَ [ثُلُثَهُ|ثُلُثُهُ|ثُلُثِهِ]=breadslice
+S أَعْجَبَنِي زَيْدٌ [عِلْمُهُ|عِلْمَهُ|عِلْمِهِ]=like+scholar
+S جَاءَ الطَّالِبُ *مُحَمَّدٌ=schoolboy
+S رَأَيْتُ الرَّجُلَ [أَخَاكَ|أَخُوكَ|أَخِيكَ]=see+uncle
+S مَرَرْتُ بِزَيْدٍ [أَخِيكَ|أَخُوكَ|أَخَاكَ]=passby+brother
+S جَاءَ أَبُو حَفْصٍ [عُمَرُ|عُمَرَ|عُمَرٌ]=open
+X جَاءَ سَعِيدٌ [أَخُوكَ|أَخَاكَ|أَخِيكَ]=Sa'eed, your brother, came.=mancome+brother :: F;fa;أَخُو~بدل مرفوع وعلامة رفعه الواو لأنه من الأسماء الخمسة، وهو مضاف&كَ~ka
+X قَرَأْتُ الْكِتَابَ [نِصْفَهُ|نِصْفُهُ|نِصْفِهِ]=I read the book, half of it.=read :: FT;mf;نِصْفَ~بدل بعض من كل منصوب وعلامة نصبه الفتحة، وهو مضاف&هُ~ka
+K الْبَدَلُ|أَقْسَامُهُ|بَدَلُ كُلٍّ مِنْ كُلٍّ|بَدَلُ بَعْضٍ مِنْ كُلٍّ|بَدَلُ الِاشْتِمَالِ|عَطْفُ الْبَيَانِ|الْأَشْهَرُ
+A A follower that is itself the word intended. Its divisions are whole for whole, part for whole, inclusion, and the substitute of a mistake.
+A A follower, not an adjective, that makes the word before it clear, such as the better known of two names: أبو حفصٍ عمرُ.
+A The badal is the word that is really meant. The adjective only describes the word before it.
+# The indeclinable nouns|الْأَسْمَاءُ الْمَبْنِيَّةُ
+== 23
+W أَنَا=I=man@I
+W نَحْنُ=we=men@we
+W أَنْتَ=you (m)=boy@you
+W هُوَ=he=schoolboy@he
+W هُمْ=they (m)=twostudents@they
+W عَبَدَ=he worshipped=prayer
+W سَمِعَ=he heard=listen
+W كَلِمَةٌ=word=language
+S أَنَا *طَالِبٌ=schoolboy@I
+S نَحْنُ [الْمُسْلِمُونَ|الْمُسْلِمِينَ|الْمُسْلِمُ]=men@we
+S [كَتَبْتُ|كَتَبْتَ|كَتَبُوا] الدَّرْسَ=write@I
+S [كَتَبُوا|كَتَبْتُ|كَتَبَتْ] الدَّرْسَ=exbook@they
+S [أَكْرَمْتُكَ|أَكْرَمْتُهُ|أَكْرَمْتَنِي]=welcome@you
+S [كِتَابُهُ|كِتَابَهُ|كِتَابِهِ] جَدِيدٌ=newbook@he
+S [إِيَّاكَ|أَنْتَ|هُوَ] نَعْبُدُ=jamaah
+X أَنْتَ *مُعَلِّمٌ=You are a teacher.=mteacher@you :: ضمير منفصل مبني على الفتح في محل رفع مبتدأ;kh
+X [سَمِعْتُهُ|سَمِعْتُكَ|سَمِعْتَنِي]=I heard him.=listen@I :: سَمِعْ~فعل ماضٍ مبني على السكون لاتصاله بتاء الفاعل&تُ~ضمير متصل مبني على الضم في محل رفع فاعل&هُ~ضمير متصل مبني على الضم في محل نصب مفعول به
+K الْمَبْنِيُّ|أَسْبَابُ الْبِنَاءِ|الْحَرَكَاتُ|الضَّمِيرُ|الْمُتَّصِلُ|الْمُنْفَصِلُ|الْمُسْتَتِرُ|ضَمِيرُ الْفَصْلِ
+A A noun whose ending never changes. It is built because it resembles a letter in form, needs another word to complete it, or carries the meaning of a particle.
+A An attached pronoun cannot stand alone (كتبتُ، كتابُهُ). A detached pronoun can (أنا، هو، إياكَ).
+A A detached pronoun placed between the subject and a definite predicate, to show that what follows is the predicate.
+== 24
+W هَذَا=this (m)=near:closedbook
+W هَذِهِ=this (f)=near:school
+W ذَلِكَ=that (m)=far:house
+W تِلْكَ=that (f)=far:car
+W هَؤُلَاءِ=these (people)=near:men
+W هَذَانِ=these two (m)=near:twostudents
+W هَاتَانِ=these two (f)=near:twowomen
+W أُولَئِكَ=those (people)=far:men
+S هَذَا *كِتَابٌ=near:closedbook
+S [هَذِهِ|هَذَا|هَذَانِ] مَدْرَسَةٌ=near:school
+S [هَذَانِ|هَذَا|هَاتَانِ] طَالِبَانِ=near:twostudents
+S أُولَئِكَ [الْمُؤْمِنُونَ|الْمُؤْمِنِينَ|الْمُؤْمِنُ]=far:jamaah
+S جَاءَ [الَّذِي|الَّتِي|الَّذِينَ] نَجَحَ=winner
+S جَاءَتِ [الَّتِي|الَّذِي|الَّذِينَ] نَجَحَتْ=gwin
+S رَأَيْتُ [الَّذِينَ|الَّذِي|الَّتِي] حَضَرُوا=see+lesson
+X [هَذَا|هَذِهِ|هَاتَانِ] بَيْتٌ=This is a house.=near:house :: ism;kh
+X جَاءَ [الَّذِي|الَّتِي|الَّذِينَ] كَتَبَ الدَّرْسَ=The one who wrote the lesson came.=write+schoolboy :: F;اسم موصول مبني على السكون في محل رفع فاعل;فعل ماضٍ مبني على الفتح، والفاعل ضمير مستتر، والجملة صلة الموصول;mf
+K اسْمُ الْإِشَارَةِ|صِيَغُهُ|الْمَسَافَةُ|الِاسْمُ الْمَوْصُولُ|الَّذِي وَالَّتِي|الَّذِينَ|الصِّلَةُ|مَا وَمَنْ
+A هذا، هذه، هذانِ، هاتانِ، هؤلاءِ.
+A A noun like الذي that is not complete alone. The sila after it completes its meaning.
+A An informative sentence with a pronoun that goes back to the relative noun.
+== 25
+W صَهْ=be silent!=quiet
+W غُرَابٌ=crow=crow
+W أَسَدٌ=lion=lion
+W حَذَارِ=beware!=danger
+W بَعِيدٌ=far=pos:far
+W خَمْسَةَ عَشَرَ=fifteen=num:15
+W ثَلَاثَةَ عَشَرَ=thirteen=num:13
+W اثْنَا عَشَرَ=twelve=num:12
+S [صَهْ|حَذَارِ|غَاقِ] يَا زَيْدُ=quiet
+S هَيْهَاتَ *الْوُصُولُ=pos:far+road
+S حَذَارِ مِنَ *الْأَسَدِ=lion+danger
+S قَالَ الْغُرَابُ [غَاقِ|صَهْ|هَيْهَاتَ]=crow
+S جَاءَ [خَمْسَةَ عَشَرَ|خَمْسَةٌ عَشَرٌ|خَمْسُ عَشْرَةَ] رَجُلًا=num:15+man
+S رَأَيْتُ ثَلَاثَةَ عَشَرَ *طَالِبًا=num:13+schoolboy
+S جَاءَ [اثْنَا عَشَرَ|اثْنَيْ عَشَرَ|اثْنَتَا عَشْرَةَ] رَجُلًا=num:12+man
+X هَيْهَاتَ *الْعَقِيقُ=How far away al-Aqiq is!=far:mountain :: اسم فعل ماضٍ بمعنى بَعُدَ مبني على الفتح;fa
+X حَضَرَ أَحَدَ عَشَرَ *طَالِبًا=Eleven students attended.=num:11+schoolboy :: F;أَحَدَ عَشَرَ~اسم مبني على فتح الجزأين في محل رفع فاعل;tmz
+K اسْمُ الْفِعْلِ|مِثَالُهُ|اسْمُ الصَّوْتِ|مِثَالُهُ|الْمُرَكَّبُ|أَحَدَ عَشَرَ|اثْنَا عَشَرَ
+A A noun that has the meaning of a verb: صَهْ (be silent) and هيهاتَ (how far).
+A A noun that copies a sound, such as غاقِ for the crow.
+A Both parts are built on the fatha (خمسةَ عشرَ). Only the first part of twelve changes, like the dual (اثنا عشرَ، اثنيْ عشرَ).
+== 26
+W كَمْ=how many?=q:howmuch
+W يَوْمٌ=day=sunlight
+W دِرْهَمٌ=dirham=coins
+W مَرَّةٌ=once, one time=num:1
+W زَارَ=he visited=visit
+W أَنْفَقَ=he spent=buy
+W لَقِيَ=he met=greet
+W تِسْعَةٌ=nine=num:9
+S كَمْ *كِتَابًا عِنْدَكَ=q:howmuch+closedbook
+S كَمْ *رَجُلًا لَقِيتَ=q:howmuch+man
+S كَمْ [رَجُلٍ|رَجُلًا|رَجُلٌ] لَقِيتَ=crowded
+S كَمْ *يَوْمًا صُمْتَ=q:howmuch+ramadan
+S كَمْ [مَالٍ|مَالًا|مَالٌ] أَنْفَقْتُ=coins
+S بِكَمْ [دِرْهَمٍ|دِرْهَمٌ|الدِّرْهَمُ] اِشْتَرَيْتَ الْكِتَابَ=coins+closedbook
+S كَمْ *مَرَّةً زُرْتَ الْمَسْجِدَ=q:howmuch+masjid
+X كَمْ *طَالِبًا فِي الْفَصْلِ=How many students are in the classroom?=q:howmuch+classroom :: كم الاستفهامية اسم مبني على السكون في محل رفع مبتدأ;tmz;H;اسم مجرور بفي، والجار والمجرور متعلقان بمحذوف خبر
+X كَمْ [كِتَابٍ|كِتَابًا|كِتَابٌ] قَرَأْتُ=How many a book I have read!=library :: كم الخبرية اسم مبني على السكون في محل نصب مفعول به;تمييز كم الخبرية مجرور وعلامة جره الكسرة;FT
+K الْكِنَايَاتُ|كَمْ|كَمِ الِاسْتِفْهَامِيَّةُ|مَعْنَاهَا|كَمِ الْخَبَرِيَّةُ|مَعْنَاهَا|الْإِعْرَابُ
+A Words that stand for an unclear number, like كم.
+A Singular and accusative: كم كتابًا عندكَ؟
+A Genitive: كم رجلٍ لقيتَ. It means "how many a man".
+== 27
+W شَمْسٌ=sun=sun=f
+W شِتَاءٌ=winter=snow=m
+W صُوفٌ=wool=wool=m
+W لَبِسَ=he put on, wore=dressed
+W قَبْلُ=before=sunrise
+W بَعْدُ=afterwards=then
+W وَقَفَ=he stood, stopped=stop
+W حَيْثُ=where (the place that)=arrow
+S لِلَّهِ الْأَمْرُ مِنْ [قَبْلُ|قَبْلَ|قَبْلِ] وَمِنْ بَعْدُ=allah
+S جِئْتُ [بَعْدُ|بَعْدَ|بَعْدِ]=mancome@past
+S اِجْلِسْ [حَيْثُ|حَيْثِ|قَطُّ] جَلَسَ زَيْدٌ=guestsit+sitting
+S قِفْ [حَيْثُ|قَبْلُ|إِذْ] شِئْتَ=standing
+S إِذَا جَاءَ *الشِّتَاءُ لَبِسْنَا الصُّوفَ=snow+wool
+S أَزُورُكَ [إِذَا|إِذْ|لَمْ] طَلَعَتِ الشَّمْسُ=sunrise@fut
+S جِئْتُ [إِذْ|لَنْ|قَطُّ] طَلَعَتِ الشَّمْسُ=sunrise@past
+X سَافَرْتُ [بَعْدُ|بَعْدَ|بَعْدِ]=I travelled afterwards.=mantravel :: FT;ظرف زمان مبني على الضم لقطعه عن الإضافة لفظًا، في محل نصب
+X قِفْ [حَيْثُ|حَيْثِ|قَطُّ] وَقَفَ الْمُعَلِّمُ=Stand where the teacher stood.=mteacher+standing :: am;ظرف مكان مبني على الضم في محل نصب، وهو مضاف;F;فاعل مرفوع وعلامة رفعه الضمة، والجملة في محل جر مضاف إليه
+K قَبْلُ وَبَعْدُ|مِثَالُهُ|حَيْثُ|الْجُمْلَةُ|إِذَا|إِذْ
+A When the second term of their idafah is dropped but still meant: من قبلُ ومن بعدُ.
+A A sentence: اجلسْ حيثُ جلسَ زيدٌ.
+A إذا is for the future and has the meaning of a condition. إذْ is for the past.
+== 28
+W أَيْنَ=where?=q:where
+W مَتَى=when?=q:when
+W كَيْفَ=how?=q:how
+W الْآنَ=now=clock
+W غَدًا=tomorrow=day:1
+W أَمْسِ=yesterday=day:-1
+W هُنَا=here=pos:near
+W هُنَاكَ=there=far:tree
+S [أَيْنَ|مَتَى|كَيْفَ] تَجْلِسُ=q:where+chair
+S أَيْنَ ^تَجْلِسْ أَجْلِسْ=chair*2
+S [مَتَى|أَيْنَ|كَمْ] تُسَافِرُ=q:when+train
+S مَتَى ^تُسَافِرْ أُسَافِرْ=travel
+S [كَيْفَ|أَيْنَ|مَتَى] حَالُكَ=q:how+greet
+S مَا رَأَيْتُهُ مُذْ *يَوْمِ الْجُمُعَةِ=cal:5+!see
+S مَا رَأَيْتُهُ [قَطُّ|عَوْضُ|غَدًا]=!see
+X أَيْنَ *الْكِتَابُ=Where is the book?=q:where+closedbook :: اسم استفهام مبني على الفتح في محل نصب ظرف مكان، متعلق بمحذوف خبر مقدم;مبتدأ مؤخر مرفوع وعلامة رفعه الضمة
+X مَتَى يَحْضُرُ *الْمُعَلِّمُ=When will the teacher attend?=q:when+mteacher :: اسم استفهام مبني على السكون في محل نصب ظرف زمان;vr;fa
+K أَيْنَ|مَتَى|كَيْفَ|مُذْ وَمُنْذُ|قَطُّ|عَوْضُ
+A أينَ asks about a place; متى asks about a time. Both can also be used as conditions.
+A To ask about the state of something: كيفَ حالُكَ؟
+A مذ means "since" and comes before the starting time. قطُّ means "never" in the past: ما رأيتُهُ قطُّ.
+# More about the noun|بَقِيَّةُ مَبَاحِثِ الِاسْمِ
+== 29
+W ثَلَاثَةٌ=three=num:3
+W أَرْبَعَةٌ=four=num:4
+W خَمْسَةٌ=five=num:5
+W سِتَّةٌ=six=num:6
+W سَبْعَةٌ=seven=num:7
+W ثَمَانِيَةٌ=eight=num:8
+W عَشَرَةٌ=ten=num:10
+W أَقْلَامٌ=pens=pencilcase
+S الْكِتَابُ *مُفِيدٌ=closedbook+like
+S مُحَمَّدٌ *طَالِبٌ=schoolboy
+S هَذَا *الْكِتَابُ جَدِيدٌ=near:newbook
+S يَا [رَجُلُ|رَجُلٌ|رَجُلٍ]=callout+man
+S جَاءَ *رَجُلٌ=mancome
+S عِنْدِي ثَلَاثَةُ *كُتُبٍ=closedbook*3
+S اِشْتَرَيْتُ خَمْسَةَ *أَقْلَامٍ=num:5+pencilcase
+X *الْقَلَمُ جَدِيدٌ=The pen is new.=pen :: mb;kh
+X عِنْدِي أَرْبَعَةُ *كُتُبٍ=I have four books.=closedbook*4 :: عِنْدِ~zm&ي~ka;مبتدأ مؤخر مرفوع وعلامة رفعه الضمة، وهو مضاف;md
+K الْمَعْرِفَةُ|أَنْوَاعُهَا|الْمُنَادَى|النَّكِرَةُ|التَّعْرِيفُ|الْعَدَدُ|أُصُولُ الْعَدَدِ
+A The pronoun, the proper name, the demonstrative, the relative noun, the noun with أل, and the noun annexed to any of these.
+A By adding أل: رجلٌ becomes الرجلُ.
+A One to ten, a hundred and a thousand: twelve words.
+== 30
+W نِسَاءٌ=women=women
+W ثَلَاثُونَ=thirty=num:30
+W مِئَةٌ=a hundred=num:100
+W أَلْفٌ=a thousand=num:1000
+W وَاحِدٌ=one=num:1
+W اثْنَانِ=two=num:2
+W كُتُبٌ=books=shelf
+W طُلَّابٌ=students=lesson
+S جَاءَ ثَلَاثَةُ *رِجَالٍ=man*3
+S جَاءَتْ [ثَلَاثُ|ثَلَاثَةُ|ثَلَاثٍ] نِسَاءٍ=wife*3
+S رَأَيْتُ عِشْرِينَ *رَجُلًا=num:20+man
+S جَاءَ تِسْعَةٌ وَتِسْعُونَ *رَجُلًا=num:99+man
+S عِنْدِي مِئَةُ *كِتَابٍ=num:100+shelf
+S اِشْتَرَيْتُ أَلْفَ *كِتَابٍ=num:1000+library
+S حَضَرَ إِحْدَى عَشْرَةَ *امْرَأَةً=num:11+wife
+X حَضَرَ خَمْسَةُ *طُلَّابٍ=Five students attended.=num:5+schoolboy :: F;فاعل مرفوع وعلامة رفعه الضمة، وهو مضاف;md
+X اِشْتَرَيْتُ ثَلَاثِينَ *كِتَابًا=I bought thirty books.=num:30+closedbook :: FT;مفعول به منصوب وعلامة نصبه الياء لأنه ملحق بجمع المذكر السالم;tmz
+K وَاحِدٌ وَاثْنَانِ|-|-|الْمِئَةُ وَالْأَلْفُ|التَّرْتِيبُ|الْمُخَالَفَةُ|الْمُطَابَقَةُ
+A Plural and genitive: ثلاثةُ رجالٍ.
+A Singular and accusative: عشرونَ رجلًا.
+A It takes the opposite gender: ثلاثةُ رجالٍ but ثلاثُ نساءٍ.
+== 31
+W طَالِبَةٌ=student (f)=schoolgirl=f
+W ذِكْرَى=memory=remember=f
+W قَمَرٌ=moon=fullmoon=m
+W سَمَاءٌ=sky=sky=f
+W حَدِيقَةٌ=garden=garden=f
+W نَارٌ=fire=fire=f
+W بَحْرٌ=sea=sea=m
+W يَدٌ=hand=hand=f
+S فَاطِمَةُ *طَالِبَةٌ=schoolgirl
+S هَذِهِ ذِكْرَى *طَيِّبَةٌ=remember
+S [جَاءَتْ|جَاءَ|جَاءُوا] هِنْدُ=womancome
+S طَلَعَتِ *الشَّمْسُ=sunrise
+S جَاءَ [الْمُعَلِّمَانِ|الْمُعَلِّمَيْنِ|الْمُعَلِّمِينَ]=twoteachers
+S رَأَيْتُ [الْمُعَلِّمَيْنِ|الْمُعَلِّمَانِ|الْمُعَلِّمُونَ]=see+twoteachers
+S مَرَرْتُ [بِالطَّالِبَتَيْنِ|بِالطَّالِبَتَانِ|بِالطَّالِبَةُ]=schoolgirl*2
+X جَاءَتْ [فَاطِمَةُ|فَاطِمَةَ|فَاطِمَةٍ]=Fatimah came.=girl :: Fta;فاعل مرفوع بالضمة، ممنوع من الصرف للعلمية والتأنيث
+X مَرَرْتُ [بِالْمُعَلِّمَيْنِ|بِالْمُعَلِّمَانِ|بِالْمُعَلِّمُونَ]=I passed by the two teachers.=passby+twoteachers :: FT;بِـ~bi&الْمُعَلِّمَيْنِ~اسم مجرور وعلامة جره الياء لأنه مثنى
+K عَلَامَاتُ التَّأْنِيثِ|التَّأْنِيثُ الْحَقِيقِيُّ|التَّأْنِيثُ الْمَجَازِيُّ|تَاءُ التَّأْنِيثِ|الْمُثَنَّى|إِعْرَابُهُ|النُّونُ
+A The ta marbuta (ة), the alif maqsura (ى) and the alif mamduda (اء).
+A A true feminine has a male opposite (امرأة). A figurative feminine is feminine only by usage (الشمس).
+A With the alif in the nominative (المعلمانِ), and with the ya in the accusative and genitive (المعلمَيْنِ).
+== 32
+W مُعَلِّمَاتٌ=teachers (f)=fteacher
+W مُهَنْدِسٌ=engineer=mengineer
+W مُهَنْدِسُونَ=engineers=mengineer*3
+W مَلَابِسُ=clothes=dress
+W بُيُوتٌ=houses=village
+W أَشْجَارٌ=trees=forest
+W أَزْهَارٌ=flowers=lovely
+W سُحُبٌ=clouds=clouds
+S يَصُومُ [الْمُؤْمِنُونَ|الْمُؤْمِنِينَ|الْمُؤْمِنَيْنِ]=men+ramadan
+S رَأَيْتُ [الْمُعَلِّمِينَ|الْمُعَلِّمُونَ|الْمُعَلِّمُ]=see+twoteachers
+S جَاءَتِ [الْمُسْلِمَاتُ|الْمُسْلِمَاتِ|الْمُسْلِمَاتَ]=women
+S مَرَرْتُ [بِالْمُعَلِّمَاتِ|بِالْمُعَلِّمَاتَ|بِالْمُعَلِّمَاتُ]=fteacher*2
+S جَاءَ *الرِّجَالُ=man*3
+S قَرَأْتُ *الْكُتُبَ=read+shelf
+S [هَؤُلَاءِ|هَذَا|هَذِهِ] طُلَّابٌ=near:runstudents
+X جَاءَ [الْمُهَنْدِسُونَ|الْمُهَنْدِسِينَ|الْمُهَنْدِسَيْنِ]=The engineers came.=mengineer*2 :: F;faw
+X رَأَيْتُ [الْمُعَلِّمَاتِ|الْمُعَلِّمَاتَ|الْمُعَلِّمَاتُ]=I saw the women teachers.=see+fteacher :: FT;مفعول به منصوب وعلامة نصبه الكسرة نيابة عن الفتحة لأنه جمع مؤنث سالم
+K الْجَمْعُ|السَّالِمُ|الْمُكَسَّرُ|جَمْعُ الْمُذَكَّرِ السَّالِمُ|جَمْعُ الْمُؤَنَّثِ السَّالِمُ|جَمْعُ التَّكْسِيرِ|أَوْزَانٌ
+A A noun for three or more. It is sound when the singular stays unchanged (مسلمون), and broken when the singular changes (رجال).
+A By adding waw and nun in the nominative (مسلمونَ), and ya and nun in the accusative and genitive (مسلمينَ).
+A The damma in the nominative, and the kasra in both the accusative and the genitive.
+== 33
+W كَاتِبٌ=writer, writing=writeman
+W قَارِئٌ=reader, reading=readman
+W مَكْتُوبٌ=written=letter
+W نَاصِرٌ=helper, helping=help
+W كِتَابَةٌ=writing=gwrite
+W مَقْرُوءٌ=read (by someone)=story
+W لَاعِبٌ=player=player
+W سَائِقٌ=driver=busdriver
+S أَعْجَبَنِي *قِيَامُ زَيْدٍ=riseup
+S أَعْجَبَنِي ضَرْبُ زَيْدٍ *عَمْرًا=enemy
+S هَذَا *كَاتِبٌ الدَّرْسَ=writeman@now
+S هَذَا كَاتِبُ *الدَّرْسِ أَمْسِ=writeman@past
+S جَاءَ رَجُلٌ نَاصِرٌ [أَبَاهُ|أَبُوهُ|أَبِيهِ]=man+grandfather
+S الْكِتَابُ *مَقْرُوءٌ=story
+S هَذَا رَجُلٌ مَضْرُوبٌ [غُلَامُهُ|غُلَامَهُ|غُلَامِهِ]=man+pain
+X أَعْجَبَنِي كِتَابَةُ *الدَّرْسِ=The writing of the lesson pleased me.=gwrite :: أَعْجَبَ~F&نِي~النون للوقاية، والياء ضمير متصل في محل نصب مفعول به;فاعل مرفوع وعلامة رفعه الضمة، وهو مضاف;md
+X هَذَا قَارِئٌ *الْكِتَابَ=This one is reading the book.=readman :: ism;kh;مفعول به لاسم الفاعل منصوب وعلامة نصبه الفتحة
+K الْمَصْدَرُ|عَمَلُهُ|التَّرْتِيبُ|اسْمُ الْفَاعِلِ|عَمَلُهُ|الْمَاضِي|اسْمُ الْمَفْعُولِ|عَمَلُهُ
+A The masdar names the action only (كتابة). It governs like its verb: it takes a subject, and an object if the verb is transitive.
+A When it means the present or the future: هذا كاتبٌ الدرسَ.
+A A noun for the one on whom the action falls, taken from the passive verb: مكتوبٌ.
+== 34
+W وَجْهٌ=face=cheeks
+W حَسَنٌ=good, beautiful=smart
+W أَفْضَلُ=better, best=medal
+W خُلُقٌ=character=kind
+W فُضْلَى=best (f)=gwin
+W أَكْبَرُ=bigger=elephant>rabbit
+W أَصْغَرُ=smaller=rabbit<elephant
+W سَهْلٌ=easy=easy
+S زَيْدٌ *حَسَنٌ وَجْهُهُ=smart
+S هَذَا رَجُلٌ حَسَنٌ [وَجْهُهُ|وَجْهَهُ|وَجْهِهِ]=near:smart
+S زَيْدٌ أَفْضَلُ *النَّاسِ=man+medal
+S فَاطِمَةُ [فُضْلَى|أَفْضَلُ|أَفْضَلَا] النِّسَاءِ=gwin
+S مُحَمَّدٌ [أَكْرَمُ|أَكْرَمَ|أَكْرَمٌ] مِنْ عَمْرٍو=generous
+S هَذَا أَحْسَنُ الطُّلَّابِ *خُلُقًا=kind
+S الزَّيْدَانِ [أَفْضَلَا|أَفْضَلَيْ|فُضْلَى] النَّاسِ=twomen+medal
+X عَلِيٌّ أَفْضَلُ *الطُّلَّابِ=Ali is the best of the students.=winner :: mb;خبر مرفوع وعلامة رفعه الضمة، وهو مضاف;md
+X هَذِهِ الْمَرْأَةُ *حَسَنَةٌ أَخْلَاقُهَا=This woman's manners are good.=politegirl :: ism;بدل من اسم الإشارة مرفوع وعلامة رفعه الضمة;kh;أَخْلَاقُ~فاعل للصفة المشبهة مرفوع وعلامة رفعه الضمة، وهو مضاف&هَا~ka
+K الصِّفَةُ الْمُشَبَّهَةُ|عَمَلُهَا|اسْمُ التَّفْضِيلِ|وَزْنُهُ|الِاسْتِعْمَالُ|الْمُضَافُ|الْمُؤَنَّثُ|الْمُثَنَّى
+A A noun from an intransitive verb for someone with a lasting quality: حسنٌ.
+A A noun that shows that two things share a quality and one has more of it. Its pattern is أفعل: أفضلُ.
+A On the pattern فُعلى: فُضلى.
