@@ -220,7 +220,7 @@ S مَا [زَيْدٌ|زَيْدًا|زَيْدٍ] قَائِمًا=!standing
 S لَا [رَجُلَ|رَجُلًا|رَجُلٍ] فِي الدَّارِ=!maninhouse
 X كَانَ الْجَوُّ *جَمِيلًا=The weather was beautiful.=garden+sun :: kana;اسم كان مرفوع وعلامة رفعه الضمة;خبر كان منصوب وعلامة نصبه الفتحة
 X إِنَّ الْعِلْمَ *نُورٌ=Indeed knowledge is light.=bookglow :: inna;اسم إنَّ منصوب وعلامة نصبه الفتحة;خبر إنَّ مرفوع وعلامة رفعه الضمة
-K كَانَ وَأَخَوَاتُهَا|اسْمُ كَانَ|أَخَوَاتُهَا|إِنَّ وَأَخَوَاتُهَا|خَبَرُ إِنَّ|أَخَوَاتُهَا|مَا وَلَا|لَا النَّافِيَةُ لِلْجِنْسِ
+K كَانَ وَأَخَوَاتُهَا|اِسْمُ كَانَ|أَخَوَاتُهَا|إِنَّ وَأَخَوَاتُهَا|خَبَرُ إِنَّ|أَخَوَاتُهَا|مَا وَلَا|لَا النَّافِيَةُ لِلْجِنْسِ
 A أصبحَ، أمسى، ظلَّ، صارَ، ليسَ، ما زالَ and others.
 A It makes the subject accusative as its noun, and leaves the predicate nominative as its khabar.
 A لا denies the whole class, and its noun is built on the fatha (لا رجلَ). ما works like ليسَ: its noun is nominative and its khabar accusative.
@@ -376,9 +376,10 @@ S إِنَّ *الصَّبْرَ جَمِيلٌ=wait
 S لَيْتَ *الشَّبَابَ عَائِدٌ=grandfather+youth
 S لَا [طَالِبَ|طَالِبًا|طَالِبٍ] فِي الْفَصْلِ=classroom
 S مَا هَذَا [بَشَرًا|بَشَرٍ|بَشَرِ]=!man
+Q 12:31
 X أَمْسَى الْجَوُّ *بَارِدًا=The weather became cold in the evening.=sunset+cold :: فعل ماضٍ ناقص مبني على الفتح المقدر;اسم أمسى مرفوع وعلامة رفعه الضمة;خبر أمسى منصوب وعلامة نصبه الفتحة
 X إِنَّ *الْكِتَابَ مُفِيدٌ=Indeed the book is useful.=closedbook+better :: inna;اسم إنَّ منصوب وعلامة نصبه الفتحة;خبر إنَّ مرفوع وعلامة رفعه الضمة
-K خَبَرُ كَانَ|اسْمُ إِنَّ|لَا النَّافِيَةُ|مَا وَلَا|بَنُو تَمِيمٍ
+K خَبَرُ كَانَ|اِسْمُ إِنَّ|لَا النَّافِيَةُ|مَا وَلَا|بَنُو تَمِيمٍ
 A The accusative: كانَ الطالبُ مجتهدًا.
 A The accusative: إنَّ الصبرَ جميلٌ.
 A It is built on the fatha, in the position of nasb: لا طالبَ في الفصلِ.

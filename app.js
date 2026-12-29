@@ -76,7 +76,8 @@ const urx = (t, tag = 'span', c = '') => `<${tag} class="ur ${c}" lang="ar" dir=
 const PUN = { '؟': '?', '،': ',' };
 const roman = t => { const s = plain(t).replace(TOK, w => D.lex[w]?.[0] ?? w).replace(/[؟،]/g, c => PUN[c]); return s; };
 const ro = (x, c = '') => `<span class="ro ${c}" lang="ar-Latn">${esc(x.t === 's' ? roman(x.u) : toks(x.u).map(w => D.lex[w]?.[0] ?? '').join(' '))}</span>`;
-const en = (x, c = '') => `<span class="en ${c}">${esc(x.e)}</span>`;
+const vs = x => x.vs ? ` <span class="vs">Qur’an ${x.vs}</span>` : ''; // the sentence is an extract from the Qur'an
+const en = (x, c = '') => `<span class="en ${c}">${esc(x.e)}</span>${vs(x)}`;
 const tip = t => esc(t).replace(/&quot;(.+?)&quot;/g, '“$1”').replace(/ - /g, ' – ').replace(/\*\*(.+?)\*\*/g, (_, x) => `<b class="hl">${x}</b>`).replace(/[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF](?:[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF\s،←…]*[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF])?/g, m => `<span class="ur" lang="ar" dir="rtl">${words(m)}</span>`);
 
 /* ---------- pictures and recordings ---------- */
@@ -146,18 +147,16 @@ function openDlg(title, html) {
   if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0;
 }
 function show(html, title) { closePop(); main.innerHTML = html; document.title = title ? `${title} | Classical Arabic in Pictures` : 'Classical Arabic in Pictures'; }
-// the recording of a tapped word; a lesson can have its own voice
-const wordA = w => by[(/^#(?:go|lesson|cards)-(\w+)/.exec(location.hash) || [])[1]]?.v?.[w] || D.lex[w]?.[2];
 const closePop = () => { pop.hidden = true; $$('.w.on').forEach(e => e.classList.remove('on')); };
 function openPop(el) {
-  const w = el.textContent, l = D.lex[w], a = wordA(w); if (!l) return;
+  const w = el.textContent, l = D.lex[w]; if (!l) return;
   closePop(); el.classList.add('on');
-  pop.innerHTML = `<div class="r1">${urx(w, 'p')}${a ? `<button class="say lo" data-say="${a}" aria-label="Listen">${ic('say')}</button>` : ''}</div><p class="g">${esc(l[1])}</p><p class="ro keep">${esc(l[0])}</p>`;
+  pop.innerHTML = `<div class="r1">${urx(w, 'p')}${l[2] ? `<button class="say lo" data-say="${l[2]}" aria-label="Listen">${ic('say')}</button>` : ''}</div><p class="g">${esc(l[1])}</p><p class="ro keep">${esc(l[0])}</p>`;
   pop.hidden = false;
   const r = el.getBoundingClientRect(), h = pop.offsetHeight, wd = pop.offsetWidth;
   pop.style.left = Math.max(10, Math.min(innerWidth - wd - 10, r.left + r.width / 2 - wd / 2)) + 'px';
   pop.style.top = (r.bottom + h + 10 < innerHeight ? r.bottom + 6 : Math.max(8, r.top - h - 6)) + 'px';
-  if (a) snd.play(a, $('.say', pop));
+  if (l[2]) snd.play(l[2], $('.say', pop));
 }
 
 /* ---------- words to come back to ---------- */
@@ -348,7 +347,7 @@ const build = x => async () => {
   await new Promise(done => {
     stage.onclick = async e => {
       const a = e.target.closest('[data-in]'), z = e.target.closest('[data-out]');
-      if (a) { const b = bank[a.dataset.in]; line.push(b); if (wordA(b.w)) snd.play(wordA(b.w)); } else if (z) line.splice(+z.dataset.out, 1); else return;
+      if (a) { const b = bank[a.dataset.in]; line.push(b); if (D.lex[b.w]?.[2]) snd.play(D.lex[b.w][2]); } else if (z) line.splice(+z.dataset.out, 1); else return;
       draw(); if (line.length < t.length) return;
       if (good.includes(line.map(b => b.w).join(' '))) { stage.onclick = null; $$('.line .tw', stage).forEach(b => b.classList.add('opt', 'good')); return done(); }
       if (first) first = false; const keep = []; for (let i = 0; i < line.length && line[i].w === t[i]; i++) keep.push(line[i]);
@@ -576,7 +575,7 @@ function home() {
   <div class="toc">${D.stages.map((st, i) => `<section class="stg"><header><h2>Part ${i + 1}: ${esc(st.en)}</h2>${urx(st.ur)}</header><ul>${U.filter(x => x.st === i).map(x => row(x, begun && x === u)).join('')}</ul></section>`).join('')}</div>
   <section class="sec"><h2>What the marks on the pictures mean</h2><ul class="key">
    ${[['eat@past', 'Left dot: it already happened'], ['eat@now', 'Middle dot: it is happening now'], ['eat@fut', 'Right dot: it will happen'], ['eat@habit', 'All three dots: it happens regularly'], ['closedbook@I', 'The person in full colour is the one meant. Here, the speaker: “I” or “my”'], ['!key', 'A cross: not, or no'], ['?house', 'A question about it'], ['near:chair', 'Hand close: this'], ['far:chair', 'Hand far away: that']].map(([p, t]) => `<li>${Pics.draw(p)}<span>${t}</span></li>`).join('')}</ul></section>
-  <section class="sec"><h2>About this course</h2><p class="note">The 56 lessons, their rules, example sentences and i‘rab come from the Hidayat al-Nahw (الهداية في النحو) lesson slides. The word lists, pictures, tests and answers to the questions were added for this app.</p><p class="note">Those additions were written with AI and the voice is computer-made. It reads every ending in full, even at a stop, so that you can hear the i‘rab. If something sounds or reads wrong, trust your teacher.</p><p class="note">The website counts its visitors without cookies or personal details.</p></section>
+  <section class="sec"><h2>About this course</h2><p class="note">The 56 lessons, their rules, example sentences and i‘rab come from the Hidayat al-Nahw (الهداية في النحو) lesson slides. The word lists, pictures, tests and answers to the questions were added for this app.</p><p class="note">Those additions were written with AI and the voice is computer-made. It reads every ending in full, even at a stop, so that you can hear the i‘rab. If something sounds or reads wrong, trust your teacher.</p><p class="note">Nine example sentences are from the Qur’an. They show their reference, and Shaykh Mahmoud Khalil al-Husary recites them.</p><p class="note">The website counts its visitors without cookies or personal details.</p></section>
   <p class="visits" id="visits" hidden></p>`);
   drawOff(); drawVisits();
 }
@@ -624,7 +623,7 @@ function drawCard() {
   }
   const { k, x } = c, say = x.a ? sayB(x, 'lo') : '', P2 = k === 'k' ? '' : `<div class="fp ${k === 'i' ? 'sm' : ''}">${pic(x, k === 'w' && FC.first === 'ur' ? 'Picture' : x.e)}</div>`, tag = `<span class="ft k-${k}">${{ w: 'Word', s: 'Sentence', g: 'Ending', i: 'I‘rab', k: 'Rule' }[k]}</span>`;
   const front = k === 'k' ? (FC.first === 'ur' ? `${urx(x.u, 'p')}<p class="fh">${tip(x.g)}</p><p class="fh">What does this mean?</p>` : `<p class="fe">${tip(x.d)}</p><p class="fh">Which rule or term is this?</p>`) : k === 'i' ? `${P2}${urx(x.u, 'p')}<p class="fe">${esc(x.e)}</p><p class="fh">Give the i‘rab of every word.</p>` : k === 'g' ? `${P2}${blank(x)}<p class="fe">${esc(x.e)}</p><p class="fh">Which word is missing?</p>` : FC.first === 'ur' ? `${P2}${urx(x.u, 'p')}<p class="fh">What does it mean?</p>` : `${P2}<p class="fe big">${esc(x.e)}</p><p class="fh">Say it in Arabic.</p>`;
-  const rest = k === 'k' ? `${urx(x.u, 'p')}<p class="fe big">${tip(x.n)}</p><p class="fe">${tip(x.d)}</p>` : k === 'i' ? `${ur(x.u)}${irabTable(x)}` : `${ur(x.u)}<p class="ro keep">${esc(k === 'w' ? toks(x.u).map(w => D.lex[w]?.[0] ?? '').join(' ') : roman(x.u))}</p><p class="fe ${k === 'w' ? 'big' : ''}">${esc(x.e)}</p>${x.g ? `<p class="fh">${x.g === 'm' ? 'masculine' : 'feminine'}</p>` : ''}`;
+  const rest = k === 'k' ? `${urx(x.u, 'p')}<p class="fe big">${tip(x.n)}</p><p class="fe">${tip(x.d)}</p>` : k === 'i' ? `${ur(x.u)}${vs(x)}${irabTable(x)}` : `${ur(x.u)}<p class="ro keep">${esc(k === 'w' ? toks(x.u).map(w => D.lex[w]?.[0] ?? '').join(' ') : roman(x.u))}</p><p class="fe ${k === 'w' ? 'big' : ''}">${esc(x.e)}</p>${vs(x)}${x.g ? `<p class="fh">${x.g === 'm' ? 'masculine' : 'feminine'}</p>` : ''}`;
   b.innerHTML = `<div class="pbar thin" role="progressbar" aria-label="Cards done" aria-valuemin="0" aria-valuemax="${FC.n}" aria-valuenow="${FC.i}"><i style="width:${100 * FC.i / FC.n}%"></i></div><p class="cnt2">Card ${FC.i + 1} of ${FC.n}${FC.round > 1 ? `, round ${FC.round}` : ''}</p>
   <div class="flip" id="flip"><div class="face fr" data-flip role="button" tabindex="0" aria-label="Turn the card over">${tag}${front}</div><div class="face bk" aria-hidden="true">${tag}${rest}<div class="acts">${say}${k === 'g' ? `<button class="btn small" data-act="fc-rule">See the rule</button>` : ''}</div></div></div>
   <div class="acts fa" id="fa"><button class="btn main" data-flip>Turn the card over</button></div>`;

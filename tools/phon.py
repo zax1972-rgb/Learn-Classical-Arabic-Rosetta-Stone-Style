@@ -4,7 +4,6 @@ import re
 H='\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0670'
 TN={'\u064b':'a','\u064c':'u','\u064d':'i'};SV={'\u064e':'a','\u064f':'u','\u0650':'i'};SK='\u0652';SH='\u0651'
 FIX=[('هَذ','هٰذ'),('ذَلِك','ذٰلِك'),('هَؤُل','هٰؤُل'),('لَكِنْ','لٰكِنْ'),('لَكِنِ','لٰكِنِ'),('لَكِنَّ','لٰكِنَّ'),('أُولَئِ','أُلٰئِ')]
-IPA={'ء':'ʔ','ب':'b','ت':'t','ث':'θ','ج':'dʒ','ح':'ħ','خ':'χ','د':'d','ذ':'ð','ر':'r','ز':'z','س':'s','ش':'ʃ','ص':'s̪','ض':'dˤ','ط':'t̪','ظ':'ð','ع':'ʕ','غ':'ɣ','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','و':'w','ي':'j'}
 ROM={'ء':'ʾ','ب':'b','ت':'t','ث':'th','ج':'j','ح':'ḥ','خ':'kh','د':'d','ذ':'dh','ر':'r','ز':'z','س':'s','ش':'sh','ص':'ṣ','ض':'ḍ','ط':'ṭ','ظ':'ẓ','ع':'ʿ','غ':'gh','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','و':'w','ي':'y'}
 def cells(w): # letter + its marks
     return [(m[0][0],m[0][1:]) for m in re.finditer('[^'+H+'][' +H+']*',w)]
@@ -41,7 +40,7 @@ def sounds(w):
         if l=='ي' and (not m or m==SK) and v:
             if v[1]=='i': o[-1]=('V','i','L');i+=1;continue
             if v[1]=='a': o.append(('G','ي',0));i+=1;continue
-        assert l in IPA,(w,l,m)
+        assert l in ROM,(w,l,m)
         o.append(('C',l,0))
         if SH in m: o.append(('C',l,0))
         vow=[x for x in m if x in SV or x in TN]
@@ -74,35 +73,32 @@ def roman(w):
     if wasl and art and lit: return wasl+lit[0]+'-'+''.join(lit[1:])
     if art: return lit[0]+lit[1]+'-'+lit[2]+'-'+''.join(lit[3:])
     return r+''.join(lit)
-def stress(o): # index of the stressed vowel
-    V=[k for k,x in enumerate(o) if x[0]=='V'];n=len(V)
-    if not n: return -1
-    def heavy(j):
-        a=V[j];b=V[j+1] if j+1<n else len(o);c=b-a-1;coda=c if j==n-1 else c-1
-        return (2 if o[a][2]=='L' else 1)+coda
-    if heavy(n-1)>=3 and n>1: return V[n-1]
-    if n<=2: return V[0]
-    return V[n-2] if heavy(n-2)>=2 else V[n-3]
-WEAK={'فِي','مِنْ','مِنَ','عَنْ','عَنِ','إِلَى','عَلَى','لَا','مَا','يَا','لَمْ','لَنْ','قَدْ','هَلْ','هَلِ','أَنْ','أَنِ','إِنْ','أَوْ','أَوِ','وَ','بِ','فَ','كَ'}
-def ipa(s):
-    out='';prev=None
+# the sounds the voice knows
+SOUND=dict(zip('ءبتثجحخدذرزسشصضطظعغفقكلمنهوي',['<','b','t','^','j','H','x','d','*','r','z','s','$','S','D','T','Z','E','g','f','q','k','l','m','n','h','w','y']))
+VOWELS={'a','u','i','aa','uu','ii'}
+def spoken(s):
+    """-> the sounds of a sentence, word by word, joined as in connected speech"""
+    out=[];prev=None
     for t in re.findall(r'[.؟،!:]|'+TOK,s):
-        if t in '.؟،!:': out+={'؟':'?','،':',',':':','}.get(t,t);prev=None;continue
-        wasl,o=sounds(t);o=list(o)
+        if t in '.؟،!:':
+            if out: out[-1].append({'؟':'?','،':',',':':','}.get(t,t))
+            prev=None;continue
+        wasl,o=sounds(t);w=[];k=0
         if wasl:
-            if prev is None: o=[('C','ء',0),('V',wasl,'S')]+o
-            elif prev=='C': out+='i' # two vowelless letters meet
-            elif prev=='L': out=out[:-1] # a long vowel is shortened
-        st=stress(o) if t not in WEAK else -1;r=''
-        for k,(k0,x,n) in enumerate(o):
-            if k0=='V':
-                em=k and o[k-1][0]=='C' and o[k-1][1] in 'صضطظ';r+=('ˈ' if k==st else '')+x+('.' if em and x!='i' else '')+('ː' if n=='L' else '')
-            elif k0=='G': r+={'و':'u','ي':'i'}[x]
-            else: r+=IPA[x]
-        r=re.sub(r'(t̪|s̪|[btdqk])\1',r'\1ː',r);r=re.sub('dʒdʒ','dʒː',r)
-        out+=(' ' if out and out[-1]!=' ' else '')+r
-        prev='C' if o[-1][0]!='V' else o[-1][2]
-    return out if out[-1] in '.?!' else out+'.'
+            if prev is None: w=['<',wasl]
+            elif prev=='C': out[-1].append('i')         # two vowelless letters meet
+            elif prev=='L': out[-1][-1]=out[-1][-1][0]  # a long vowel is shortened
+        while k<len(o):
+            kind,x,n=o[k]
+            if kind=='V': w.append(x*2 if n=='L' else x)
+            else:
+                w.append(SOUND[x])
+                if kind=='C' and k+1<len(o) and o[k+1][:2]==('C',x): w.append('_dbl_');k+=1
+            k+=1
+        out.append(w);prev='C' if o[-1][0]!='V' else o[-1][2]
+    r=[]
+    for i,w in enumerate(out): r+=(['_+_'] if i else [])+w
+    return r
 if __name__=='__main__':
     for t in ['كَتَبَ الطَّالِبُ الدَّرْسَ.','فِي الْبَيْتِ رَجُلٌ.','اللَّهُ رَبُّنَا.','هَذَا كَاتِبٌ الدَّرْسَ.','جَاءَ زَيْدٌ وَعَمْرٌو.','يَا أَيُّهَا النَّاسُ!','اِجْلِسْ حَيْثُ جَلَسَ زَيْدٌ.','وَاللَّهِ لَتَنْصُرَنَّ الْحَقَّ!','مَرَرْتُ بِامْرَأَةٍ كَرِيمَةٍ.','كَتَبُوا الدَّرْسَ.','لِلَّهِ الْأَمْرُ مِنْ قَبْلُ.','فَتًى','الْجُمْلَةُ الِاسْمِيَّةُ','قِيَامُ','بِكَمْ دِرْهَمٍ اِشْتَرَيْتَ الْكِتَابَ؟','أُولَئِكَ الْمُؤْمِنُونَ.','وَالِدَانِ','نَوْمٌ']:
-        print(t,ipa(t),' '.join(map(roman,toks(t))),bad)
+        print(t,' '.join(spoken(t)),' '.join(map(roman,toks(t))),bad)

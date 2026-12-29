@@ -23,7 +23,7 @@ A It loses its tanween and أل, and takes the case that its place in the senten
 A Belonging (لِ), material (مِن, as in خاتمُ فضةٍ), and time or place (في).
 == 19
 W عَالِمٌ=scholar, learned=scholar
-W امْرَأَةٌ=woman=wife
+W اِمْرَأَةٌ=woman=wife
 W عَالِمَةٌ=learned woman=fteacher
 W كَرِيمَةٌ=generous (f)=grandmother
 W طَوِيلٌ=tall=tall
@@ -69,7 +69,7 @@ A When you join a noun to a genitive pronoun: مررتُ بكَ وبزيدٍ.
 W كُلٌّ=all, every=fruits
 W نِصْفٌ=half=orange
 W خُبْزٌ=bread=bread
-W امْرَأَتَانِ=two women=twowomen
+W اِمْرَأَتَانِ=two women=twowomen
 W اِشْتَرَى=he bought=buy
 W مَلِكٌ=king=king
 W قَصْرٌ=palace=palace
@@ -126,6 +126,7 @@ S [كَتَبُوا|كَتَبْتُ|كَتَبَتْ] الدَّرْسَ=exbook
 S [أَكْرَمْتُكَ|أَكْرَمْتُهُ|أَكْرَمْتَنِي]=welcome@you
 S [كِتَابُهُ|كِتَابَهُ|كِتَابِهِ] جَدِيدٌ=newbook@he
 S [إِيَّاكَ|أَنْتَ|هُوَ] نَعْبُدُ=jamaah
+Q 1:5
 X أَنْتَ *مُعَلِّمٌ=You are a teacher.=mteacher@you :: ضمير منفصل مبني على الفتح في محل رفع مبتدأ;kh
 X [سَمِعْتُهُ|سَمِعْتُكَ|سَمِعْتَنِي]=I heard him.=listen@I :: سَمِعْ~فعل ماضٍ مبني على السكون لاتصاله بتاء الفاعل&تُ~ضمير متصل مبني على الضم في محل رفع فاعل&هُ~ضمير متصل مبني على الضم في محل نصب مفعول به
 K الْمَبْنِيُّ|أَسْبَابُ الْبِنَاءِ|الْحَرَكَاتُ|الضَّمِيرُ|الْمُتَّصِلُ|الْمُنْفَصِلُ|الْمُسْتَتِرُ|ضَمِيرُ الْفَصْلِ
@@ -150,7 +151,7 @@ S جَاءَتِ [الَّتِي|الَّذِي|الَّذِينَ] نَجَحَ
 S رَأَيْتُ [الَّذِينَ|الَّذِي|الَّتِي] حَضَرُوا=see+lesson
 X [هَذَا|هَذِهِ|هَاتَانِ] بَيْتٌ=This is a house.=near:house :: ism;kh
 X جَاءَ [الَّذِي|الَّتِي|الَّذِينَ] كَتَبَ الدَّرْسَ=The one who wrote the lesson came.=write+schoolboy :: F;اسم موصول مبني على السكون في محل رفع فاعل;فعل ماضٍ مبني على الفتح، والفاعل ضمير مستتر، والجملة صلة الموصول;mf
-K اسْمُ الْإِشَارَةِ|صِيَغُهُ|الْمَسَافَةُ|الِاسْمُ الْمَوْصُولُ|الَّذِي وَالَّتِي|الَّذِينَ|الصِّلَةُ|مَا وَمَنْ
+K اِسْمُ الْإِشَارَةِ|صِيَغُهُ|الْمَسَافَةُ|الِاسْمُ الْمَوْصُولُ|الَّذِي وَالَّتِي|الَّذِينَ|الصِّلَةُ|مَا وَمَنْ
 A هذا، هذه، هذانِ، هاتانِ، هؤلاءِ.
 A A noun like الذي that is not complete alone. The sila after it completes its meaning.
 A An informative sentence with a pronoun that goes back to the relative noun.
@@ -162,7 +163,7 @@ W حَذَارِ=beware!=danger
 W بَعِيدٌ=far=pos:far
 W خَمْسَةَ عَشَرَ=fifteen=num:15
 W ثَلَاثَةَ عَشَرَ=thirteen=num:13
-W اثْنَا عَشَرَ=twelve=num:12
+W اِثْنَا عَشَرَ=twelve=num:12
 S [صَهْ|حَذَارِ|غَاقِ] يَا زَيْدُ=quiet
 S هَيْهَاتَ *الْوُصُولُ=pos:far+road
 S حَذَارِ مِنَ *الْأَسَدِ=lion+danger
@@ -172,7 +173,7 @@ S رَأَيْتُ ثَلَاثَةَ عَشَرَ *طَالِبًا=num:13+scho
 S جَاءَ [اثْنَا عَشَرَ|اثْنَيْ عَشَرَ|اثْنَتَا عَشْرَةَ] رَجُلًا=num:12+man
 X هَيْهَاتَ *الْعَقِيقُ=How far away al-Aqiq is!=far:mountain :: اسم فعل ماضٍ بمعنى بَعُدَ مبني على الفتح;fa
 X حَضَرَ أَحَدَ عَشَرَ *طَالِبًا=Eleven students attended.=num:11+schoolboy :: F;أَحَدَ عَشَرَ~اسم مبني على فتح الجزأين في محل رفع فاعل;tmz
-K اسْمُ الْفِعْلِ|مِثَالُهُ|اسْمُ الصَّوْتِ|مِثَالُهُ|الْمُرَكَّبُ|أَحَدَ عَشَرَ|اثْنَا عَشَرَ
+K اِسْمُ الْفِعْلِ|مِثَالُهُ|اِسْمُ الصَّوْتِ|مِثَالُهُ|الْمُرَكَّبُ|أَحَدَ عَشَرَ|اِثْنَا عَشَرَ
 A A noun that has the meaning of a verb: صَهْ (be silent) and هيهاتَ (how far).
 A A noun that copies a sound, such as غاقِ for the crow.
 A Both parts are built on the fatha (خمسةَ عشرَ). Only the first part of twelve changes, like the dual (اثنا عشرَ، اثنيْ عشرَ).
@@ -190,7 +191,7 @@ S كَمْ *رَجُلًا لَقِيتَ=q:howmuch+man
 S كَمْ [رَجُلٍ|رَجُلًا|رَجُلٌ] لَقِيتَ=crowded
 S كَمْ *يَوْمًا صُمْتَ=q:howmuch+iftar
 S كَمْ [مَالٍ|مَالًا|مَالٌ] أَنْفَقْتُ=coins
-S بِكَمْ [دِرْهَمٍ|دِرْهَمٌ|الدِّرْهَمُ] اِشْتَرَيْتَ الْكِتَابَ=coins+closedbook
+S بِكَمْ [دِرْهَمٍ|دِرْهَمٌ|الدِّرْهَمُ] اشْتَرَيْتَ الْكِتَابَ=coins+closedbook
 S كَمْ *مَرَّةً زُرْتَ الْمَسْجِدَ=q:howmuch+masjid
 X كَمْ *طَالِبًا فِي الْفَصْلِ=How many students are in the classroom?=q:howmuch+classroom :: كم الاستفهامية اسم مبني على السكون في محل رفع مبتدأ;tmz;H;اسم مجرور بفي، والجار والمجرور متعلقان بمحذوف خبر
 X كَمْ [كِتَابٍ|كِتَابًا|كِتَابٌ] قَرَأْتُ=How many a book I have read!=library :: كم الخبرية اسم مبني على السكون في محل نصب مفعول به;تمييز كم الخبرية مجرور وعلامة جره الكسرة;FT
@@ -208,6 +209,7 @@ W بَعْدُ=afterwards=then
 W وَقَفَ=he stood, stopped=stop
 W حَيْثُ=where (the place that)=arrow
 S لِلَّهِ الْأَمْرُ مِنْ [قَبْلُ|قَبْلَ|قَبْلِ] وَمِنْ بَعْدُ=allah
+Q 30:4
 S جِئْتُ [بَعْدُ|بَعْدَ|بَعْدِ]=mancome@past
 S اِجْلِسْ [حَيْثُ|حَيْثِ|قَطُّ] جَلَسَ زَيْدٌ=guestsit+sitting
 S قِفْ [حَيْثُ|قَبْلُ|إِذْ] شِئْتَ=standing
@@ -271,7 +273,7 @@ W ثَلَاثُونَ=thirty=num:30
 W مِئَةٌ=a hundred=num:100
 W أَلْفٌ=a thousand=num:1000
 W وَاحِدٌ=one=num:1
-W اثْنَانِ=two=num:2
+W اِثْنَانِ=two=num:2
 W كُتُبٌ=books=shelf
 W طُلَّابٌ=students=lesson
 S جَاءَ ثَلَاثَةُ *رِجَالٍ=man*3
@@ -349,7 +351,7 @@ S الْكِتَابُ *مَقْرُوءٌ=story
 S هَذَا رَجُلٌ مَضْرُوبٌ [غُلَامُهُ|غُلَامَهُ|غُلَامِهِ]=man+pain
 X أَعْجَبَنِي كِتَابَةُ *الدَّرْسِ=The writing of the lesson pleased me.=gwrite :: أَعْجَبَ~F&نِي~النون للوقاية، والياء ضمير متصل في محل نصب مفعول به;فاعل مرفوع وعلامة رفعه الضمة، وهو مضاف;md
 X هَذَا قَارِئٌ *الْكِتَابَ=This one is reading the book.=readman :: ism;kh;مفعول به لاسم الفاعل منصوب وعلامة نصبه الفتحة
-K الْمَصْدَرُ|عَمَلُهُ|التَّرْتِيبُ|اسْمُ الْفَاعِلِ|عَمَلُهُ|الْمَاضِي|اسْمُ الْمَفْعُولِ|عَمَلُهُ
+K الْمَصْدَرُ|عَمَلُهُ|التَّرْتِيبُ|اِسْمُ الْفَاعِلِ|عَمَلُهُ|الْمَاضِي|اِسْمُ الْمَفْعُولِ|عَمَلُهُ
 A The masdar names the action only (كتابة). It governs like its verb: it takes a subject, and an object if the verb is transitive.
 A When it means the present or the future: هذا كاتبٌ الدرسَ.
 A A noun for the one on whom the action falls, taken from the passive verb: مكتوبٌ.
@@ -371,7 +373,7 @@ S هَذَا أَحْسَنُ الطُّلَّابِ *خُلُقًا=kind
 S الزَّيْدَانِ [أَفْضَلَا|أَفْضَلَيْ|فُضْلَى] النَّاسِ=twomen+medal
 X عَلِيٌّ أَفْضَلُ *الطُّلَّابِ=Ali is the best of the students.=winner :: mb;خبر مرفوع وعلامة رفعه الضمة، وهو مضاف;md
 X هَذِهِ الْمَرْأَةُ *حَسَنَةٌ أَخْلَاقُهَا=This woman's manners are good.=politegirl :: ism;بدل من اسم الإشارة مرفوع وعلامة رفعه الضمة;kh;أَخْلَاقُ~فاعل للصفة المشبهة مرفوع وعلامة رفعه الضمة، وهو مضاف&هَا~ka
-K الصِّفَةُ الْمُشَبَّهَةُ|عَمَلُهَا|اسْمُ التَّفْضِيلِ|وَزْنُهُ|الِاسْتِعْمَالُ|الْمُضَافُ|الْمُؤَنَّثُ|الْمُثَنَّى
+K الصِّفَةُ الْمُشَبَّهَةُ|عَمَلُهَا|اِسْمُ التَّفْضِيلِ|وَزْنُهُ|الِاسْتِعْمَالُ|الْمُضَافُ|الْمُؤَنَّثُ|الْمُثَنَّى
 A A noun from an intransitive verb for someone with a lasting quality: حسنٌ.
 A A noun that shows that two things share a quality and one has more of it. Its pattern is أفعل: أفضلُ.
 A On the pattern فُعلى: فُضلى.

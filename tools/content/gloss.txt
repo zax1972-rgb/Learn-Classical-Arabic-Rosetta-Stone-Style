@@ -1,4 +1,4 @@
-زيد Zayd (a name)
+زيد Zaid (a name)
 محمد Muhammad (a name)
 خالد Khalid (a name)
 سعيد Sa'eed (a name)
@@ -18,7 +18,7 @@
 عَلِيٌّ Ali (a name)
 عَلِيُّ Ali (a name)
 عَلِيًّا Ali (a name)
-الزيدان the two Zayds
+الزيدان the two Zaids
 جاء he came
 جاءت she came
 جئت I came
@@ -33,7 +33,7 @@
 ربنا our Lord
 لن will not
 لم did not
-ما not
+ما not; what, whatever; how ...! (in surprise)
 لا no, not
 غير other than, except
 إلا except
@@ -130,7 +130,7 @@
 عندك you have, with you
 أعندك do you have?
 اشتريت I bought
-اِشْتَرَيْتَ you bought
+اشْتَرَيْتَ you bought
 رطلا a pound (weight)
 طاب he was good, got well
 ذراعا an arm's length
@@ -246,7 +246,7 @@
 يجتهد he works hard
 ينجح he succeeds
 فينجح then he succeeds
-مَنْ whoever
+مَنْ who, whoever
 مِنَ from
 مِنْ from, of, than
 ومن and from
@@ -296,12 +296,12 @@
 كالأسد like the lion
 للتأديب for discipline
 بألف for a thousand
-لزيد for Zayd, belongs to Zayd
+لزيد for Zaid, belongs to Zaid
 أنك that you
 كَأَنَّ as if
 كَأَنْ as if
 إِنَّ indeed, truly
-إِنْ if
+إِنْ if; also a light form of “indeed”
 لَكِنَّ but
 لكن but
 ساطعة bright (f)
@@ -311,8 +311,8 @@
 لقائم is indeed standing
 لمجتهد is indeed hardworking
 لمجتهدا indeed hardworking
-أزيد is Zayd ...?
-أَزَيْدُ O Zayd (near)
+أزيد is Zaid ...?
+أَزَيْدُ O Zaid (near)
 أقادم are you arriving?
 أمحمد is Muhammad ...?
 أَمْ or (in a question)
@@ -394,7 +394,7 @@
 وحميد and Hamid
 وخالد and Khalid
 فالمعلمون then the teachers
-بزيد by Zayd
+بزيد by Zaid
 بأحمد by Ahmad
 بالأحمد by the Ahmad
 مِئَةُ a hundred

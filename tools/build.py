@@ -9,13 +9,12 @@ p = lambda *a: os.path.join(ROOT, *a)
 rd = lambda f, m='r': open(f, m, **({} if 'b' in m else {'encoding': 'utf-8'})).read()
 sha = lambda b, n=8: hashlib.sha1(b).hexdigest()[:n]
 voice = json.loads(rd(p('tools', 'voice-index.json')))          # Arabic text -> recording
-trial = json.loads(rd(p('tools', 'voice-trial.json'))) if os.path.exists(p('tools', 'voice-trial.json')) else {}   # lesson -> its own recordings in another voice
 clean = lambda t: re.sub('[⟦⟧]', '', t)
 assert not parse.nocard, ('run  python3 tools/cards.py  first, to make', parse.nocard)
 assert not parse.bad, ('pictures missing from pics/', parse.bad)
 units, lost = [], []
-def rec(t, u=None):
-    a = trial.get(u, {}).get(clean(t)) or voice.get(clean(t))
+def rec(t):
+    a = voice.get(clean(t))
     if not a: lost.append(clean(t))
     return a or ''
 assert not parse.errs, parse.errs
@@ -27,10 +26,9 @@ def an(t): # each different i'rab phrase is kept once: Arabic, English, what the
     return at[t]
 for u in parse.units:
     units.append({'id': u['id'], 'en': u['en'], 'ur': u['ar'], 'st': u['st'], 'q': u['q'],
-                  'k': [{'u': k['u'], 'n': k['n'], 'd': k['d'], 'g': k['g'], 'a': rec(k['u'], u['id']) if k['v'] else ''} for k in u['k']],
-                  'w': [{**w, 'a': rec(w['u'], u['id'])} for w in u['w']],
-                  **({'v': {t: a for t, a in trial[u['id']].items() if t in lexicon.LEX}} if u['id'] in trial else {}),
-                  's': [{**{k: v for k, v in s.items() if k != 'i'}, 'i': [[w, an(t)] for w, t in s['i']], 'a': rec(s['u'], u['id'])} for s in u['s']]})
+                  'k': [{'u': k['u'], 'n': k['n'], 'd': k['d'], 'g': k['g'], 'a': rec(k['u']) if k['v'] else ''} for k in u['k']],
+                  'w': [{**w, 'a': rec(w['u'])} for w in u['w']],
+                  's': [{**{k: v for k, v in s.items() if k != 'i'}, 'i': [[w, an(t)] for w, t in s['i']], 'a': rec(s['u'])} for s in u['s']]})
 lex = {t: [r, g, voice.get(t, '')] for t, (r, g) in lexicon.LEX.items()}
 stages = [{'en': s['en'], 'ur': s['ar']} for s in parse.stages]
 if lost: print('No recording yet for:', lost)
@@ -40,9 +38,9 @@ gone = [n for n in need if not os.path.exists(p('pics', n + '.webp'))]; assert n
 for f in os.listdir(p('pics')):
     if f[:-5] not in need: os.remove(p('pics', f))
 ph = {n: sha(rd(p('pics', n + '.webp'), 'rb'), 6) for n in sorted(need)}
-used = {x['a'] for u in units for x in u['w'] + u['s'] + u['k']} | {v[2] for v in lex.values()} | {a for u in units for a in u.get('v', {}).values()}; used.discard('')
+used = {x['a'] for u in units for x in u['w'] + u['s'] + u['k']} | {v[2] for v in lex.values()}; used.discard('')
 for f in os.listdir(p('audio')):
-    if f[:-4] not in used and not (trial and f[:-4] in voice.values()): os.remove(p('audio', f))   # during a trial the usual recordings are kept
+    if f[:-4] not in used: os.remove(p('audio', f))
 files = [[f'pics/{n}.webp?{h}', os.path.getsize(p('pics', n + '.webp'))] for n, h in ph.items()] + [[f'audio/{a}.mp3', os.path.getsize(p('audio', a + '.mp3'))] for a in sorted(used)]
 total = sum(n for _, n in files)
 course = {'stages': stages, 'units': units, 'an': AN, 'lex': lex, 'ph': ph, 'bytes': total, 'single': 0}

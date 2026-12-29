@@ -1,5 +1,5 @@
 """Reads the lesson files in tools/content and checks them against the book (book.json).
-   # part | == lesson | W word=meaning=picture[=m or f] | S sentence=picture | X exercise sentence=meaning=picture :: i'rab of each word
+   # part | == lesson | W word=meaning=picture[=m or f] | S sentence=picture | Q 23:1 the sentence above is from the Qur'an | X exercise sentence=meaning=picture :: i'rab of each word
    K the book's grammar terms, with vowels | A the answers to the book's questions
    In a sentence:  *word  makes the three endings of a noun the choices;  ^word  the endings of a verb;  [right|wrong|wrong]  gives them outright."""
 import json,os,re,sys
@@ -96,6 +96,7 @@ def load():
                 if letters(re.sub('[⟦⟧]','',t))!=letters(b['a']): errs.append((u['id'],p[0],b['a']))
                 m=re.search(r'([.!?])(?: \(.*\))?$',e);t+=END.get(m[1] if m else '.','.')
                 u['s'].append({'u':t,'e':e,'p':p[1],'o':o,'i':passing(cut(t,right(int(u['id']),b['i'])))})
+            elif k=='Q': u['s'][-1]['vs']=r   # the sentence is from the Qur'an: its reference
             elif k=='X':
                 r,irab=r.split(' :: ');p=r.split('=');t,o=gap(p[0]);pl=re.sub('[⟦⟧]','',t);x=[letters(q) for q in u['b']['x']]
                 if letters(pl) not in x: errs.append((u['id'],'X',pl,u['b']['x']))
