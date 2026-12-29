@@ -82,7 +82,7 @@ S [يُفْتَحُ|يَفْتَحُ|يَفْتَحَ] الْبَابُ=open@now
 S قِيلَ *الْحَقُّ=speak+scales
 S أُكْرِمَ *الْمُجْتَهِدُ=hardworking+gift
 X [اِجْلِسْ|اِجْلِسَ|يَجْلِسُ] هُنَا=Sit here.=must+chair :: am;اسم إشارة مبني على السكون في محل نصب ظرف مكان
-X فُتِحَ *الْكِتَابُ=The book was opened.=magazine :: Fm;na
+X فُتِحَ *الْكِتَابُ=The book was opened.=bookglow :: Fm;na
 K فِعْلُ الْأَمْرِ|هَمْزَةُ الْوَصْلِ|بِنَاؤُهُ|الْمَجْهُولُ|الْمَاضِي|الْمُضَارِعُ
 A Drop the present-tense letter. If the next letter has no vowel, add a hamza: يكتبُ becomes اكتبْ.
 A On the sign of its jussive: the sukun (اكتبْ), dropping the nun (اذهبوا), or dropping the weak letter (اخشَ).
@@ -223,7 +223,7 @@ W سَاطِعٌ=bright, shining=sunlight
 W كَأَنَّ=as if=lion+cat
 W لَعَلَّ=perhaps, hopefully=perhaps
 W لَيْتَ=if only=wish
-W رَحِمَ=he had mercy=dua
+W رَحِمَ=he had mercy=mercy
 W عَادَ=he returned=return
 W لَكِنَّ=but=sun+cold
 W مَنْجَاةٌ=means of rescue=lifebuoy
@@ -244,7 +244,7 @@ A ليتَ expresses a wish and لعلَّ expresses hope.
 W جَالِسٌ=sitting=sitting
 W قَائِمٌ=standing=standing
 W عَلِمَ=he knew=remember
-W لَكِنْ=but=!boy+brother
+W لَكِنْ=but=!tea+coffee
 W إِنَّ=indeed=must
 W مُجْتَهِدَةٌ=hardworking (f)=gstudy
 W ذَكِيٌّ=clever=clever
@@ -252,7 +252,7 @@ W نَائِمٌ=sleeping=asleep
 S إِنْ زَيْدٌ [لَقَائِمٌ|لَقَائِمًا|لَقَائِمٍ]=standing
 S إِنْ كَانَ زَيْدٌ [لَمُجْتَهِدًا|لَمُجْتَهِدٌ|لَمُجْتَهِدٍ]=hardworking@past
 S عَلِمْتُ [أَنْ|لَنْ|لَمْ] زَيْدٌ قَائِمٌ=remember+standing
-S مَا جَاءَ سَعِيدٌ لَكِنْ *حَمِيدٌ=!boy+brother
+S مَا جَاءَ سَعِيدٌ لَكِنْ *حَمِيدٌ=!schoolboy+brother
 S كَأَنْ *زَيْدٌ أَسَدٌ=strong+lion
 S قَامَ أَحْمَدُ لَكِنْ *حَمِيدٌ جَالِسٌ=standing+sitting
 S إِنَّ *زَيْدًا لَقَائِمٌ=riseup
@@ -300,7 +300,7 @@ S جَاءَ زَيْدٌ [بَلْ|أَمْ|لَكِنْ] عَمْرٌو=man+hu
 S جَاءَ زَيْدٌ [لَا|أَمْ|لَكِنْ] عَمْرٌو=man+!husband
 S مَا قَامَ زَيْدٌ [لَكِنْ|أَمْ|ثُمَّ] عَمْرٌو=!standing+riseup
 S اِشْتَرَيْتُ الْكِتَابَ لَا *الْقَلَمَ=closedbook+!pen
-X أَمُحَمَّدٌ فِي الْبَيْتِ [أَمْ|بَلْ|لَكِنْ] خَالِدٌ=Is Muhammad in the house, or Khalid?=?boy+brother :: أَ~حرف استفهام مبني على الفتح&مُحَمَّدٌ~mb;H;اسم مجرور بفي، والجار والمجرور متعلقان بمحذوف خبر;حرف عطف مبني على السكون;معطوف مرفوع وعلامة رفعه الضمة
+X أَمُحَمَّدٌ فِي الْبَيْتِ [أَمْ|بَلْ|لَكِنْ] خَالِدٌ=Is Muhammad in the house, or Khalid?=?schoolboy+brother :: أَ~حرف استفهام مبني على الفتح&مُحَمَّدٌ~mb;H;اسم مجرور بفي، والجار والمجرور متعلقان بمحذوف خبر;حرف عطف مبني على السكون;معطوف مرفوع وعلامة رفعه الضمة
 X رَأَيْتُ سَعِيدًا لَا *حَمِيدًا=I saw Sa'eed, not Hamid.=schoolboy+!brother :: FT;mf;حرف عطف ونفي مبني على السكون;معطوف منصوب وعلامة نصبه الفتحة
 K أَمْ|الشُّرُوطُ|الْجَوَابُ|بَلْ|لَا|لَكِنْ
 A The hamza of questioning comes before it, what follows it is like what follows the hamza, and the questioner knows that one of the two is true.
@@ -312,7 +312,7 @@ W بَلَى=yes, he did (after "not")=answer
 W أَلَا=truly! listen!=listen
 W يَا=O (calling)=callout
 W حِزْبٌ=party, group=team
-W مُفْلِحُونَ=successful (plural)=runstudents
+W مُفْلِحُونَ=successful (plural)=medal*3
 W هَا=here! look!=pointman
 W أَقْبَلَ=he came forward=mancome
 S أَلَا إِنَّ *حِزْبَ اللَّهِ هُمُ الْمُفْلِحُونَ=jamaah

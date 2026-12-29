@@ -276,7 +276,7 @@ W يَوْمُ الْجُمُعَةِ=Friday=cal:5
 W نَهْرُ النِّيلِ=the river Nile=river
 W أَمِيرٌ=prince=princestand
 W جَيْشٌ=army=army
-W صَامَ=he fasted=ramadan
+W صَامَ=he fasted=iftar
 W جَلَسَ=he sat=sitting
 W مَكْتَبَةٌ=library=library
 S جَلَسْتُ [أَمَامَكَ|أَمَامُكَ|أَمَامِكَ]=pos:front
@@ -286,7 +286,7 @@ S جِئْتُ *طَلَبًا لِلْعِلْمِ=library
 S ضَرَبْتُ الْوَلَدَ *تَأْدِيبًا=punish
 S سِرْتُ وَ[النِّيلَ|النِّيلُ|النِّيلِ]=river+walk
 S جَاءَ *الْأَمِيرُ وَالْجَيْشَ=prince+army
-X صُمْتُ *طَاعَةً لِلَّهِ=I fasted in obedience to Allah.=ramadan+dates :: FT;مفعول لأجله منصوب وعلامة نصبه الفتحة;جار ومجرور متعلقان بطاعة
+X صُمْتُ *طَاعَةً لِلَّهِ=I fasted in obedience to Allah.=iftar+dua :: FT;مفعول لأجله منصوب وعلامة نصبه الفتحة;جار ومجرور متعلقان بطاعة
 X جَلَسْتُ [خَلْفَكَ|خَلْفُكَ|خَلْفِكَ]=I sat behind you.=pos:behind :: FT;خَلْفَ~zm&كَ~ka
 K الْمَفْعُولُ فِيهِ|ظَرْفُ الزَّمَانِ|ظَرْفُ الْمَكَانِ|الْمَفْعُولُ لَهُ|الْعِلَّةُ|النَّصْبُ|الْمَفْعُولُ مَعَهُ|وَاوُ الْمَعِيَّةِ|الْعَطْفُ
 A The noun in which the action takes place. It is an adverb of time (يومَ الجمعةِ) or of place (أمامَكَ).

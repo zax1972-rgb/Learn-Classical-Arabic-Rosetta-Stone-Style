@@ -25,7 +25,7 @@ def font(n,s):
     if (n,s) not in _f:_f[n,s]=ImageFont.truetype(P+n+'.woff2',s)
     return _f[n,s]
 def letters(t,s,cols=GOLD,f='bhaijaan',ink=9,rtl=False):
-    ft=font(f,s);d=ImageDraw.Draw(Image.new('L',(8,8)));kw=dict(direction='rtl',language='ur') if rtl else {};b=d.textbbox((0,0),t,font=ft,**kw);p=ink*3
+    ft=font(f,s);d=ImageDraw.Draw(Image.new('L',(8,8)));kw=dict(direction='rtl',language='ar') if rtl else {};b=d.textbbox((0,0),t,font=ft,**kw);p=ink*3
     m=Image.new('L',(b[2]-b[0]+2*p,b[3]-b[1]+2*p));ImageDraw.Draw(m).text((p-b[0],p-b[1]),t,font=ft,fill=255,**kw);return outlined(m,cols,ink)
 def shape(draw,size,cols,ink=9,hi=True,tex=3): # draw(d) paints white on a mask at 3 times the size
     m=Image.new('L',(size[0]*3,size[1]*3));draw(ImageDraw.Draw(m),3);return outlined(m.resize(size,Image.LANCZOS),cols,ink,hi,tex)
@@ -42,9 +42,9 @@ def ground(b,cx,cy,w,a=.4): # the soft dark patch a thing stands on
 def bg(k=0,n='bg'):
     im=Image.open(P+n+'.webp').convert('RGB').resize((S,S),Image.LANCZOS);im=im.transpose(Image.FLIP_LEFT_RIGHT) if k&1 else im;im=im.transpose(Image.FLIP_TOP_BOTTOM) if k&2 else im;return im.convert('RGBA')
 def done(b,n,q=86): b.convert('RGB').resize((320,320),Image.LANCZOS).save(OUT+n+'.webp',quality=q,method=6)
-UR=lambda n:''.join('۰۱۲۳۴۵۶۷۸۹'[int(c)] for c in str(n))
+AR=lambda n:''.join('٠١٢٣٤٥٦٧٨٩'[int(c)] for c in str(n))
 def num(n):
-    b=bg(n%4);u=UR(n);k=len(u)
+    b=bg(n%4);u=AR(n);k=len(u)
     if n<=12:
         per=n if n<=5 else 5 if n<=10 else 6;R=math.ceil(n/per);a=96 if R==1 else 84
         put(b,letters(u,{1:400,2:360}[k],ink=11),300 if k<2 else 290,225 if R==1 else 200)
@@ -64,7 +64,7 @@ def clk(t):
     hand((h%12)*30+m/2,104,20,((60,92,100),(30,54,62)));hand(m*6,150,14,RED)
     put(b,shape(lambda d,k:d.ellipse((k*12,k*12,k*52,k*52),fill=255),(64,64),GOLD,6),cx,cy,shadow=.2)
     put(b,letters(t,108,GOLD,'baloo',ink=9),cx,580,shadow=.3);done(b,'clk-'+t.replace(':',''))
-DAY=['Mon','Tue','Wed','Thu','Fri','Sat','Sun']
+DAY=['الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت','الأحد']
 def page(w,h,head=RED,body=CREAM,ink=9): # a calendar page
     o=shape(lambda d,k:d.rounded_rectangle((k*14,k*14,k*(w-14),k*(h-14)),k*min(w,h)*.08,fill=255),(w,h),body,ink)
     hh=int((h-28)*.27);m=Image.new('L',(w,h));ImageDraw.Draw(m).rounded_rectangle((14,14,w-14,h-14),min(w,h)*.08,fill=255);ImageDraw.Draw(m).rectangle((0,14+hh,w,h),fill=0);o.alpha_composite(fill(m,head))
@@ -73,7 +73,7 @@ def rings(b,cx,y,dx,s=1):
     for x in (cx-dx,cx+dx):put(b,shape(lambda d,k:d.rounded_rectangle((k*9*s,k*9*s,k*(9+16)*s,k*(9+70)*s),k*8*s,fill=255),(int(34*s),int(88*s)),((250,250,244),(168,178,180)),6),x,y,shadow=.25)
 def cal(n):
     b=bg(n%4);put(b,page(500,500),S/2,336,shadow=.4);rings(b,S/2,96,130)
-    put(b,letters(DAY[n-1] if n else '7',190 if n else 230,((66,150,148),(12,84,92)),'baloo',ink=5),S/2,350,shadow=0)
+    put(b,letters(DAY[n-1] if n else '٧',126 if n else 230,((66,150,148),(12,84,92)),'bhaijaan',ink=5,rtl=bool(n)),S/2,350,shadow=0)
     for i in range(7):
         on=(not n) or i==n-1;s=52 if on and n else 40;put(b,shape(lambda d,k:d.ellipse((k*9,k*9,k*(s-9+9),k*(s-9+9)),fill=255),(s+9,s+9),GOLD if on else ((226,222,206),(204,198,178)),5,on),S/2+(i-3)*60,502,shadow=0)
     done(b,f'cal-{n}')

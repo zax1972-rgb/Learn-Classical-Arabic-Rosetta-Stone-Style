@@ -18,7 +18,7 @@ let lazy = false, src = (dir, name) => `${dir}/${name}.webp`;
 const img = (dir, n, c = '') => `<img class="${c}" src="${src(dir, n)}" alt="" draggable="false" decoding="async"${lazy ? ' loading="lazy"' : ''}>`;
 // numbers, clocks and so on are pictures too: clk:3:45 is pics/clk-345.webp
 const name = x => /^(num|clk|cal|day|pos|pro|q|tag):/.test(x) ? x.replace(':', '-').replace(/[: ]/g, '').toLowerCase() : x;
-const one = x => img('pics', name(x), 'ph');
+const one = x => img('pics', name(x), x === 'allah' ? 'ph whole' : 'ph'); // the name of Allah is never cropped
 function part(x) {
   let no = false, ask = false, how = '', n = 1, m;
   while ((m = /^([!?])/.exec(x))) { if (m[1] === '!') no = true; else ask = true; x = x.slice(1); }

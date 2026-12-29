@@ -104,6 +104,7 @@ main{max-width:1160px;margin:0 auto;padding:24px 24px 96px}
 .pic.n3{grid-template-columns:repeat(4,1fr)}.pic.n3 .pt1{grid-column:span 2}.pic.n3 .pt1:nth-child(3){grid-column:2/4}
 .pic .pt1{position:relative;min-width:0;min-height:0;overflow:hidden;display:block}
 .pic .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pic .ph.whole{object-fit:contain}
 .pic .many{position:absolute;inset:0;display:grid;gap:2px;grid-template-columns:1fr 1fr}
 .pic .many>span{position:relative;overflow:hidden}
 .pic .m3{grid-template-columns:repeat(4,1fr)}.pic .m3>span{grid-column:span 2}.pic .m3>span:nth-child(3){grid-column:2/4}
